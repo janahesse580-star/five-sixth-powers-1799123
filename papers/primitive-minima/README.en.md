@@ -1,8 +1,8 @@
-# Least Common Values for 298 Pairs of Mixed Power Sums
+# Least Common Values for 1,692 Pairs of Mixed Power Sums
 
 [English PDF](primitive-minima-en.pdf) · [中文全文](README.md) · [中文 PDF](primitive-minima.pdf) · 1 January 2027
 
-**Abstract.** We determine the least common value of each of 298 pairs of mixed power sums over positive integers, subject to primitivity and indecomposability. In 294 cases, a unique tuple of bases attains the minimum. Four cases have two minimizers each. In three of them the evaluated powers also differ. We list all 302 minimal representations and the next 25 representations across 21 cases. The accompanying code independently verifies each minimum.
+**Abstract.** We determine the least common value of each of 1,692 pairs of mixed power sums over positive integers, subject to primitivity and indecomposability. There is a unique minimizer in 1,645 cases and a tie in 47. The two data tables contain all 1,751 minimizers and 129 further representations in 115 cases. The accompanying programs independently check the minima and ranks.
 
 ## 1. The problem
 
@@ -16,7 +16,7 @@ For each fixed pair of exponent lists, we minimize $N$ over all admissible repre
 
 ## 2. Minima and representation counts
 
-We retain the dataset numbering, cases 90–387. The right side has one term in 150 cases. In the other 148, each side has at least two terms. There are 243 distinct minima. The smallest is 286,497 in case 272. The largest is $3^{25}=847\,288\,609\,443$ in case 293.
+We retain the dataset numbering for 1692 selected cases with IDs from 90 to 1793. The right side is a single power in 635 cases. The other 1,057 have sums on both sides. The 1,220 distinct minima range from 16,384 (cases 1313, 1680) to 847,288,609,443 (cases 293, 873).
 
 Several cases can share the same $N$. Cases 93, 94 and 114 all have minimum $5^{14}=6\,103\,515\,625$, with different bases and exponents on the left. Cases 90 and 117 both have minimum $4^{18}$.
 
@@ -28,7 +28,7 @@ $$2304^3+62^6+2^7+3^{10}+7^{11}=148^5,$$
 
 $$3844^3+48^6+2^7+3^{10}+7^{11}=148^5.$$
 
-Since $2304=48^2$ and $3844=62^2$, the first two terms in each equation sum to $48^6+62^6$. The bases assigned to the exponents differ, so we count two solutions. If we instead record only the multiset of evaluated powers on each side, these two rows coincide. Cases 167 and 221 also coincide because $4^{12}=2^{24}$. The 302 minimal representations give 300 distinct pairs of multisets.
+Since $2304=48^2$ and $3844=62^2$, the first two terms in each equation sum to $48^6+62^6$. The bases assigned to the exponents differ, so we count two solutions. If we instead record only the multiset of evaluated powers on each side, these two rows coincide. Cases 167 and 221 also coincide because $4^{12}=2^{24}$. The 1,751 minimal representations give 1,749 distinct pairs of multisets.
 
 ## 4. A finite proof of global minimality
 
@@ -451,6 +451,55 @@ Table B gives the second distinct value for each of cases 383–387.
 | 386 | `127^2 + 8^8 + 2^13 = 63^4 + 4^10` | 16,801,537 | 01:05:56 |
 | 387 | `25^6 + 5^7 + 2^8 + 3^16 = 319^3 + 48^5` | 287,265,727 | 01:05:57 |
 
+## Table A. Additional cases by number of terms
+
+The addition covers 1394 selected cases with IDs from 388 to 1793. Each row below groups equations by the total number of powers on both sides. The final two columns count representations, including ties.
+
+| Terms | Cases | Single power on right | Tied minima¹ | Minimizers | Further rows |
+|---:|---:|---:|---:|---:|---:|
+| 4 | 96 | 59 | 11 | 114 | 10 |
+| 5 | 583 | 230 | 18 | 604 | 58 |
+| 6 | 475 | 138 | 13 | 490 | 27 |
+| 7 | 176 | 39 | 0 | 176 | 9 |
+| 8 | 64 | 19 | 1 | 65 | 0 |
+| Total | 1394 | 485 | 43 | 1449 | 104 |
+
+¹ A case with several minimizers counts once in this column. Of the 1,394 new cases, 43 have tied minima.
+
+The new minima range from 16,384 (cases 1313, 1680) to 847,288,609,443 (case 873). The number of terms alone does not determine the minimum.
+
+We retained the original case numbers. Twelve cases were omitted because a minimizing equality was already listed, sometimes with the same powers written differently. This check does not establish priority.
+
+### Reading the complete tables
+
+The printed tables retain cases 90–387 and give a selection of the new results. The CSV files contain every row in both parts of the study. Group rows by case and order the distinct values of N from least to greatest. Each row gives the exponent lists, equality, common value and local timestamp. Local records for 2027-01-01.
+
+[minima.csv](minima.csv) · [followups.csv](followups.csv)
+
+## Table A. Selected minimizing representations
+
+All minimizers are shown for each selected case. Letter suffixes distinguish tied representations. Local records for 2027-01-01.
+
+| Case | Equation | Common value N | UTC+8 |
+|---|---|---:|---:|
+| 388 | `52^4 + 4^16 = 62443^2 + 7^9 + 6^11` | 4,302,278,912 | 01:30:27 |
+| 389 | `4102^2 + 3^9 + 5^10 + 2^18 = 72^4` | 26,873,856 | 01:30:27 |
+| 390 | `13^9 + 3^17 = 51703^2 + 31^5 + 26^7` | 10,733,639,536 | 01:30:28 |
+| 391 | `59^2 + 50^3 + 2^18 = 5^8` | 390,625 | 01:30:28 |
+| 392 | `91^4 + 40^5 = 284^3 + 23^6 + 2^15` | 170,974,961 | 01:30:29 |
+| 393 | `281^3 + 2^9 = 4172^2 + 3^14` | 22,188,553 | 01:30:30 |
+| 394 | `61995^2 + 33^5 + 7^9 + 6^13 = 19^8` | 16,983,563,041 | 01:30:30 |
+| 395 | `118^4 + 3^9 = 546^3 + 27^5 + 8^8` | 193,897,459 | 01:30:30 |
+| 399 | `1169^3 + 115^4 + 55^5 + 5^11 + 3^19 = 9^10` | 3,486,784,401 | 01:30:31 |
+| 434 | `735^3 + 21^7 + 4^16 = 106^4 + 8^9 + 5^14 + 3^17` | 6,493,121,212 | 01:30:49 |
+| 510 | `146^3 + 16^7 + 7^9 + 3^12 + 4^13 + 2^15 = 8^8 + 6^11` | 379,574,272 | 01:31:38 |
+| 852a | `11424^2 + 1460^3 + 5^12 = 3^20` | 3,486,784,401 | 01:34:13 |
+| 852b | `47883^2 + 983^3 + 5^12 = 3^20` | 3,486,784,401 | 01:34:13 |
+| 852c | `53095^2 + 751^3 + 5^12 = 3^20` | 3,486,784,401 | 01:34:13 |
+| 873 | `9339^3 + 10^6 + 20^7 + 7^9 + 9^11 + 4^13 + 2^18 = 3^25` | 847,288,609,443 | 01:34:20 |
+| 1313 | `11^2 + 23^3 + 4^6 = 2^14` | 16,384 | 01:37:23 |
+| 1793 | `8124^2 + 28^4 + 4^9 + 3^16 + 2^27 = 5^12` | 244,140,625 | 01:42:32 |
+
 ## Table B. Successive values, cases 141–225
 
 We repeat each minimum for comparison. Each rank refers to a distinct common value within the same case. Ties share a rank. Timestamps do not affect this ordering.
@@ -518,12 +567,47 @@ In case 336 all three values are fourth powers. Ordering the right-hand bases or
 | 387 / 1 | `25^6 + 5^7 + 2^8 + 3^16 = 319^3 + 48^5` | 287,265,727 | 01:05:57 |
 | 387 / 2 | `10^6 + 20^7 + 13^8 + 2^16 = 545^3 + 72^5` | 2,096,796,257 | 01:05:59 |
 
+## Table B. Selected sequences of common values
+
+Each block starts with its minimum and includes all rows through its last listed value. Ties share a rank. Local records for 2027-01-01.
+
+| Case / Rank | Equation | Common value N | UTC+8 |
+|---|---|---:|---:|
+| 444 / 1 | `35205^2 + 7^9 + 2^18 = 6^5 + 20^7` | 1,280,007,776 | 01:30:54 |
+| 444 / 2 | `41469^2 + 9^9 + 3^18 = 11^5 + 22^7` | 2,494,518,939 | 01:30:54 |
+| 444 / 3 | `54750^2 + 7^9 + 3^18 = 29^5 + 23^7` | 3,425,336,596 | 01:30:55 |
+| 463 / 1 | `48^6 + 3^20 = 13764^2 + 353^4 + 2^19` | 15,717,374,865 | 01:31:02 |
+| 463 / 2 | `57^6 + 3^20 = 129271^2 + 381^4 + 2^19` | 37,783,231,650 | 01:31:02 |
+| 463 / 3 | `62^6 + 3^20 = 239561^2 + 232^4 + 2^19` | 60,287,019,985 | 01:31:02 |
+| 485 / 1 | `17^6 + 2^33 = 72369^2 + 80^5 + 10^8` | 8,614,072,161 | 01:31:17 |
+| 485 / 2 | `21^6 + 2^33 = 81491^2 + 72^5 + 10^8` | 8,675,700,713 | 01:31:17 |
+| 485 / 3 | `27^6 + 2^33 = 94241^2 + 39^5 + 7^8` | 8,977,355,081 | 01:31:17 |
+| 529 / 1 | `159^3 + 13^5 = 21^4 + 3^7 + 4^11` | 4,390,972 | 01:31:48 |
+| 529 / 2 | `163^3 + 10^5 = 22^4 + 3^7 + 4^11` | 4,430,747 | 01:31:48 |
+| 529 / 3 | `255^3 + 24^5 = 47^4 + 11^7 + 3^11` | 24,543,999 | 01:31:48 |
+| 1394 / 1 | `651^2 + 14^6 + 2^27 = 516^3 + 3^14` | 142,171,065 | 01:38:10 |
+| 1394 / 2 | `3060^2 + 10^6 + 2^27 = 519^3 + 3^14` | 144,581,328 | 01:38:10 |
+| 1394 / 2 | `3212^2 + 6^6 + 2^27 = 519^3 + 3^14` | 144,581,328 | 01:38:10 |
+| 1394 / 3 | `279^2 + 19^6 + 2^27 = 561^3 + 3^14` | 181,341,450 | 01:38:10 |
+
 ## 5. Checking the order of successive values
 
-For each of the 21 cases, repeat the exhaustive check in Section 4 up to its largest listed value. Cases 143, 271 and 336 each give three distinct values and the other 18 give two. All representations through each bound are listed, including 22 at rank 2 and three at rank 3.
+For the 115 cases with further representations, repeat the exhaustive check in Section 4 up to the last listed value in each case. Sort the distinct common values in increasing order, starting at rank 1. Rows at the same value share a rank. The comparison includes all ties and rules out missing intermediate values.
 
-Run `python verify_followups.py` to verify the ranks. The 25 additional rows bring the total to 327 representations, 264 common values and 325 pairs of multisets of evaluated powers.
+| Rank | Cases | Representations | Cases with ties |
+|---:|---:|---:|---:|
+| 1 | 1,692 | 1,751 | 47 |
+| 2 | 115 | 119 | 4 |
+| 3 | 10 | 10 | 0 |
+
+The two tables contain 1,880 representations, 1,329 distinct common values and 1,878 distinct pairs of multisets of evaluated powers. The minimum repeated in each comparison in Table B is counted only once.
+
+### Data and independent checks
+
+Save the four linked files in the same directory. Run `python verify_minima.py` to check every minimum and `python verify_followups.py` to check the successive values. The scripts read the complete tables, including rows omitted from the printed selection.
 
 [Minima](minima.csv) · [Further representations](followups.csv) · [Verify minima](verify_minima.py) · [Verify ranks](verify_followups.py)
 
-We compared complete equations and individual power values with public records. For comparison, [Sum of unlike powers](https://sum-of-unlike-powers.jimdosite.com/) organizes results by the fewest summands, while [Equal Sums of Like Powers](https://powersums.jorisperrenet.com/) collects equalities with a common exponent. A given value may have several representations. Timestamps record when the local search found each solution. We make no claim of priority.
+### Related collections
+
+[Sum of unlike powers](https://sum-of-unlike-powers.jimdosite.com/) organizes examples by the fewest summands. [Equal Sums of Like Powers](https://powersums.jorisperrenet.com/) collects equalities with a common exponent. Our timestamps describe local computations in UTC+8. We make no claim of priority.

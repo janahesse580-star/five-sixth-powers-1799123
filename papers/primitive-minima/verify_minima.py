@@ -75,6 +75,9 @@ def enumerate_solutions(p, q, limit):
             yield n, bases
 
 
+CASE_INTERVALS = [[90, 413], [415, 1310], [1313, 1315], [1321, 1321], [1323, 1419], [1422, 1422], [1424, 1793]]
+
+
 def read_cases(path):
     rows = {}
     seen_shapes = set()
@@ -116,8 +119,8 @@ def read_cases(path):
             if (p, q, n) != (old_p, old_q, old_n) or tuple(bases) in claims:
                 raise ValueError(f"Case {number}: inconsistent claims or duplicate row")
             claims.add(tuple(bases))
-    if set(rows) != set(range(90, 388)):
-        raise ValueError("The table should cover cases 90 through 387")
+    if set(rows) != {i for lo, hi in CASE_INTERVALS for i in range(lo, hi + 1)}:
+        raise ValueError("The table must cover the case IDs in CASE_INTERVALS exactly")
     return rows
 
 
@@ -138,6 +141,8 @@ def main(path):
         for _, bases in found:
             powers = [b**e for b, e in zip(bases, p + q)]
             all_powers.add((tuple(sorted(powers[:len(p)])), tuple(sorted(powers[len(p):]))))
+    if count != 1751:
+        raise ValueError("Unexpected total number of minimizing representations")
     print(f"Verified {len(rows)} cases, {count} rows, {len(all_powers)} distinct pairs "
           f"of power multisets, {len(minima)} distinct minimum values.")
     print(f"Elapsed: {time.perf_counter() - start:.3f} seconds.")
