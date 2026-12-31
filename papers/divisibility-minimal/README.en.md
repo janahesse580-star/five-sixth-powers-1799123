@@ -2,7 +2,7 @@
 
 [English PDF](divisibility-minimal-en.pdf) · [中文全文](README.md) · [中文 PDF](divisibility-minimal.pdf) · 1 January 2027
 
-**Abstract.** A common factor of the bases need not allow a reduction to a smaller solution. We study sums of $k$ positive sixth powers equal to a fifth power, allowing repeated bases and ignoring order. We determine the least right-hand bases for five and eighteen terms and show that one solution can reduce to two distinct minimal solutions. We also construct infinitely many eighteen-term solutions with gcd 2 that admit no further reduction by taking divisors coordinate by coordinate.
+**Abstract.** A common factor of the bases need not allow a reduction to a smaller solution. We study sums of $k$ positive sixth powers equal to a fifth power, allowing repeated bases and ignoring order. We determine the least right-hand bases for five and eighteen terms and exhibit an eighteen-term solution with exactly two strict predecessors. All three have gcd 2. We also construct infinitely many eighteen-term solutions with gcd 2 that admit no further reduction by taking divisors coordinate by coordinate.
 
 ## 1  Two notions of reduction
 
@@ -14,7 +14,7 @@ A solution is **primitive** if $g=1$. Every prime dividing $g$ also divides $y$,
 
 **Proportional reduction.** Dividing each left-hand base by $h^5$ and the right-hand base by $h^6$ divides both sides by $h^{30}$. A solution is *weight-minimal* if the only admissible positive integer is $h=1$. Equivalently, the weighted gcd for weights $(5,\ldots,5,6)$ is 1 [1].
 
-**Coordinatewise divisibility.** One solution lies below another if, after reordering the left-hand terms, each of its bases divides the corresponding base of the other solution, including on the right. We call a solution **divisibility-minimal** if no distinct solution lies below it. Comparisons include both primitive and nonprimitive solutions. All nonprimitive examples in the table pass this stronger test.
+**Coordinatewise divisibility.** One solution lies below another if, after reordering the left-hand terms, each of its bases divides the corresponding base of the other solution, including on the right. We call a solution **divisibility-minimal** if no distinct solution lies below it. Comparisons include both primitive and nonprimitive solutions. All nonprimitive examples in Section 3 pass this stronger test.
 
 By positivity, any strict reduction decreases the right-hand base. Thus every sequence of strict reductions terminates. Its endpoint may depend on the divisors chosen.
 
@@ -139,7 +139,54 @@ Consequently $z=100p^3=y$. No left-hand base can increase, so equality forces ev
 
 This proof applies to the stated residue class. It leaves open both the least number of terms admitting such an infinite family and the existence of a primitive five-term solution.
 
-## 8  Verification and references
+## 8  Exactly two endpoints with gcd 2
+
+Section 5 gives two reductions from $y=576$ without classifying all endpoints. For a different solution we can determine **every** solution strictly below it. We call each such solution a *strict predecessor*.
+
+**Theorem 3.** For $\sum_{i=1}^{18}x_i^6=y^5$, the solution $U$ below has exactly two strict predecessors, $A$ and $B$. Both are divisibility-minimal, so they are the only endpoints. All three rows have left-hand gcd 2. We allow repetitions, ignore order and impose no gcd condition on potential predecessors.
+
+| Row | Positions 1–6 | Positions 7–12 | Positions 13–18 | Right base |
+|---|---|---|---|---:|
+| $U$ | 56, 52, 42, 40, 34, 20 | 10, 8, 6, 6, 6, 12 | 12, 12, 18, 18, 16, 16 | 144 |
+| $A$ | 8, 4, 6, 8, 2, 4 | 2, 8, 6, 6, 6, 4 | 4, 4, 6, 2, 4, 4 | 16 |
+| $B$ | 2, 26, 6, 20, 34, 2 | 2, 2, 6, 6, 6, 6 | 6, 6, 6, 6, 16, 2 | 72 |
+
+**Proof.** The positions in the table exhibit valid matchings. Each entry of $A$ or $B$ divides the corresponding entry of $U$, and both 16 and 72 are proper divisors of 144. The sixth powers in the three rows sum to $61\,917\,364\,224$, $1\,048\,576$ and $1\,934\,917\,632$, respectively. Each sum is the fifth power of the stated right-hand base.
+
+### Counting all choices
+
+Label the eighteen positions of $U$ and denote their bases by $u_i$. Choosing a positive divisor $d$ of $u_i$ contributes $d^6$ to the sum. Form the polynomial
+
+$$P(t)=\prod_{i=1}^{18}\left(\sum_{d\mid u_i}t^{d^6}\right).$$
+
+For each positive proper divisor $z$ of 144, the coefficient $[t^{z^5}]P(t)$ counts labeled divisor vectors with right-hand base $z$. Every strict predecessor admits at least one matching, so this counts all of them. Different assignments of the same multiset to labeled positions may contribute several times.
+
+| Right-hand base $z$ | Coefficient for each $z$ | Multisets for each $z$ |
+|---|---:|---:|
+| 1, 2, 3, 4, 6, 8, 9, 12 | 0 | 0 |
+| 16 | 60 | 1 |
+| 18, 24, 36, 48 | 0 | 0 |
+| 72 | 4 | 1 |
+
+### Exact coefficient computation
+
+[verify_exact144.py](verify_exact144.py) generates the candidates from $U$ alone. To reduce the number of distinct partial sums, order the $u_i$ by increasing size, retaining their labels. Let $C_j(s)$ count the assignments to the first $j$ positions with sixth-power sum $s$. Start with $C_0(0)=1$ and $C_0(s)=0$ otherwise. For the first eleven positions use
+
+$$C_j(s)=\sum_{d\mid u_j} C_{j-1}(s-d^6).$$
+
+For each $z$, start with $s=z^5$ and enumerate divisors in the last seven positions in reverse order, subtracting each sixth power. With $j$ positions left, a completion requires $j\le s\le\sum_{i=1}^{j}u_i^6$. At $j=11$, look up $C_{11}(s)$. Summing these counts over all choices for the last seven positions gives the required coefficient. Backtrack through the recurrence for every positive count, restore the original labels and check each vector before grouping by sorted entries. All counts use exact integers.
+
+### Accounting for both positive coefficients
+
+**Right-hand base 16.** In $A$ there are three 8s, seven 4s, five 6s and three 2s. The 8s and 4s must occupy all ten multiples of 4 in $U$. Five of these admit an 8. Of the eight remaining positions, six admit a 6, namely 42, the three 6s and the two 18s. Fill the rest with 2s. This gives $\binom{5}{3}\binom{6}{5}=60$ labeled vectors.
+
+**Right-hand base 72.** The nine 6s in $B$ occupy all nine multiples of 3 in $U$. The entries 34 and 26 must go to 34 and 52, respectively. The 20 can go to either 20 or 40, and the 16 to either copy of 16. The other five entries are 2s. This gives $2\cdot2=4$ vectors.
+
+These counts exhaust the two nonzero coefficients. Matchings compose, so any further reduction of $A$ or $B$ would also be strictly below $U$. Since $16\nmid72$ and $72\nmid16$, neither predecessor lies below the other. Both are therefore divisibility-minimal. $\square$
+
+A gcd of 2 is too small to allow division by any $h^5$ with $h>1$. All three rows are weight-minimal, yet $U$ admits a coordinatewise reduction. Neither endpoint attains the global minimum 9 of Section 3. This example leaves open whether 144 is the least right-hand base with this property and whether infinitely many solutions have exactly two endpoints.
+
+## 9  Verification and references
 
 ### Computational evidence
 
@@ -149,7 +196,8 @@ The integer computations require Python 3.9 or later and no third-party packages
 |---|---|
 | [verify_special.py](verify_special.py) | Nonprimitive five-term solutions, all eighteen-term solutions through 16, divisibility tests and the twelve-term counterexample |
 | [verify_primitive_five.py](verify_primitive_five.py) | Primitive five-term search through 3125, including every candidate surviving the congruence tests |
-| [verify_eighteen.py](verify_eighteen.py) | A common upper bound and its two endpoints, the prime congruences, the finite residue table and the family example |
+| [verify_eighteen.py](verify_eighteen.py) | Two reductions from the solution at 576, the prime congruences, the finite residue table and the family example |
+| [verify_exact144.py](verify_exact144.py) | All strict predecessors of the row $U$ at 144, with labeled counts and matchings |
 
 The five-term representation with equal bases is elementary. The computation establishes its minimality among all positive integer bases. The twelve-term identity and the example with right-hand base 576 illustrate how reductions work. We make no claim of priority. The identities from the literature, the weighted gcd and the theorem on primes in arithmetic progressions are established results.
 

@@ -15,11 +15,11 @@ $$914^6+2297^6+9944^6+12096^6+13618^6=1799123^4.$$
 
 **[本原解数表与复算程序](papers/primitive-minima/)**　第一篇给出第 90 至 387 题的 302 组最小表示，另列出 21 道题中紧随其后的 25 组表示。第 107、332、333、334 题最小值各有两组并列，第 272 题第二小值也有两组并列。
 
-**[整除极小解的证明与程序](papers/divisibility-minimal/)**　第二篇确定五项与十八项情形的最小右端底数，给出一组解约分到两个不同终点的例子，并构造公因数为 2 的十八项整除极小解无穷族。这些非本原解单独收录。
+**[整除极小解的证明与程序](papers/divisibility-minimal/)**　第二篇确定五项与十八项情形的最小右端底数，证明有一组十八项解的右底数为 144，逐项取约数恰能得到两个更小的解，右底数分别为 16 和 72，三组解的最大公约数均为 2，并构造公因数为 2 的十八项整除极小解无穷族。这些非本原解单独收录。
 
 This collection began with a fourth power written as a sum of five sixth powers. The first paper determines the least common values in 298 mixed power-sum equations, under primitivity and indecomposability. Its [data and code](papers/primitive-minima/) cover 302 minimizing representations and 25 subsequent representations.
 
-The second paper studies sums of positive sixth powers equal to a fifth power. It determines the least right-hand bases for five and eighteen terms, exhibits two distinct endpoints of reduction from a single solution, and constructs infinitely many divisibility-minimal eighteen-term solutions with gcd 2. Its [verification scripts](papers/divisibility-minimal/) accompany the proofs. Nonprimitive examples are excluded from the primitive counts below.
+The second paper studies sums of positive sixth powers equal to a fifth power. It determines the least right-hand bases for five and eighteen terms, proves that an eighteen-term solution with right-hand base 144 has exactly two strict predecessors with right-hand bases 16 and 72 (all three have gcd 2), and constructs infinitely many divisibility-minimal eighteen-term solutions with gcd 2. Its [verification scripts](papers/divisibility-minimal/) accompany the proofs. Nonprimitive examples are excluded from the primitive counts below.
 
 中英文共用数表和验证程序。时间均为本机记录时间，不据此主张发现优先权。
 
