@@ -1,8 +1,8 @@
-# Least Common Values for 5,423 Pairs of Mixed Power Sums
+# Least Common Values for 6,985 Pairs of Mixed Power Sums
 
 [English PDF](primitive-minima-en.pdf) · [中文全文](README.md) · [中文 PDF](primitive-minima.pdf) · 1 January 2027
 
-**Abstract.** We determine the least common value of each of 5,423 pairs of mixed power sums over positive integers, subject to primitivity and indecomposability. There is a unique minimizer in 4,982 cases and a tie in 441. The two data tables contain all 6,046 minimizers and 12,391 further representations in 2,815 cases. The accompanying programs independently check the minima and ranks.
+**Abstract.** We determine the least common value of each of 6,985 pairs of mixed power sums over positive integers, subject to primitivity and indecomposability. There is a unique minimizer in 6,420 cases and a tie in 565. The two data tables contain all 7,777 minimizers and 17,096 further representations in 3,918 cases. The accompanying programs independently check the minima and ranks.
 
 ## 1. The problem
 
@@ -16,7 +16,7 @@ For each fixed pair of exponent lists, we minimize $N$ over all admissible repre
 
 ## 2. Minima and representation counts
 
-We retain the dataset numbering for 5,423 selected cases with IDs from 90 to 6485. The right side is a single power in 1,763 cases. The other 3,660 have sums on both sides. The 3,735 distinct minima range from 8,321 (case 2218) to 10,000,000,000,000 (case 2523).
+We retain the dataset numbering for 6,985 selected cases with IDs from 90 to 8666. The right side is a single power in 2,174 cases. The other 4,811 have sums on both sides. The 4,807 distinct minima range from 4,097 (case 7947) to 10,000,000,000,000 (case 2523).
 
 Several cases can share the same $N$. Cases 93, 94 and 114 all have minimum $5^{14}=6\,103\,515\,625$, with different bases and exponents on the left. Cases 90 and 117 both have minimum $4^{18}$.
 
@@ -28,7 +28,7 @@ $$2304^3+62^6+2^7+3^{10}+7^{11}=148^5,$$
 
 $$3844^3+48^6+2^7+3^{10}+7^{11}=148^5.$$
 
-Since $2304=48^2$ and $3844=62^2$, the first two terms in each equation sum to $48^6+62^6$. The bases assigned to the exponents differ, so we count two solutions. If we instead record only the multiset of evaluated powers on each side, these two rows coincide. Cases 167 and 221 also coincide because $4^{12}=2^{24}$. The 6,046 minimal representations give 5,661 distinct pairs of multisets.
+Since $2304=48^2$ and $3844=62^2$, the first two terms in each equation sum to $48^6+62^6$. The bases assigned to the exponents differ, so we count two solutions. If we instead record only the multiset of evaluated powers on each side, these two rows coincide. Cases 167 and 221 also coincide because $4^{12}=2^{24}$. The 7,777 minimal representations give 7,310 distinct pairs of multisets.
 
 ## 4. A finite proof of global minimality
 
@@ -472,7 +472,7 @@ We retained the original case numbers. Twelve cases in batch 8 were omitted beca
 
 ### Reading the complete tables
 
-The printed tables retain cases 90–387 and give selected results from batches 8 and 9. The CSV files contain every row in both parts of the study. Group rows by case and order the distinct values of N from least to greatest. Each row gives the exponent lists, equality, common value and local timestamp. Local records for 2027-01-01.
+The printed tables retain cases 90–387 and give selected results from batches 8 through 10. The CSV files contain every row in both parts of the study. Group rows by case and order the distinct values of N from least to greatest. Each row gives the exponent lists, equality, common value and local timestamp. Local records for 2027-01-01.
 
 [minima.csv](minima.csv) · [followups.csv](followups.csv)
 
@@ -548,6 +548,54 @@ All minimizers are shown for each selected case. Letter suffixes distinguish tie
 | 2523a | `2914175^2 + 253^5 + 7^10 + 6^15 + 2^18 + 1^26 + 2^29 = 10^13` | 10,000,000,000,000 | 01:54:51 |
 | 2523b | `680803^2 + 393^5 + 12^10 + 5^15 + 4^18 + 1^26 + 2^29 = 10^13` | 10,000,000,000,000 | 01:54:51 |
 | 6485 | `186^3 + 5^4 + 5^9 + 1^11 + 1^15 + 2^23 = 16^6` | 16,777,216 | 03:10:05 |
+
+## Table A. Batch 10 by number of terms
+
+Batch 10 covers 1,562 selected cases with IDs from 6486 to 8666. Each row groups equations by the total number of powers on both sides. The last two columns count representations, including ties.
+
+| Terms | Cases | Single power on right | Tied minima¹ | Minimizers | Further rows |
+|---:|---:|---:|---:|---:|---:|
+| 5 | 22 | 3 | 3 | 25 | 74 |
+| 6 | 320 | 94 | 25 | 364 | 1117 |
+| 7 | 590 | 160 | 40 | 636 | 1763 |
+| 8 | 525 | 136 | 49 | 592 | 1414 |
+| 9 | 105 | 18 | 7 | 114 | 337 |
+| Total | 1562 | 411 | 124 | 1731 | 4705 |
+
+¹ Each case with several minimizers counts once in this column. Of the 1,562 cases in this batch, 124 have tied minima.
+
+The minima in this batch range from 4,097 (case 7947) to 7,625,597,484,987 (cases 7262, 7342).
+
+Of the 1,731 minimizers, 1,350 contain a base equal to 1. The minimum can change if every base must exceed 1.
+
+### Scope of the tables
+
+Case numbers follow the search dataset. A missing number carries no implication about solvability. The data files record 1,731 minimizers and 4,705 further representations in this batch. For each case, the last recorded value is the limit of our ranking claim. Local records for 2027-01-01.
+
+We compared the evaluated powers on each side with published tables. In 58 rows both sides use the minimum number of distinct-exponent terms within the range studied by [Garista and Zanoni](https://armjmath.sci.am/index.php/ajm/article/download/1347/261). We did not locate those specific pairs in the public table.
+
+[minima.csv](minima.csv) · [followups.csv](followups.csv)
+
+## Table A. Selected minimizers in batch 10
+
+All minimizers are shown for each selected case. Letter suffixes distinguish tied representations. Local records for 2027-01-01.
+
+| Case | Equation | Common value N | UTC+8 |
+|---|---|---:|---:|
+| 6486 | `45^4 + 2^17 + 2^18 + 2^25 = 6167^2 + 4^7` | 38,048,273 | 03:10:08 |
+| 6487 | `29288^2 + 3^7 + 11^8 + 3^13 + 1^26 = 2^9 + 4^15` | 1,073,742,336 | 03:10:11 |
+| 6488 | `728053^2 + 3082^3 + 2^16 + 2^27 + 2^34 = 15^10` | 576,650,390,625 | 03:10:13 |
+| 6489 | `66^3 + 3^7 + 2^10 = 13^4 + 4^9 + 1^22 + 1^23` | 290,707 | 03:10:15 |
+| 6490 | `23^5 + 3^12 + 2^15 + 2^16 + 1^21 + 1^25 = 1511^2 + 3^14` | 7,066,090 | 03:10:16 |
+| 6493 | `10820^2 + 1^17 + 1^20 + 1^22 = 22^6 + 2^10 + 3^13 + 2^21` | 117,072,403 | 03:10:17 |
+| 6507 | `19^4 + 2^7 + 2^13 = 87^2 + 2^17` | 138,641 | 03:10:30 |
+| 6516 | `1867^3 + 1302^4 + 13^10 + 1^15 + 4^16 + 3^24 = 9^13 + 5^17 + 2^21` | 3,304,807,378,606 | 03:10:44 |
+| 6890a | `127^2 + 4^7 + 2^8 = 1^5 + 2^15` | 32,769 | 03:17:19 |
+| 6890b | `127^2 + 4^7 + 2^8 = 8^5 + 1^15` | 32,769 | 03:17:19 |
+| 7262 | `2732611^2 + 5^8 + 11^9 + 9^10 + 3^13 + 5^16 + 1^19 = 3^27` | 7,625,597,484,987 | 03:24:11 |
+| 7947a | `25^2 + 6^4 + 2^7 + 2^11 = 2^12 + 1^24` | 4,097 | 03:36:16 |
+| 7947b | `36^2 + 5^4 + 2^7 + 2^11 = 2^12 + 1^24` | 4,097 | 03:36:16 |
+| 8666 | `87^4 + 6^9 + 3^15 + 1^23 = 433^3 + 3^7 + 3^12` | 81,716,365 | 03:49:45 |
 
 ## Table B. Successive values, cases 141–225
 
@@ -663,63 +711,89 @@ Each block starts with its minimum and includes all rows through its last listed
 | 1811 / 4 | `74^4 + 12^7 + 5^12 = 668^3 + 26^5 + 1^19` | 309,959,009 | 01:43:21 |
 | 1811 / 5 | `161^4 + 15^7 + 5^12 = 1028^3 + 1^5 + 2^19` | 1,086,898,241 | 01:43:21 |
 
-## Table C. Ranks 4–18 across all cases
+## Table B. Successive values in batch 10
+
+Each block starts with its minimum and includes all rows through its last listed value. Ties share a rank. Local records for 2027-01-01.
+
+| Case / Rank | Equation | Common value N | UTC+8 |
+|---|---|---:|---:|
+| 6493 / 1 | `10820^2 + 1^17 + 1^20 + 1^22 = 22^6 + 2^10 + 3^13 + 2^21` | 117,072,403 | 03:10:17 |
+| 6493 / 2 | `32801^2 + 2^17 + 2^20 + 2^22 = 14^6 + 8^10 + 2^13 + 1^21` | 1,081,279,553 | 03:10:17 |
+| 6493 / 3 | `10325^2 + 2^17 + 3^20 + 2^22 = 39^6 + 5^10 + 4^13 + 2^21` | 3,597,715,402 | 03:10:17 |
+| 6493 / 4 | `15082^2 + 5^17 + 3^20 + 1^22 = 66^6 + 15^10 + 7^13 + 3^21` | 766,653,704,251 | 03:10:17 |
+| 6493 / 5 | `238391^2 + 5^17 + 3^20 + 3^22 = 50^6 + 14^10 + 8^13 + 2^21` | 854,637,566,016 | 03:10:17 |
+| 6503 / 1 | `9697^2 + 117^4 + 2^11 + 2^12 + 2^20 = 7^10 + 1^17` | 282,475,250 | 03:10:27 |
+| 6503 / 2 | `33962^2 + 18^4 + 5^11 + 3^12 + 1^20 = 8^10 + 3^17` | 1,202,881,987 | 03:10:27 |
+| 6503 / 3 | `54201^2 + 153^4 + 2^11 + 2^12 + 2^20 = 9^10 + 1^17` | 3,486,784,402 | 03:10:27 |
+| 6503 / 4 | `53640^2 + 36^4 + 6^11 + 5^12 + 2^20 = 9^10 + 2^17` | 3,486,915,473 | 03:10:27 |
+| 6503 / 5 | `54055^2 + 290^4 + 4^11 + 2^12 + 2^20 = 10^10 + 1^17` | 10,000,000,001 | 03:10:27 |
+| 6504 / 1 | `27749^2 + 11^8 + 7^10 + 3^13 + 1^18 + 1^22 = 10^9 + 4^14` | 1,268,435,456 | 03:10:28 |
+| 6504 / 2 | `43852^2 + 15^8 + 5^10 + 5^13 + 3^18 + 1^22 = 4^9 + 5^14` | 6,103,777,769 | 03:10:28 |
+| 6504 / 3 | `60237^2 + 17^8 + 1^10 + 1^13 + 2^18 + 1^22 = 13^9 + 2^14` | 10,604,515,757 | 03:10:28 |
+| 6504 / 4 | `76458^2 + 16^8 + 5^10 + 4^13 + 3^18 + 2^22 = 13^9 + 3^14` | 10,609,282,342 | 03:10:28 |
+| 6504 / 5 | `541941^2 + 17^8 + 9^10 + 7^13 + 2^18 + 1^22 = 19^9 + 6^14` | 401,051,861,875 | 03:10:28 |
+
+## Table C. Ranks 4–20 across all cases
 
 The final section gives ranks 1–3. Each row counts only cases for which that rank is listed. The last column counts cases with more than one representation at the indicated value.
 
 | Rank | Cases | Representations | Cases with ties |
 |---:|---:|---:|---:|
-| 4 | 1,407 | 1,488 | 66 |
-| 5 | 1,090 | 1,135 | 41 |
-| 6 | 855 | 898 | 39 |
-| 7 | 688 | 713 | 25 |
-| 8 | 557 | 571 | 14 |
-| 9 | 455 | 463 | 8 |
-| 10 | 363 | 372 | 9 |
-| 11 | 297 | 300 | 3 |
-| 12 | 237 | 245 | 8 |
-| 13 | 191 | 196 | 5 |
-| 14 | 154 | 156 | 2 |
-| 15 | 116 | 121 | 5 |
-| 16 | 99 | 100 | 1 |
-| 17 | 79 | 83 | 4 |
-| 18 | 66 | 68 | 2 |
+| 4 | 1,957 | 2,062 | 85 |
+| 5 | 1,501 | 1,563 | 58 |
+| 6 | 1,161 | 1,225 | 55 |
+| 7 | 932 | 965 | 33 |
+| 8 | 761 | 786 | 24 |
+| 9 | 619 | 636 | 17 |
+| 10 | 497 | 507 | 10 |
+| 11 | 398 | 402 | 4 |
+| 12 | 322 | 330 | 8 |
+| 13 | 262 | 270 | 8 |
+| 14 | 211 | 215 | 4 |
+| 15 | 158 | 164 | 6 |
+| 16 | 136 | 138 | 2 |
+| 17 | 109 | 113 | 4 |
+| 18 | 90 | 92 | 2 |
+| 19 | 75 | 79 | 4 |
+| 20 | 61 | 61 | 0 |
 
-## Table C. Ranks 19–33 across all cases
+## Table C. Ranks 21–37 across all cases
 
 The final section gives ranks 1–3. Each row counts only cases for which that rank is listed. The last column counts cases with more than one representation at the indicated value.
 
 | Rank | Cases | Representations | Cases with ties |
 |---:|---:|---:|---:|
-| 19 | 53 | 56 | 3 |
-| 20 | 45 | 45 | 0 |
-| 21 | 38 | 38 | 0 |
-| 22 | 30 | 33 | 1 |
-| 23 | 22 | 24 | 1 |
-| 24 | 18 | 18 | 0 |
-| 25 | 15 | 15 | 0 |
-| 26 | 10 | 11 | 1 |
-| 27 | 8 | 8 | 0 |
-| 28 | 4 | 4 | 0 |
-| 29 | 3 | 3 | 0 |
-| 30 | 2 | 2 | 0 |
-| 31 | 1 | 1 | 0 |
-| 32 | 1 | 1 | 0 |
-| 33 | 1 | 1 | 0 |
+| 21 | 54 | 54 | 0 |
+| 22 | 44 | 47 | 1 |
+| 23 | 33 | 35 | 1 |
+| 24 | 27 | 27 | 0 |
+| 25 | 23 | 23 | 0 |
+| 26 | 14 | 16 | 2 |
+| 27 | 11 | 11 | 0 |
+| 28 | 6 | 6 | 0 |
+| 29 | 5 | 5 | 0 |
+| 30 | 4 | 4 | 0 |
+| 31 | 3 | 3 | 0 |
+| 32 | 2 | 2 | 0 |
+| 33 | 2 | 2 | 0 |
+| 34 | 1 | 1 | 0 |
+| 35 | 1 | 1 | 0 |
+| 36 | 1 | 1 | 0 |
+| 37 | 1 | 1 | 0 |
 
 ## 5. Checking the order of successive values
 
-For the 2,815 cases with further representations, repeat the exhaustive check in Section 4 up to the last listed value in each case. Sort the distinct common values in increasing order, starting at rank 1. Rows at the same value share a rank. The comparison includes all ties and rules out missing intermediate values.
+For the 3,918 cases with further representations, repeat the exhaustive check in Section 4 up to the last listed value in each case. Sort the distinct common values in increasing order, starting at rank 1. Rows at the same value share a rank. The comparison includes all ties and rules out missing intermediate values.
 
 Ranks 4 and above appear in Table C.
 
 | Rank | Cases | Representations | Cases with ties |
 |---:|---:|---:|---:|
-| 1 | 5,423 | 6,046 | 441 |
-| 2 | 2,815 | 3,179 | 250 |
-| 3 | 1,901 | 2,043 | 105 |
+| 1 | 6,985 | 7,777 | 565 |
+| 2 | 3,918 | 4,414 | 343 |
+| 3 | 2,644 | 2,835 | 146 |
 
-The two CSV files contain 18,437 representations, 13,749 distinct common values and 17,427 distinct pairs of multisets of evaluated powers. The minimum repeated in each comparison in Table B is counted only once.
+The two CSV files contain 24,873 representations, 18,580 distinct common values and 23,632 distinct pairs of multisets of evaluated powers. The minimum repeated in each comparison in Table B is counted only once.
 
 ### Data and independent checks
 
