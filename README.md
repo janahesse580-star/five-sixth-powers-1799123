@@ -10,14 +10,14 @@ $$914^6+2297^6+9944^6+12096^6+13618^6=1799123^4.$$
 
 | 题目 | 中文 | English |
 |---|---|---|
-| 1,692 类混合幂和的最小公共值 · Least Common Values for 1,692 Pairs of Mixed Power Sums | [全文](papers/primitive-minima/README.md) · [PDF](papers/primitive-minima/primitive-minima.pdf) | [Text](papers/primitive-minima/README.en.md) · [PDF](papers/primitive-minima/primitive-minima-en.pdf) |
+| 5,423 类混合幂和的最小公共值 · Least Common Values for 5,423 Pairs of Mixed Power Sums | [全文](papers/primitive-minima/README.md) · [PDF](papers/primitive-minima/primitive-minima.pdf) | [Text](papers/primitive-minima/README.en.md) · [PDF](papers/primitive-minima/primitive-minima-en.pdf) |
 | 六次幂和等于五次幂的整除极小解 · Divisibility-Minimal Solutions for Sums of Sixth Powers Equal to a Fifth Power | [全文](papers/divisibility-minimal/README.md) · [PDF](papers/divisibility-minimal/divisibility-minimal.pdf) | [Text](papers/divisibility-minimal/README.en.md) · [PDF](papers/divisibility-minimal/divisibility-minimal-en.pdf) |
 
-**[本原解数表与复算程序](papers/primitive-minima/)**　第一篇收录 1,692 题（原编号 90 至 1793），给出 1,751 组最小表示，另列出 115 道题中紧随其后的 129 组表示。共有 47 题的最小值有并列解。第 107、332、333、334 题各有两组并列最小表示，第 272 题第二小值也有两组并列。
+**[本原解数表与复算程序](papers/primitive-minima/)**　第一篇收录 5,423 题（原编号 90 至 6485），给出 6,046 组最小表示，另列出 2,815 道题中紧随其后的 12,391 组表示。共有 441 题的最小值有并列解。第 107、332、333、334 题各有两组并列最小表示，第 272 题第二小值也有两组并列。
 
 **[整除极小解的证明与程序](papers/divisibility-minimal/)**　第二篇确定五项与十八项情形的最小右端底数，证明有一组十八项解的右底数为 144，逐项取约数恰能得到两个更小的解，右底数分别为 16 和 72，三组解的最大公约数均为 2，并构造公因数为 2 的十八项整除极小解无穷族。这些非本原解单独收录。
 
-This collection began with a fourth power written as a sum of five sixth powers. The first paper determines the least common values in 1,692 mixed power-sum equations, under primitivity and indecomposability. Its [data and code](papers/primitive-minima/) cover 1,751 minimizing representations and 129 subsequent representations in 115 cases.
+This collection began with a fourth power written as a sum of five sixth powers. The first paper determines the least common values in 5,423 mixed power-sum equations, under primitivity and indecomposability. Its [data and code](papers/primitive-minima/) cover 6,046 minimizing representations and 12,391 subsequent representations in 2,815 cases.
 
 The second paper studies sums of positive sixth powers equal to a fifth power. It determines the least right-hand bases for five and eighteen terms, proves that an eighteen-term solution with right-hand base 144 has exactly two strict predecessors with right-hand bases 16 and 72 (all three have gcd 2), and constructs infinitely many divisibility-minimal eighteen-term solutions with gcd 2. Its [verification scripts](papers/divisibility-minimal/) accompany the proofs. Nonprimitive examples are excluded from the primitive counts below.
 
@@ -27,11 +27,11 @@ Both languages use the same datasets and verification scripts. Timestamps record
 
 ## Primitive equalities
 
-**2,220 组本原解 · 1,785 种题型**　[五个六次方之和](#five-sixth-powers) · [第八批](#batch-8) · [第七批](#batch-7) · [第六批](#batch-6) · [第五批](#batch-5) · [第四批](#batch-4) · [第三批](#batch-3) · [第二批](#batch-2) · [第一批最小值](#minima) · [第一批等式](#results) · [七组详例](#examples)
+**18,809 组本原解 · 5,516 种题型**　[五个六次方之和](#five-sixth-powers) · [第九批](#batch-9) · [第八批](#batch-8) · [第七批](#batch-7) · [第六批](#batch-6) · [第五批](#batch-5) · [第四批](#batch-4) · [第三批](#batch-3) · [第二批](#batch-2) · [第一批最小值](#minima) · [第一批等式](#results) · [七组详例](#examples)
 
-按指数位置计数。若只比较两侧幂值的多重集，合计 2,215 种。取正整数，允许底数重复。所有底数的最大公约数为 1，左右两侧没有相等的非空真子和。同侧、同指数的项互换视为同一组。表中最小值均由有限范围的整数穷举确定。时间为本机记录时间，统一采用北京时间（UTC+8）。
+按指数位置计数。若只比较两侧幂值的多重集，合计 17,755 种。取正整数，允许底数重复。所有底数的最大公约数为 1，左右两侧没有相等的非空真子和。同侧、同指数的项互换视为同一组。表中最小值均由有限范围的整数穷举确定。时间为本机记录时间，统一采用北京时间（UTC+8）。
 
-We count 2,220 primitive representations in 1,785 families by their exponent positions. Comparing the two multisets of evaluated powers instead gives 2,215 distinct pairs. Positive bases may repeat. Only permutations among terms with the same exponent on the same side are ignored. The overall gcd is one and there are no equal nonempty proper subsums across the two sides. Minima are computational. Times are local search records (UTC+8).
+We count 18,809 primitive representations in 5,516 families by their exponent positions. Comparing the two multisets of evaluated powers instead gives 17,755 distinct pairs. Positive bases may repeat. Only permutations among terms with the same exponent on the same side are ignored. The overall gcd is one and there are no equal nonempty proper subsums across the two sides. Minima are computational. Times are local search records (UTC+8).
 
 ## Five sixth powers
 
@@ -53,6 +53,61 @@ $$19^6+54^6+57^6+2\cdot68^6+85^6+90^6=259^5=1{,}165{,}463{,}885{,}299.$$
 初筛日志保存于 **2026-12-31 19:58:52（UTC+8）**。该时间为批次文件写入时间。两项底数同为 68，全部底数的最大公约数为 1。
 
 两套程序分别枚举 $1\le y\le327$，都只得到上面一组本原解。任何左侧最大底数不超过 90 的解都满足 $y^5\le 7\cdot90^6=3{,}720{,}087{,}000{,}000<327^5$。因此这组解同时唯一达到最小公共值、最小左侧最大底数 90 和最小右侧底数 259。
+
+## Batch 9
+
+### 第九批 · 3,731 题（原编号 1795 至 6485）
+
+本批收录 4,295 组最小表示和 12,262 组后续表示。每题从最小公共值开始，按不同的公共值依次编号，同值并列。正文按总项数汇总，完整等式及本机命中时间列入两份 CSV。题号沿用搜索数据集的原编号，未收录的题号不代表无解。
+
+Batch 9 covers 3,731 selected cases with IDs from 1795 to 6485. It adds 4,295 minimizing representations and 12,262 further representations. Within a case, each distinct value receives a rank and ties share a rank. The paper groups cases by the number of terms. The CSV files include the full results and timestamps. A missing case number carries no implication about solvability.
+
+[中文全文](papers/primitive-minima/README.md) · [English text](papers/primitive-minima/README.en.md) · [最小值 / Minima](papers/primitive-minima/minima.csv) · [后续表示 / Further representations](papers/primitive-minima/followups.csv) · [复核最小值](papers/primitive-minima/verify_minima.py) · [复核次序](papers/primitive-minima/verify_followups.py)
+
+本批按实际幂值与公开数表及前批记录核对。第 3428、3479、5020、5379 题的最小表示已见于 [Zanoni 数表](https://sum-of-unlike-powers.jimdosite.com/)，虽然底数 1 的指数写法不同，两侧幂值均相同，故整题略去。若与前批记录重合，保留该题首次重合之前的完整名次。同批内按指定指数位置保留全部并列。检索范围有限，不主张优先权。
+
+We excluded cases 3428, 3479, 5020 and 5379 because Zanoni’s tables give the same power values on both sides, despite different exponents on 1. For overlaps with previous batches, only complete ranks preceding the first overlap are retained. Ties within this batch are kept by exponent position. We make no claim of priority.
+
+### 早期题目的后续表示 · Earlier cases revisited
+
+第 39 及 72 至 77 题补录 32 组。最小值见各题原表。对每题从 1 复核至本次补录的最大公共值，名次计入旧表已列表示。同一公共值并列。第 75 题旧表中超出本次复核上界的记录仍按原注解读。下表时间为 2026 年 12 月 31 日的本机记录（UTC+8）。
+
+These 32 additional representations belong to seven earlier cases. Their minima appear in the original tables. Each rank includes previously listed representations and was checked from 1 up to the largest value in this supplement for that case. The earlier entry for case 75 beyond this range keeps its original annotation. Times are local records for 31 December 2026 (UTC+8).
+
+| 题号 / Case | 次序 / Rank | 等式 / Equation | N | UTC+8 |
+|---:|---:|---|---:|---|
+| 39 | 2 | `228^4 + 408^4 + 469^4 + 493^4 = 5^10 + 13^10` | 137,868,257,474 | 22:36:24 |
+| 72 | 2 | `91^4 + 21^5 + 3^7 = 16^6 + 7^8 + 7^9 + 5^10` | 72,661,249 | 22:36:21 |
+| 72 | 3 | `57^4 + 18^5 + 18^7 = 1^6 + 12^8 + 8^9 + 6^10` | 624,665,601 | 22:36:21 |
+| 72 | 4 | `100^4 + 61^5 + 13^7 = 9^6 + 7^8 + 10^9 + 4^10` | 1,007,344,818 | 22:36:21 |
+| 72 | 5 | `7^4 + 33^5 + 21^7 = 35^6 + 3^8 + 5^9 + 2^10` | 1,840,226,335 | 22:36:21 |
+| 72 | 6 | `257^4 + 12^5 + 20^7 = 28^6 + 1^8 + 12^9 + 4^10` | 5,642,719,233 | 22:36:21 |
+| 72 | 7 | `109^4 + 54^5 + 25^7 = 43^6 + 10^8 + 2^9 + 7^10` | 6,703,838,810 | 22:36:21 |
+| 73 | 3 | `89^4 + 39^5 + 14^7 + 7^9 = 25^6 + 7^8 + 5^11` | 298,733,551 | 22:36:21 |
+| 73 | 5 | `193^4 + 44^5 + 8^7 + 4^9 = 34^6 + 7^8 + 4^11` | 1,554,763,521 | 22:36:22 |
+| 73 | 6 | `36^4 + 89^5 + 14^7 + 7^9 = 32^6 + 16^8 + 6^11` | 5,731,506,176 | 22:36:22 |
+| 73 | 7 | `231^4 + 92^5 + 12^7 + 4^9 = 46^6 + 3^8 + 2^11` | 9,474,305,505 | 22:36:22 |
+| 73 | 8 | `325^4 + 5^5 + 19^7 + 10^9 = 48^6 + 13^8 + 4^11` | 13,050,515,489 | 22:36:22 |
+| 74 | 3 | `50^5 + 21^6 + 10^8 + 9^9 = 103^4 + 17^7 + 6^11` | 885,686,610 | 22:36:22 |
+| 74 | 4 | `27^5 + 17^6 + 13^8 + 10^9 = 198^4 + 16^7 + 5^11` | 1,854,217,197 | 22:36:22 |
+| 74 | 6 | `34^5 + 48^6 + 12^8 + 3^9 = 335^4 + 13^7 + 5^11` | 12,706,027,267 | 22:36:22 |
+| 74 | 7 | `59^5 + 33^6 + 20^8 + 4^9 = 82^4 + 31^7 + 5^11` | 27,606,654,412 | 22:36:22 |
+| 75 | 2 | `67^4 + 5^7 + 7^9 = 35^5 + 14^6 + 1^10 + 3^12` | 60,582,853 | 22:36:22 |
+| 75 | 3 | `127^4 + 14^7 + 6^9 = 31^5 + 20^6 + 7^10 + 3^12` | 375,635,841 | 22:36:22 |
+| 75 | 5 | `163^4 + 18^7 + 2^9 = 12^5 + 32^6 + 2^10 + 5^12` | 1,318,132,305 | 22:36:22 |
+| 75 | 6 | `186^4 + 17^7 + 1^9 = 17^5 + 34^6 + 6^10 + 3^12` | 1,607,221,890 | 22:36:22 |
+| 75 | 7 | `131^4 + 17^7 + 10^9 = 70^5 + 17^6 + 2^10 + 1^12` | 1,704,838,594 | 22:36:22 |
+| 75 | 8 | `273^4 + 16^7 + 10^9 = 87^5 + 35^6 + 2^10 + 3^12` | 6,823,007,297 | 22:36:23 |
+| 75 | 9 | `117^4 + 3^7 + 13^9 = 95^5 + 29^6 + 7^10 + 6^12` | 10,791,890,281 | 22:36:23 |
+| 76 | 3 | `57^5 + 17^7 + 8^9 = 184^4 + 5^6 + 1^10 + 2^12` | 1,146,248,458 | 22:36:23 |
+| 76 | 4 | `53^5 + 19^7 + 3^9 = 179^4 + 12^6 + 7^10 + 1^12` | 1,312,086,915 | 22:36:23 |
+| 76 | 5 | `72^5 + 15^7 + 5^9 = 169^4 + 33^6 + 1^10 + 3^12` | 2,107,730,132 | 22:36:23 |
+| 76 | 6 | `7^5 + 18^7 + 11^9 = 208^4 + 17^6 + 8^10 + 3^12` | 2,970,184,530 | 22:36:23 |
+| 77 | 4 | `24^6 + 7^7 + 15^8 = 1189^3 + 11^5 + 8^10` | 2,754,817,144 | 22:36:23 |
+| 77 | 5 | `36^6 + 24^7 + 9^8 = 1679^3 + 73^5 + 3^10` | 6,806,300,481 | 22:36:23 |
+| 77 | 6 | `17^6 + 8^7 + 17^8 = 1907^3 + 23^5 + 6^10` | 7,001,992,162 | 22:36:23 |
+| 77 | 7 | `41^6 + 15^7 + 17^8 = 1090^3 + 57^5 + 10^10` | 11,896,721,057 | 22:36:24 |
+| 77 | 8 | `54^6 + 10^7 + 13^8 = 2550^3 + 98^5 + 3^10` | 25,620,642,017 | 22:36:24 |
 
 ## Batch 8
 
@@ -355,7 +410,7 @@ N、X、Y 标出该组达到的最小值。Y= 表示并列，横线表示三项�
 
 ### 第一批 · 43 道题的计算最小值
 
-第一批有 242 组等式，对应 228 个不同的公共值。七组详例中有三组也在第一批表中，汇总时只计一次。加上第二批 56 组、续跑第 36 题一组、第三批 21 组、七项补录一组、第四批 15 组、第五批 110 组、第六批 91 组、第七批 126 组和第八批 1,553 组，共 2,220 组。
+第一批有 242 组等式，对应 228 个不同的公共值。七组详例中有三组也在第一批表中，汇总时只计一次。加上第二批 56 组、续跑第 36 题一组、第三批 21 组、七项补录一组、第四批 15 组、第五批 110 组、第六批 91 组、第七批 126 组、第八批 1,553 组、第九批 16,557 组和早期题目补录 32 组，共 18,809 组。
 
 ### 怎样读表
 
