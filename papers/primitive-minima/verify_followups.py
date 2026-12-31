@@ -2,8 +2,8 @@
 
 Run python verify_followups.py [path/to/minima.csv] [path/to/followups.csv].
 Both tables and verify_minima.py may be placed beside this script.
-This script checks the 14 follow-up cases. Run verify_minima.py separately
-to check all 183 cases in the minima table. Requires Python 3.9+.
+This script checks the 21 follow-up cases. Run verify_minima.py separately
+to check all 298 cases in the minima table. Requires Python 3.9+.
 """
 import csv
 from pathlib import Path
@@ -27,7 +27,14 @@ RANKS = {141: 2,
  269: 2,
  270: 2,
  271: 3,
- 272: 2}
+ 272: 2,
+ 335: 2,
+ 336: 3,
+ 383: 2,
+ 384: 2,
+ 385: 2,
+ 386: 2,
+ 387: 2}
 
 
 def verify(minima_path, followups_path):

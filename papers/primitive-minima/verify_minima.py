@@ -116,8 +116,8 @@ def read_cases(path):
             if (p, q, n) != (old_p, old_q, old_n) or tuple(bases) in claims:
                 raise ValueError(f"Case {number}: inconsistent claims or duplicate row")
             claims.add(tuple(bases))
-    if set(rows) != set(range(90, 273)):
-        raise ValueError("The table should cover cases 90 through 272")
+    if set(rows) != set(range(90, 388)):
+        raise ValueError("The table should cover cases 90 through 387")
     return rows
 
 

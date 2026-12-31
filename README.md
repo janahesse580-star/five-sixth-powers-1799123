@@ -10,14 +10,14 @@ $$914^6+2297^6+9944^6+12096^6+13618^6=1799123^4.$$
 
 | 题目 | 中文 | English |
 |---|---|---|
-| 183 类混合幂和的最小公共值 · Least Common Values for 183 Pairs of Mixed Power Sums | [全文](papers/primitive-minima/README.md) · [PDF](papers/primitive-minima/primitive-minima.pdf) | [Text](papers/primitive-minima/README.en.md) · [PDF](papers/primitive-minima/primitive-minima-en.pdf) |
+| 298 类混合幂和的最小公共值 · Least Common Values for 298 Pairs of Mixed Power Sums | [全文](papers/primitive-minima/README.md) · [PDF](papers/primitive-minima/primitive-minima.pdf) | [Text](papers/primitive-minima/README.en.md) · [PDF](papers/primitive-minima/primitive-minima-en.pdf) |
 | 六次幂和等于五次幂的整除极小解 · Divisibility-Minimal Solutions for Sums of Sixth Powers Equal to a Fifth Power | [全文](papers/divisibility-minimal/README.md) · [PDF](papers/divisibility-minimal/divisibility-minimal.pdf) | [Text](papers/divisibility-minimal/README.en.md) · [PDF](papers/divisibility-minimal/divisibility-minimal-en.pdf) |
 
-**[本原解数表与复算程序](papers/primitive-minima/)**　第一篇给出第 90 至 272 题的 184 组最小表示，另列出 14 道题中紧随其后的 17 组表示。第 107 题最小值有两组并列，第 272 题第二小值也有两组并列。
+**[本原解数表与复算程序](papers/primitive-minima/)**　第一篇给出第 90 至 387 题的 302 组最小表示，另列出 21 道题中紧随其后的 25 组表示。第 107、332、333、334 题最小值各有两组并列，第 272 题第二小值也有两组并列。
 
 **[整除极小解的证明与程序](papers/divisibility-minimal/)**　第二篇确定五项与十八项情形的最小右端底数，给出一组解约分到两个不同终点的例子，并构造公因数为 2 的十八项整除极小解无穷族。这些非本原解单独收录。
 
-This collection began with a fourth power written as a sum of five sixth powers. The first paper determines the least common values in 183 mixed power-sum equations, under primitivity and indecomposability. Its [data and code](papers/primitive-minima/) cover 184 minimizing representations and 17 subsequent representations.
+This collection began with a fourth power written as a sum of five sixth powers. The first paper determines the least common values in 298 mixed power-sum equations, under primitivity and indecomposability. Its [data and code](papers/primitive-minima/) cover 302 minimizing representations and 25 subsequent representations.
 
 The second paper studies sums of positive sixth powers equal to a fifth power. It determines the least right-hand bases for five and eighteen terms, exhibits two distinct endpoints of reduction from a single solution, and constructs infinitely many divisibility-minimal eighteen-term solutions with gcd 2. Its [verification scripts](papers/divisibility-minimal/) accompany the proofs. Nonprimitive examples are excluded from the primitive counts below.
 
@@ -27,11 +27,11 @@ Both languages use the same datasets and verification scripts. Timestamps record
 
 ## Primitive equalities
 
-**542 组本原解 · 277 种题型**　[五个六次方之和](#five-sixth-powers) · [第六批](#batch-6) · [第五批](#batch-5) · [第四批](#batch-4) · [第三批](#batch-3) · [第二批](#batch-2) · [第一批最小值](#minima) · [第一批等式](#results) · [七组详例](#examples)
+**668 组本原解 · 392 种题型**　[五个六次方之和](#five-sixth-powers) · [第七批](#batch-7) · [第六批](#batch-6) · [第五批](#batch-5) · [第四批](#batch-4) · [第三批](#batch-3) · [第二批](#batch-2) · [第一批最小值](#minima) · [第一批等式](#results) · [七组详例](#examples)
 
 取正整数，允许底数重复。所有底数的最大公约数为 1，左右两侧没有相等的非空真子和。同侧、同指数的项互换视为同一组。表中最小值均由有限范围的整数穷举确定。时间为本机记录时间，统一采用北京时间（UTC+8）。
 
-This collection contains 542 different primitive equalities in 277 families. Positive bases may repeat. Only permutations among terms with the same exponent on the same side are ignored. The overall gcd is one and there are no equal nonempty proper subsums across the two sides. Minima are computational. Times are local search records (UTC+8).
+This collection contains 668 different primitive equalities in 392 families. Positive bases may repeat. Only permutations among terms with the same exponent on the same side are ignored. The overall gcd is one and there are no equal nonempty proper subsums across the two sides. Minima are computational. Times are local search records (UTC+8).
 
 ## Five sixth powers
 
@@ -57,6 +57,16 @@ $$19^6+54^6+57^6+2\cdot68^6+85^6+90^6=259^5=1{,}165{,}463{,}885{,}299.$$
 
 两套程序分别枚举 $1\le y\le327$，都只得到上面一组本原解。任何左侧最大底数不超过 90 的解都满足 $y^5\le 7\cdot90^6=3{,}720{,}087{,}000{,}000<327^5$。因此这组解同时唯一达到最小公共值、最小左侧最大底数 90 和最小右侧底数 259。
 
+## Batch 7
+
+### 第七批 · 第 273 至 387 题
+
+本批共 115 种题型，118 组最小表示、7 组第二小和 1 组第三小。第 332、333、334 题各有两组并列最小表示，且每对的左侧各项幂值并不相同。第 336 题列出前三个不同的公共值。各题内按公共值升序排列。
+
+Cases 273–387 add 118 minimizing representations, seven at rank 2 and one at rank 3. Cases 332, 333 and 334 each have two minimizers with different multisets of evaluated powers on the left. For case 336 the paper gives the three least distinct common values.
+
+[中文全文](papers/primitive-minima/README.md) · [English text](papers/primitive-minima/README.en.md) · [第 90 至 387 题最小值](papers/primitive-minima/minima.csv) · [后续表示](papers/primitive-minima/followups.csv)
+
 ## Batch 6
 
 ### 第六批 · 第 192 至 272 题
@@ -65,7 +75,7 @@ $$19^6+54^6+57^6+2\cdot68^6+85^6+90^6=259^5=1{,}165{,}463{,}885{,}299.$$
 
 Cases 192–272 contribute 81 minima, nine representations at rank 2 and one at rank 3. Two rows tie at rank 2 in case 272. Cases 167 and 221 have different exponents but the same evaluated powers.
 
-[中文全文](papers/primitive-minima/README.md) · [English text](papers/primitive-minima/README.en.md) · [第 90 至 272 题最小值](papers/primitive-minima/minima.csv) · [后续表示](papers/primitive-minima/followups.csv)
+[中文全文](papers/primitive-minima/README.md) · [English text](papers/primitive-minima/README.en.md) · [合并最小值表](papers/primitive-minima/minima.csv) · [后续表示](papers/primitive-minima/followups.csv)
 
 ## Batch 5
 
@@ -334,7 +344,7 @@ N、X、Y 标出该组达到的最小值。Y= 表示并列，横线表示三项�
 
 ### 第一批 · 43 道题的计算最小值
 
-第一批有 242 组等式，对应 228 个不同的公共值。七组详例中有三组也在第一批表中，汇总时只计一次。加上第二批 56 组、续跑第 36 题一组、平方一组、第三批 21 组、七项补录一组、第四批 15 组、第五批 110 组和第六批 91 组，共 542 组。
+第一批有 242 组等式，对应 228 个不同的公共值。七组详例中有三组也在第一批表中，汇总时只计一次。加上第二批 56 组、续跑第 36 题一组、平方一组、第三批 21 组、七项补录一组、第四批 15 组、第五批 110 组、第六批 91 组和第七批 126 组，共 668 组。
 
 ### 怎样读表
 

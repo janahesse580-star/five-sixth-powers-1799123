@@ -1,8 +1,8 @@
-# Least Common Values for 183 Pairs of Mixed Power Sums
+# Least Common Values for 298 Pairs of Mixed Power Sums
 
 [English PDF](primitive-minima-en.pdf) · [中文全文](README.md) · [中文 PDF](primitive-minima.pdf) · 1 January 2027
 
-**Abstract.** We determine the least common value of each of 183 pairs of mixed power sums over positive integers, subject to primitivity and indecomposability. In 182 cases, a unique tuple of bases attains the minimum. The remaining case has two minimizers because a sixth power can also be written as a cube. We list all 184 minimal representations and the next 17 representations across 14 cases. The accompanying code independently verifies each minimum.
+**Abstract.** We determine the least common value of each of 298 pairs of mixed power sums over positive integers, subject to primitivity and indecomposability. In 294 cases, a unique tuple of bases attains the minimum. Four cases have two minimizers each. In three of them the evaluated powers also differ. We list all 302 minimal representations and the next 25 representations across 21 cases. The accompanying code independently verifies each minimum.
 
 ## 1. The problem
 
@@ -16,7 +16,7 @@ For each fixed pair of exponent lists, we minimize $N$ over all admissible repre
 
 ## 2. Minima and representation counts
 
-We retain the dataset numbering, cases 90–272. The right side has one term in 86 cases. In the other 97, each side has at least two terms. There are 159 distinct minima. The smallest is 286,497 in case 272. The largest is $5^{17}=762\,939\,453\,125$ in cases 92, 152 and 165.
+We retain the dataset numbering, cases 90–387. The right side has one term in 150 cases. In the other 148, each side has at least two terms. There are 243 distinct minima. The smallest is 286,497 in case 272. The largest is $3^{25}=847\,288\,609\,443$ in case 293.
 
 Several cases can share the same $N$. Cases 93, 94 and 114 all have minimum $5^{14}=6\,103\,515\,625$, with different bases and exponents on the left. Cases 90 and 117 both have minimum $4^{18}$.
 
@@ -28,7 +28,7 @@ $$2304^3+62^6+2^7+3^{10}+7^{11}=148^5,$$
 
 $$3844^3+48^6+2^7+3^{10}+7^{11}=148^5.$$
 
-Since $2304=48^2$ and $3844=62^2$, the first two terms in each equation sum to $48^6+62^6$. The bases assigned to the exponents differ, so we count two solutions. If we instead record only the multiset of evaluated powers on each side, these two rows coincide. Cases 167 and 221 also coincide because $4^{12}=2^{24}$. The 184 minimal representations give 182 distinct pairs of multisets.
+Since $2304=48^2$ and $3844=62^2$, the first two terms in each equation sum to $48^6+62^6$. The bases assigned to the exponents differ, so we count two solutions. If we instead record only the multiset of evaluated powers on each side, these two rows coincide. Cases 167 and 221 also coincide because $4^{12}=2^{24}$. The 302 minimal representations give 300 distinct pairs of multisets.
 
 ## 4. A finite proof of global minimality
 
@@ -46,7 +46,7 @@ For each match, recover the bases and check the bound on the common value, the g
 
 ## Table A. Minimal representations, cases 90–109
 
-Each equation specifies the exponents and a minimal representation. Labels 107a and 107b indicate a tie. All times in the tables are local records for 1 January 2027, Beijing time (UTC+8).
+Each equation specifies the exponents and a minimal representation. The suffixes a and b indicate a tie. All times in the tables are local records for 1 January 2027, Beijing time (UTC+8).
 
 | Case | Equation | Common value N | UTC+8 |
 |---|---|---:|---:|
@@ -291,6 +291,166 @@ Case 272 has minimum 286,497 and two representations at the next common value, b
 | 271 | `5622^2 + 5^11 + 4^13 = 40^5 + 9^8 + 2^21` | 147,543,873 | 00:55:02 |
 | 272 | `28^3 + 7^4 + 8^6 = 6^7 + 3^8` | 286,497 | 00:55:02 |
 
+## Table A. Minimal representations, cases 273–292
+
+Cases 273–387 add 115 equations. In 64 the right side is a single power. The other 51 have sums on both sides.
+
+| Case | Equation | Common value N | UTC+8 |
+|---|---|---:|---:|
+| 273 | `70817^2 + 45^6 + 8^8 + 3^13 + 4^17 + 2^19 = 5^15` | 30,517,578,125 | 01:04:37 |
+| 274 | `524265^2 + 27^5 + 3^7 + 5^10 = 4^19` | 274,877,906,944 | 01:04:37 |
+| 275 | `26253^2 + 373^4 + 6^9 + 4^10 + 3^21 = 5^15` | 30,517,578,125 | 01:04:38 |
+| 276 | `881^2 + 105^4 + 7^8 + 4^10 = 3^17` | 129,140,163 | 01:04:38 |
+| 277 | `92897^2 + 2034^3 + 7^7 + 2^27 = 4^17` | 17,179,869,184 | 01:04:38 |
+| 278 | `2425^2 + 30^4 + 12^7 + 2^19 = 3^16` | 43,046,721 | 01:04:38 |
+| 279 | `162513^2 + 1441^3 + 4^10 + 7^11 = 3^22` | 31,381,059,609 | 01:04:39 |
+| 280 | `33713^2 + 61^4 + 11^6 + 6^9 = 3^19` | 1,162,261,467 | 01:04:39 |
+| 281 | `554^3 + 26^4 + 7^7 + 10^8 + 9^10 + 2^29 = 4^16` | 4,294,967,296 | 01:04:39 |
+| 282 | `933^3 + 63^4 + 17^5 + 5^12 + 2^18 = 4^15` | 1,073,741,824 | 01:04:39 |
+| 283 | `34625^2 + 97^5 + 25^6 + 12^8 = 3^21` | 10,460,353,203 | 01:04:40 |
+| 284 | `9011^2 + 18^5 + 12^7 + 4^14 + 2^16 = 3^18` | 387,420,489 | 01:04:40 |
+| 285 | `384747^2 + 79^5 + 14^8 + 2^13 + 3^14 = 5^16` | 152,587,890,625 | 01:04:40 |
+| 286 | `8493^2 + 116^4 + 6^5 + 2^27 = 3^18` | 387,420,489 | 01:04:40 |
+| 287 | `116780^2 + 1053^3 + 11^9 + 2^24 = 4^17` | 17,179,869,184 | 01:04:41 |
+| 288 | `74445^2 + 14^6 + 6^7 + 8^8 + 2^29 = 5^14` | 6,103,515,625 | 01:04:41 |
+| 289 | `1153^2 + 125^4 + 11^8 + 10^10 + 2^19 = 3^21` | 10,460,353,203 | 01:04:41 |
+| 290 | `49358^2 + 98^4 + 9^7 + 3^21 + 2^26 = 6^13` | 13,060,694,016 | 01:04:41 |
+| 291 | `285^4 + 13^5 + 26^6 + 3^10 + 4^12 + 5^14 + 2^25 = 6^13` | 13,060,694,016 | 01:04:42 |
+| 292 | `1847^3 + 52^5 + 38^7 + 9^8 + 4^13 + 2^14 + 3^22 = 5^16` | 152,587,890,625 | 01:04:42 |
+
+## Table A. Minimal representations, cases 293–312
+
+The minimum $3^{25}$ in case 293 exceeds $5^{17}$ in cases 92, 152 and 165.
+
+| Case | Equation | Common value N | UTC+8 |
+|---|---|---:|---:|
+| 293 | `915941^2 + 67^4 + 45^6 + 2^24 = 3^25` | 847,288,609,443 | 01:04:42 |
+| 294 | `138846^2 + 2216^3 + 5^13 + 2^17 = 9^11` | 31,381,059,609 | 01:04:43 |
+| 295 | `10249^2 + 61^5 + 21^6 + 3^14 + 2^25 = 8^10` | 1,073,741,824 | 01:04:43 |
+| 296 | `3926^3 + 13^5 + 25^7 + 7^9 + 6^11 + 3^19 + 2^29 = 8^12` | 68,719,476,736 | 01:04:44 |
+| 297 | `1559^3 + 263^4 + 66^5 + 31^7 + 3^22 = 4^18` | 68,719,476,736 | 01:04:44 |
+| 298 | `735^3 + 26^4 + 25^6 + 12^8 + 2^21 = 8^10` | 1,073,741,824 | 01:04:45 |
+| 299 | `146437^2 + 1644^3 + 4^12 + 2^25 = 11^10` | 25,937,424,601 | 01:04:45 |
+| 300 | `17283^2 + 18^6 + 12^7 + 4^12 + 2^21 = 9^9` | 387,420,489 | 01:04:45 |
+| 301 | `15336^2 + 238^4 + 2^11 + 3^16 = 9^10` | 3,486,784,401 | 01:04:46 |
+| 302 | `9707^2 + 85^4 + 7^7 + 2^26 = 11^8` | 214,358,881 | 01:04:46 |
+| 303 | `14847^2 + 6^7 + 10^9 + 8^10 + 4^14 = 15^8` | 2,562,890,625 | 01:04:47 |
+| 304 | `2930^2 + 75^3 + 3^18 + 2^25 = 12^8` | 429,981,696 | 01:04:48 |
+| 305 | `254244^2 + 21^7 + 10^8 + 6^12 + 3^13 = 16^9` | 68,719,476,736 | 01:04:49 |
+| 306 | `1408^3 + 56^5 + 15^9 + 8^11 + 3^12 + 2^31 = 34^7` | 52,523,350,144 | 01:04:49 |
+| 307 | `4574^2 + 510^4 + 13^9 + 2^25 = 23^8` | 78,310,985,281 | 01:04:51 |
+| 308 | `20859^2 + 16^7 + 6^10 + 4^15 + 2^19 = 35^6` | 1,838,265,625 | 01:04:51 |
+| 309 | `3800^3 + 28^4 + 13^9 + 2^15 + 3^21 = 150^5` | 75,937,500,000 | 01:04:52 |
+| 310 | `119960^2 + 52^5 + 4^15 + 3^22 + 2^32 = 61^6` | 51,520,374,361 | 01:04:53 |
+| 311 | `1234^3 + 15^6 + 14^7 + 6^9 + 2^26 = 73^5` | 2,073,071,593 | 01:04:54 |
+| 312 | `583^3 + 68^4 + 2^10 + 4^15 + 3^18 = 70^5` | 1,680,700,000 | 01:04:54 |
+
+## Table A. Minimal representations, cases 313–331
+
+Case 327 contains a 32nd power. Its minimum common value is $130^5$.
+
+| Case | Equation | Common value N | UTC+8 |
+|---|---|---:|---:|
+| 313 | `17166^2 + 10^8 + 4^10 + 7^11 = 75^5` | 2,373,046,875 | 01:04:56 |
+| 314 | `48550^2 + 114^5 + 5^12 + 3^15 + 2^18 = 30^7` | 21,870,000,000 | 01:04:56 |
+| 315 | `944^3 + 20^5 + 4^7 + 2^13 + 3^16 = 31^6` | 887,503,681 | 01:04:57 |
+| 316 | `525^3 + 126^4 + 6^12 + 4^16 + 3^19 + 2^20 = 26^7` | 8,031,810,176 | 01:04:58 |
+| 317 | `2864^3 + 92^4 + 5^9 + 4^13 + 3^19 = 54^6` | 24,794,911,296 | 01:04:59 |
+| 318 | `52534^2 + 14^9 + 11^10 + 3^17 + 2^32 = 140^5` | 53,782,400,000 | 01:05:00 |
+| 319 | `100507^2 + 23^7 + 18^8 + 4^14 + 2^15 = 54^6` | 24,794,911,296 | 01:05:01 |
+| 320 | `37466^2 + 10^9 + 9^10 + 3^15 + 2^16 = 90^5` | 5,904,900,000 | 01:05:03 |
+| 321 | `6308^2 + 14^5 + 6^10 + 3^16 + 2^22 = 23^6` | 148,035,889 | 01:05:04 |
+| 322 | `3044^3 + 6^5 + 28^6 + 3^20 + 2^32 = 437^4` | 36,469,158,961 | 01:05:05 |
+| 323 | `376^2 + 6^8 + 3^10 + 4^13 + 2^24 = 21^6` | 85,766,121 | 01:05:07 |
+| 324 | `116968^2 + 5^8 + 8^9 + 4^12 + 2^23 = 49^6` | 13,841,287,201 | 01:05:08 |
+| 325 | `136^3 + 66^4 + 7^9 + 3^10 + 2^21 = 20^6` | 64,000,000 | 01:05:10 |
+| 326 | `2878^2 + 51^4 + 4^10 + 3^15 + 2^25 = 20^6` | 64,000,000 | 01:05:12 |
+| 327 | `1323^3 + 12^4 + 4^10 + 5^15 + 2^32 = 130^5` | 37,129,300,000 | 01:05:14 |
+| 328 | `101112^2 + 14^8 + 7^10 + 4^16 + 2^31 = 113^5` | 18,424,351,793 | 01:05:16 |
+| 329 | `28411^2 + 7^8 + 5^11 + 3^18 = 188^4` | 1,249,198,336 | 01:05:20 |
+| 330 | `81853^2 + 17^8 + 4^9 + 7^10 + 2^26 = 107^5` | 14,025,517,307 | 01:05:24 |
+| 331 | `2039^3 + 48^4 + 6^9 + 5^10 + 2^29 = 98^5` | 9,039,207,968 | 01:05:28 |
+
+## Table A. Minimal representations, cases 332–348
+
+Cases 332, 333 and 334 each have two minimizers. In each pair the multisets of evaluated powers on the left differ.
+
+| Case | Equation | Common value N | UTC+8 |
+|---|---|---:|---:|
+| 332a | `102971^2 + 104^4 + 2^7 + 14^9 = 3^22` | 31,381,059,609 | 01:05:33 |
+| 332b | `93885^2 + 154^4 + 30^7 + 8^9 = 3^22` | 31,381,059,609 | 01:05:33 |
+| 333a | `1603^3 + 12^4 + 47^5 + 25^7 + 2^23 = 3^21` | 10,460,353,203 | 01:05:34 |
+| 333b | `1799^3 + 81^4 + 11^5 + 24^7 + 2^23 = 3^21` | 10,460,353,203 | 01:05:34 |
+| 334a | `143102^2 + 710^4 + 7^10 + 3^11 + 2^18 = 4^19` | 274,877,906,944 | 01:05:34 |
+| 334b | `461370^2 + 417^4 + 5^10 + 9^11 + 3^18 = 4^19` | 274,877,906,944 | 01:05:34 |
+| 335 | `537^3 + 112^4 + 7^7 + 4^13 + 2^16 = 52^5` | 380,204,032 | 01:05:34 |
+| 336 | `327^3 + 5^6 + 4^8 + 7^9 + 3^10 + 2^24 = 98^4` | 92,236,816 | 01:05:37 |
+| 337 | `49^5 + 17^7 + 4^8 + 5^9 + 3^18 = 54^4 + 8^10 + 2^13` | 1,082,253,072 | 01:05:38 |
+| 338 | `8^11 + 6^12 + 4^13 + 2^20 = 435^3 + 243^4 + 5^14 + 3^19` | 10,834,874,368 | 01:05:38 |
+| 339 | `534^3 + 304^4 + 11^9 + 2^19 = 9^10 + 5^14 + 4^15 + 3^18` | 11,051,462,339 | 01:05:38 |
+| 340 | `2623^2 + 356^3 + 2^20 = 10^7 + 3^16` | 53,046,721 | 01:05:39 |
+| 341 | `1038^3 + 30^6 + 15^8 = 14^7 + 5^10 + 4^16 + 2^17` | 4,410,277,497 | 01:05:39 |
+| 342 | `4370^2 + 14^5 + 3^16 = 5^9 + 6^10 + 2^18` | 62,681,445 | 01:05:39 |
+| 343 | `14219^2 + 6^9 = 592^3 + 3^14` | 212,257,657 | 01:05:39 |
+| 344 | `174^3 + 86^4 + 20^5 + 2^13 = 5^11 + 3^15` | 63,177,032 | 01:05:40 |
+| 345 | `5572^2 + 30^6 + 7^10 + 2^19 = 10^9 + 3^16` | 1,043,046,721 | 01:05:40 |
+| 346 | `9^9 + 2^12 + 3^20 = 546^3 + 93^4 + 15^8 + 4^15` | 3,874,208,986 | 01:05:40 |
+| 347 | `132^3 + 4^9 + 5^12 = 109^4 + 14^7 + 2^17` | 246,702,737 | 01:05:41 |
+| 348 | `18318^2 + 12^6 + 11^7 + 3^14 = 6^11 + 2^13` | 362,805,248 | 01:05:41 |
+
+## Table A. Minimal representations, cases 349–368
+
+Case 360 has three terms on the left and four on the right. Indecomposability excludes a split into two smaller equalities.
+
+| Case | Equation | Common value N | UTC+8 |
+|---|---|---:|---:|
+| 349 | `33392^2 + 1141^3 + 3^21 = 6^13 + 2^17` | 13,060,825,088 | 01:05:41 |
+| 350 | `123^5 + 5^12 + 2^24 = 166084^2 + 13^8 + 3^15` | 28,413,974,684 | 01:05:41 |
+| 351 | `17962^2 + 53^5 + 10^6 + 2^23 = 6^11 + 3^18` | 750,217,545 | 01:05:42 |
+| 352 | `19^6 + 18^7 + 9^11 + 3^16 = 35^4 + 69^5 + 5^15 + 2^18` | 32,083,372,243 | 01:05:42 |
+| 353 | `1062^2 + 6^5 + 2^30 = 181^4 + 3^13` | 1,074,877,444 | 01:05:42 |
+| 354 | `10592^2 + 4^14 + 3^17 = 28^6 + 11^7 + 2^23` | 509,766,083 | 01:05:42 |
+| 355 | `11^5 + 10^8 + 4^16 = 56856^2 + 2^18 + 3^19` | 4,395,128,347 | 01:05:43 |
+| 356 | `89^4 + 5^11 + 2^28 = 322^3 + 51^5 + 3^13` | 380,005,822 | 01:05:43 |
+| 357 | `639^3 + 10^8 + 3^16 = 51^5 + 6^9 + 5^11 + 2^15` | 403,963,840 | 01:05:43 |
+| 358 | `17579^2 + 4^13 + 3^17 = 55^5 + 5^9 + 2^15` | 505,270,268 | 01:05:43 |
+| 359 | `53668^2 + 18^7 + 9^8 = 39^6 + 2^24` | 3,535,520,977 | 01:05:44 |
+| 360 | `4^9 + 5^12 + 3^13 = 584^3 + 57^4 + 11^7 + 2^24` | 245,997,092 | 01:05:44 |
+| 361 | `6^10 + 5^13 + 2^27 = 32166^2 + 52^5 + 3^12` | 1,415,387,029 | 01:05:44 |
+| 362 | `20^7 + 3^16 + 2^27 = 37503^2 + 18^6 + 4^12` | 1,457,264,449 | 01:05:45 |
+| 363 | `12^8 + 4^12 + 5^14 = 357^3 + 83^5 + 37^6 + 2^13` | 6,550,274,537 | 01:05:45 |
+| 364 | `951^3 + 4^14 + 2^27 = 36^4 + 3^7 + 7^9 + 5^13` | 1,262,738,535 | 01:05:45 |
+| 365 | `76^5 + 10^7 + 3^20 + 2^23 = 77289^2 + 4^13` | 6,040,698,385 | 01:05:46 |
+| 366 | `6^6 + 10^9 + 7^12 + 2^23 = 120753^2 + 4^14` | 14,849,722,465 | 01:05:46 |
+| 367 | `146^3 + 91^4 + 3^15 + 2^22 = 7^9 + 4^10 + 5^11` | 90,230,308 | 01:05:46 |
+| 368 | `105^4 + 9^6 + 2^27 = 3487^2 + 5^12` | 256,299,794 | 01:05:47 |
+
+## Table A. Minimal representations, cases 369–387
+
+Table B gives the second distinct value for each of cases 383–387.
+
+| Case | Equation | Common value N | UTC+8 |
+|---|---|---:|---:|
+| 369 | `12077^2 + 146^4 + 2^24 = 18^7 + 3^14` | 617,003,001 | 01:05:47 |
+| 370 | `66^4 + 14^6 + 10^8 + 2^27 = 255^3 + 5^12` | 260,722,000 | 01:05:48 |
+| 371 | `71129^2 + 26^6 + 2^32 = 181^4 + 8^11` | 9,663,217,713 | 01:05:48 |
+| 372 | `47180^2 + 15^9 + 6^13 + 4^17 + 3^24 = 204^5 + 2^25` | 353,339,411,456 | 01:05:48 |
+| 373 | `17^7 + 7^8 + 5^9 + 2^21 = 711^3 + 8^6 + 6^10` | 420,153,751 | 01:05:49 |
+| 374 | `10^9 + 8^12 + 3^19 = 1233^3 + 52^5 + 63^6 + 5^14` | 70,881,738,203 | 01:05:49 |
+| 375 | `93202^2 + 22^6 + 2^27 = 93^5 + 7^11` | 8,934,210,436 | 01:05:50 |
+| 376 | `88^4 + 111^5 + 21^7 + 11^8 + 4^14 = 13^9 + 8^11` | 19,194,433,965 | 01:05:50 |
+| 377 | `215^4 + 77^6 + 3^23 + 2^29 = 6717^3 + 4^11 + 6^12` | 305,239,180,453 | 01:05:51 |
+| 378 | `10534^2 + 9^6 + 3^15 + 2^23 = 4^7 + 8^9` | 134,234,112 | 01:05:51 |
+| 379 | `10^7 + 7^10 + 5^11 + 3^13 + 2^25 = 101^4 + 47^5 + 9^8` | 376,452,129 | 01:05:52 |
+| 380 | `483^4 + 6^11 + 2^31 = 45367^2 + 22^8` | 56,934,038,225 | 01:05:53 |
+| 381 | `70685^2 + 2^12 + 4^17 = 26^5 + 53^6` | 22,176,242,505 | 01:05:53 |
+| 382 | `88^5 + 9^9 + 2^28 = 77027^2 + 4^7` | 5,933,175,113 | 01:05:54 |
+| 383 | `2479^2 + 69^3 + 2^18 = 5^9 + 3^14` | 6,736,094 | 01:05:55 |
+| 384 | `3376^2 + 12^5 + 3^8 = 15^6 + 2^18` | 11,652,769 | 01:05:55 |
+| 385 | `4072^2 + 8^8 + 4^12 = 7^9 + 5^10 + 2^14` | 50,135,616 | 01:05:56 |
+| 386 | `127^2 + 8^8 + 2^13 = 63^4 + 4^10` | 16,801,537 | 01:05:56 |
+| 387 | `25^6 + 5^7 + 2^8 + 3^16 = 319^3 + 48^5` | 287,265,727 | 01:05:57 |
+
 ## Table B. Successive values, cases 141–225
 
 We repeat each minimum for comparison. Each rank refers to a distinct common value within the same case. Ties share a rank. Timestamps do not affect this ordering.
@@ -336,11 +496,33 @@ Case 272 has two representations at its second distinct common value. Both have 
 | 272 / 2 | `1368^3 + 47^4 + 2^6 = 8^7 + 15^8` | 2,564,987,777 | 00:55:03 |
 | 272 / 2 | `868^3 + 209^4 + 12^6 = 8^7 + 15^8` | 2,564,987,777 | 00:55:03 |
 
+## Table B. Successive values, cases 335–387
+
+In case 336 all three values are fourth powers. Ordering the right-hand bases orders their common values.
+
+| Case / Rank | Equation | Common value N | UTC+8 |
+|---|---|---:|---:|
+| 335 / 1 | `537^3 + 112^4 + 7^7 + 4^13 + 2^16 = 52^5` | 380,204,032 | 01:05:34 |
+| 335 / 2 | `133^3 + 43^4 + 17^7 + 2^13 + 3^16 = 54^5` | 459,165,024 | 01:05:34 |
+| 336 / 1 | `327^3 + 5^6 + 4^8 + 7^9 + 3^10 + 2^24 = 98^4` | 92,236,816 | 01:05:37 |
+| 336 / 2 | `330^3 + 24^6 + 5^8 + 7^9 + 4^10 + 2^24 = 130^4` | 285,610,000 | 01:05:37 |
+| 336 / 3 | `415^3 + 26^6 + 5^8 + 8^9 + 6^10 + 2^24 = 156^4` | 592,240,896 | 01:05:37 |
+| 383 / 1 | `2479^2 + 69^3 + 2^18 = 5^9 + 3^14` | 6,736,094 | 01:05:55 |
+| 383 / 2 | `1057^2 + 238^3 + 2^18 = 6^9 + 3^14` | 14,860,665 | 01:05:55 |
+| 384 / 1 | `3376^2 + 12^5 + 3^8 = 15^6 + 2^18` | 11,652,769 | 01:05:55 |
+| 384 / 2 | `15188^2 + 24^5 + 7^8 = 25^6 + 2^18` | 244,402,769 | 01:05:55 |
+| 385 / 1 | `4072^2 + 8^8 + 4^12 = 7^9 + 5^10 + 2^14` | 50,135,616 | 01:05:56 |
+| 385 / 2 | `6037^2 + 6^8 + 4^12 = 7^9 + 5^10 + 3^14` | 54,902,201 | 01:05:56 |
+| 386 / 1 | `127^2 + 8^8 + 2^13 = 63^4 + 4^10` | 16,801,537 | 01:05:56 |
+| 386 / 2 | `4753^2 + 10^8 + 2^13 = 105^4 + 4^10` | 122,599,201 | 01:05:56 |
+| 387 / 1 | `25^6 + 5^7 + 2^8 + 3^16 = 319^3 + 48^5` | 287,265,727 | 01:05:57 |
+| 387 / 2 | `10^6 + 20^7 + 13^8 + 2^16 = 545^3 + 72^5` | 2,096,796,257 | 01:05:59 |
+
 ## 5. Checking the order of successive values
 
-For each of the 14 cases, repeat the exhaustive check in Section 4 up to its largest listed value. Cases 143 and 271 each give three distinct values and the other 12 give two. All representations through each bound are listed, including 15 at rank 2 and two at rank 3.
+For each of the 21 cases, repeat the exhaustive check in Section 4 up to its largest listed value. Cases 143, 271 and 336 each give three distinct values and the other 18 give two. All representations through each bound are listed, including 22 at rank 2 and three at rank 3.
 
-Run `python verify_followups.py` to verify the ranks. The 17 additional rows bring the total to 201 representations, 174 common values and 199 pairs of multisets of evaluated powers.
+Run `python verify_followups.py` to verify the ranks. The 25 additional rows bring the total to 327 representations, 264 common values and 325 pairs of multisets of evaluated powers.
 
 [Minima](minima.csv) · [Further representations](followups.csv) · [Verify minima](verify_minima.py) · [Verify ranks](verify_followups.py)
 
