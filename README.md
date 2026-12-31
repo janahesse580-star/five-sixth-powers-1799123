@@ -1,6 +1,6 @@
 # Primitive equalities between sums of powers
 
-这里记录四组正整数幂和等式。每组都给出本机记录时间、精确验算和计算最小值。搜索允许同侧底数重复，忽略同侧排列，要求全部底数的最大公约数为 1。唯一性只针对各项最小值和注明的有限搜索范围。
+这里记录七组正整数幂和等式。每组都给出本机记录时间、精确验算和计算最小值。搜索允许同侧底数重复，忽略同侧排列，要求全部底数的最大公约数为 1。唯一性只针对各项最小值和注明的有限搜索范围。
 
 The timestamps below refer to local search records. Each minimum is computational. Repetitions within a side are allowed, and permutations within a side count as one solution.
 
@@ -10,6 +10,9 @@ The timestamps below refer to local search records. Each minimum is computationa
 | 五个六次方 | 一个四次方 | 10477156291011763401818641 |
 | 三个六次方 | 两个立方 | 3064403666 |
 | 四个五次方 | 一个四次方 | 1208453376249856 |
+| 九个七次方 | 一个五次方 | 8680701550707 |
+| 六个六次方 | 四个八次方 | 316038498 |
+| 五个六次方 | 四个八次方 | 2297284834 |
 
 ## Cube / 立方
 
@@ -171,7 +174,7 @@ Write $E$ for the largest base on the left and $y$ for the base on the right. Po
 
 记左侧最大底数为 $E$，右侧底数为 $y$。由于各项均为正，若 $y\le5896$，则 $E\le1038$。若 $E\le1032$，则 $y\le8272$。这两种情形均落在上述矩形内。独立程序按两项五次方之和配对，保留所有同值组合，以完整整数核验等式和最大公约数。矩形内仅有这一组本原解，唯一达到表中三项最小值。
 
-### Exact checks for the last two identities / 后两组等式的整数验算
+### Exact checks for the two preceding identities / 上述两组等式的整数验算
 
 ```python
 from math import gcd
@@ -190,3 +193,118 @@ assert sum(x**5 for x in xs) == 5896**4 == 1208453376249856
 assert 1038**5 < 5896**4 < 1039**5
 assert 8272**4 <= 4*1032**5 < 8273**4
 ```
+
+## Three mixed-power minima / 三组混合幂和的计算最小值
+
+All times below are on **2026-12-31 (UTC+8)**. The columns give the earliest retained local search hit and the later entry in the desktop application's main results database.
+
+以下均为 **2026 年 12 月 31 日的北京时间**。两列时间分别取自本机现存的命中记录和桌面程序正式结果库。
+
+| Case / 题型 | Earliest local record / 最早可核实命中 | Main database / 正式入库 |
+|---|---|---|
+| A · 九个七次方之和等于一个五次方 | 20:23:15 | 20:31:40 |
+| B · 六个六次方之和等于四个八次方之和 | 20:30:03 | 20:31:41 |
+| C · 五个六次方之和等于四个八次方之和 | 20:30:03 | 20:31:41 |
+
+### A · Nine seventh powers equal a fifth power / 九个七次方之和等于一个五次方
+
+```text
+13^7 + 21^7 + 28^7 + 43^7 + 49^7 + 51^7 + 51^7 + 55^7 + 64^7 = 387^5 = 8680701550707
+```
+
+The base 51 occurs twice. The smaller right base 232 admits a representation whose ten bases have gcd 4.
+
+底数 51 出现两次。本题的最小值针对本原解。右侧底数为 232 时也有一种表示，但它的十个底数的最大公约数为 4。
+
+### B · Six sixth powers equal four eighth powers / 六个六次方之和等于四个八次方之和
+
+```text
+2^6 + 8^6 + 8^6 + 11^6 + 13^6 + 26^6 = 1^8 + 6^8 + 10^8 + 11^8 = 316038498
+```
+
+The base 8 occurs twice on the left. The two occurrences of 11 have different exponents. 左侧的底数 8 出现两次。两侧的底数 11 分别取六次方和八次方。
+
+### C · Five sixth powers equal four eighth powers / 五个六次方之和等于四个八次方之和
+
+```text
+12^6 + 17^6 + 26^6 + 31^6 + 32^6 = 2^8 + 7^8 + 13^8 + 14^8 = 2297284834
+```
+
+All nine bases are distinct. The search also included repeated bases. 这组解的九个底数互不相同，搜索范围也包含底数重复的情况。
+
+### Minima and bounds / 最小值与复核范围
+
+For each equation let $N$ be the common value, $X$ the largest base on the left and $Y$ the largest base on the right. With positive bases, overall gcd 1 and permutations within each side ignored, the displayed solution uniquely attains **each** minimum in its row.
+
+记 $N$ 为公共值，$X$、$Y$ 分别为左侧和右侧的最大底数。要求底数均为正整数，全部底数的最大公约数为 1，忽略同侧排列。每行的三个最小值都由对应等式唯一取得。这里的唯一性仅针对最小值。
+
+| Case | Minimum $N$ | Minimum $X$ | Minimum $Y$ | Search bound $M$ / 公共值上界 | Base bounds / 底数上界 |
+|---|---:|---:|---:|---:|---:|
+| A | 8,680,701,550,707 | 64 | 387 | 39,582,418,599,936 | 87 / 524 |
+| B | 316,038,498 | 26 | 11 | 1,853,494,656 | 35 / 14 |
+| C | 2,297,284,834 | 32 | 14 | 5,903,156,224 | 42 / 16 |
+
+For $m$ terms of exponent $p$ on the left and $k$ terms of exponent $q$ on the right, denote the proposed minima by $N_0,X_0,Y_0$. Any improvement or tie in at least one column has $N\le M=\max(mX_0^p,kY_0^q)$. If $N>N_0$ and $Y>Y_0$, only $X\le X_0$ can still qualify. The check below retains all representations of each partial sum. It finds exactly one primitive candidate per row even without filtering out equal proper subsums.
+
+设左侧为 $m$ 个 $p$ 次方，右侧为 $k$ 个 $q$ 次方，候选最小值为 $N_0,X_0,Y_0$。若 $X\le X_0$，则 $N\le mX_0^p$。若 $Y\le Y_0$，则 $N\le kY_0^q$。这两个上界也都覆盖 $N_0$。因此表中的 $M$ 足以包含能改进或追平任一指标的全部解。若公共值和右侧最大底数都已超过候选值，只需检查左侧最大底数不超过 $X_0$ 的情况。下方程序保留同一部分和的全部表示。即使不剔除两侧有相等真子和的等式，每题也只有所列这一组本原解能达到上述比较条件。
+
+The right-hand values also occur in the OEIS tables for [fifth powers, index 387](https://oeis.org/A000584/b000584.txt) and [sums of four positive eighth powers, indices 891 and 2180](https://oeis.org/A003382/b003382.txt). These tables list the values without the left-hand representations.
+
+右侧对应的两个 OEIS 数表已收录这些公共值，表内未列出这里的左侧表示。
+
+<details>
+<summary>Reproduce the three minimum checks with Python 3.9+ / 用 Python 3.9 及以上版本复核三组最小值</summary>
+
+```python
+from bisect import bisect_left, bisect_right
+from collections import defaultdict
+from itertools import combinations_with_replacement as tuples
+from math import gcd
+
+def verify(a, p, b, q, n, limit, u, v):
+    m, k = len(a), len(b)
+    A, B = max(a), max(b)
+    assert sum(x**p for x in a) == n == sum(y**q for y in b)
+    assert gcd(*a, *b) == 1
+    assert limit == max(m*A**p, k*B**q)
+    assert u**p <= limit < (u+1)**p and v**q <= limit < (v+1)**q
+    P = [x**p for x in range(u+1)]
+    # Index the smallest d bases. The final m-d+1 bases are all >= x_d.
+    d = 4 if m == 9 else 3
+    h = bisect_right(P, (limit-d+1)//(m-d+1))
+    table = defaultdict(list)
+    for t in tuples(range(1, h), d):
+        table[sum(P[i] for i in t)].append(t)
+
+    def match(r, z, cap):
+        if r == d:
+            for t in table.get(z, ()):
+                if t[-1] <= cap:
+                    yield t
+            return
+        lo = bisect_left(P, (z+r-1)//r, 1, cap+1)
+        hi = bisect_right(P, z-r+1, 1, cap+1)
+        for x in range(lo, hi):
+            for t in match(r-1, z-P[x], x):
+                yield t+(x,)
+
+    rivals = []
+    for t in tuples(range(1, v+1), k):
+        N = sum(y**q for y in t)
+        if N > limit:
+            continue
+        cap = u if N <= n or t[-1] <= B else A
+        for s in match(m, N, cap):
+            if gcd(*s, *t) == 1:
+                rivals.append((s, t))
+    assert rivals == [(a, b)]
+
+verify((13,21,28,43,49,51,51,55,64), 7, (387,), 5,
+       8680701550707, 39582418599936, 87, 524)
+verify((2,8,8,11,13,26), 6, (1,6,10,11), 8,
+       316038498, 1853494656, 35, 14)
+verify((12,17,26,31,32), 6, (2,7,13,14), 8,
+       2297284834, 5903156224, 42, 16)
+```
+
+</details>
