@@ -1,10 +1,10 @@
 # Primitive equalities between sums of powers
 
-**303 组本原解 · 70 种题型**　[五个六次方之和](#five-sixth-powers) · [第二批](#batch-2) · [第一批最小值](#minima) · [第一批等式](#results) · [七组详例](#examples)
+**304 组本原解 · 71 种题型**　[五个六次方之和](#five-sixth-powers) · [第二批](#batch-2) · [第一批最小值](#minima) · [第一批等式](#results) · [七组详例](#examples)
 
 取正整数，允许底数重复。所有底数的最大公约数为 1，左右两侧没有相等的非空真子和。同侧、同指数的项互换视为同一组。表中最小值均由有限范围的整数穷举确定。时间为本机记录时间，统一采用北京时间（UTC+8）。
 
-This collection contains 303 different primitive equalities in 70 families. Positive bases may repeat. Only permutations among terms with the same exponent on the same side are ignored. The overall gcd is one and there are no equal nonempty proper subsums across the two sides. Minima are computational. Times are local search records (UTC+8).
+This collection contains 304 different primitive equalities in 71 families. Positive bases may repeat. Only permutations among terms with the same exponent on the same side are ignored. The overall gcd is one and there are no equal nonempty proper subsums across the two sides. Minima are computational. Times are local search records (UTC+8).
 
 ## Five sixth powers
 
@@ -142,11 +142,21 @@ N、X、Y 标出该组达到的最小值。Y= 表示并列，横线表示三项�
 | 60 | 22:11:21 | `10092^3 + 245^4 + 64^7 = 9^6 + 26^9` | 5429504210417 | Y |
 | 61 | 22:11:25 | `1149^4 + 6^8 + 22^9 + 16^10 = 2^5 + 23^6 + 14^11` | 4049713205585 | Y= |
 
+### 第 36 题 · 续跑
+
+**2026-12-31 22:15:49（UTC+8）**，本机连续搜至 $B=12$。
+
+```text
+26^5 + 73^5 + 100^5 + 105^5 + 122^5 = 2^10 + 11^10 + 11^10 = 51874850226
+```
+
+这组解同时唯一达到最小公共值 $N=51{,}874{,}850{,}226$、最小左侧最大底数 $X=122$ 和最小右侧最大底数 $Y=11$。独立补查至 $13^{10}$，覆盖了 $5\cdot122^5$ 和 $3\cdot11^{10}$ 两个比较上界。补查区间另外两组均未达到上述最小值。
+
 ## Minima
 
 ### 第一批 · 43 道题的计算最小值
 
-第一批有 242 组等式，对应 228 个不同的公共值。七组详例中有三组也在第一批表中，汇总时只计一次。加上第二批的 56 组和平方一组，共 303 组。
+第一批有 242 组等式，对应 228 个不同的公共值。七组详例中有三组也在第一批表中，汇总时只计一次。加上第二批 56 组、续跑第 36 题一组和平方一组，共 304 组。
 
 ### 怎样读表
 
