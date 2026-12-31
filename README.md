@@ -1,10 +1,10 @@
 # Primitive equalities between sums of powers
 
-**325 组本原解 · 81 种题型**　[五个六次方之和](#five-sixth-powers) · [第三批](#batch-3) · [第二批](#batch-2) · [第一批最小值](#minima) · [第一批等式](#results) · [七组详例](#examples)
+**326 组本原解 · 82 种题型**　[五个六次方之和](#five-sixth-powers) · [第三批](#batch-3) · [第二批](#batch-2) · [第一批最小值](#minima) · [第一批等式](#results) · [七组详例](#examples)
 
 取正整数，允许底数重复。所有底数的最大公约数为 1，左右两侧没有相等的非空真子和。同侧、同指数的项互换视为同一组。表中最小值均由有限范围的整数穷举确定。时间为本机记录时间，统一采用北京时间（UTC+8）。
 
-This collection contains 325 different primitive equalities in 81 families. Positive bases may repeat. Only permutations among terms with the same exponent on the same side are ignored. The overall gcd is one and there are no equal nonempty proper subsums across the two sides. Minima are computational. Times are local search records (UTC+8).
+This collection contains 326 different primitive equalities in 82 families. Positive bases may repeat. Only permutations among terms with the same exponent on the same side are ignored. The overall gcd is one and there are no equal nonempty proper subsums across the two sides. Minima are computational. Times are local search records (UTC+8).
 
 ## Five sixth powers
 
@@ -21,6 +21,14 @@ $a^6+b^6+c^6+d^6+e^6=y^k$
 $$6^6+6^6+6^6+7^6+12^6=1801^2=3{,}243{,}601.$$
 
 允许重复时，平方一行的右侧底数最小，且只有这一组达到。因为 $13^6>1801^2$，只需枚举 $1$ 至 $12$ 中全部 4,368 个非降五元组。逐个对六次方和取整数平方根并回代，只得到表中这一组。立方和四次方的验算见下方详例。
+
+### 补录 · 七个六次方之和等于一个五次方
+
+$$19^6+54^6+57^6+2\cdot68^6+85^6+90^6=259^5=1{,}165{,}463{,}885{,}299.$$
+
+初筛日志保存于 **2026-12-31 19:58:52（UTC+8）**。该时间为批次文件写入时间。两项底数同为 68，全部底数的最大公约数为 1。
+
+两套程序分别枚举 $1\le y\le327$，都只得到上面一组本原解。任何左侧最大底数不超过 90 的解都满足 $y^5\le 7\cdot90^6=3{,}720{,}087{,}000{,}000<327^5$。因此这组解同时唯一达到最小公共值、最小左侧最大底数 90 和最小右侧底数 259。
 
 ## Batch 3
 
@@ -222,7 +230,7 @@ N、X、Y 标出该组达到的最小值。Y= 表示并列，横线表示三项�
 
 ### 第一批 · 43 道题的计算最小值
 
-第一批有 242 组等式，对应 228 个不同的公共值。七组详例中有三组也在第一批表中，汇总时只计一次。加上第二批 56 组、续跑第 36 题一组、平方一组和第三批 21 组，共 325 组。
+第一批有 242 组等式，对应 228 个不同的公共值。七组详例中有三组也在第一批表中，汇总时只计一次。加上第二批 56 组、续跑第 36 题一组、平方一组、第三批 21 组和七项补录一组，共 326 组。
 
 ### 怎样读表
 
