@@ -1,6 +1,15 @@
-# A cube and a fourth power as sums of five sixth powers
+# Primitive equalities between sums of powers
 
-下面分别给出立方与四次方的本原解。每组等式的左侧都是五个互异正整数的六次方之和。
+这里记录四组正整数幂和等式。每组都给出本机记录时间、精确验算和计算最小值。搜索允许同侧底数重复，忽略同侧排列，要求全部底数的最大公约数为 1。唯一性只针对各项最小值和注明的有限搜索范围。
+
+The timestamps below refer to local search records. Each minimum is computational. Repetitions within a side are allowed, and permutations within a side count as one solution.
+
+| 左侧 / Left | 右侧 / Right | 公共值 / Common value |
+|---|---|---:|
+| 五个六次方 | 一个立方 | 886027639993911220596013112920003 |
+| 五个六次方 | 一个四次方 | 10477156291011763401818641 |
+| 三个六次方 | 两个立方 | 3064403666 |
+| 四个五次方 | 一个四次方 | 1208453376249856 |
 
 ## Cube / 立方
 
@@ -107,3 +116,77 @@ Thus $y\le 2{,}376{,}361$. The search therefore includes every possible improvem
 模 8、9、7 的六次幂余数都只能为 0 或 1。由本原性可知 $y$ 与 42 互素，且左侧恰有一个奇数 $u$。其余四项的六次幂均可被 64 整除。枚举满足上述同余的 $u$，将其余四个底数各除以 2，按非降序穷举四项表示。每一步都保留相等项，最后用整数回代并检查最大公约数。
 
 原搜索覆盖全段。复核时独立重算了前 1,000 个底数。其后的 179,578 个连续分块截至 2,376,364，原始日志与存档逐块吻合。独立重算初筛后的候选对 $(y,u)$ 共 302,268,510 个，各块计数均吻合。另一套验证程序仅对命中附近、上界等选定区间做了抽查。
+
+## Three sixth powers equal two cubes / 三个六次方之和等于两个立方之和
+
+Local search record / 本机结果记录时间　2026-12-31 20:07:26 (UTC+8)
+
+```text
+7^6 + 31^6 + 36^6 = 793^3 + 1369^3 = 3064403666
+```
+
+The common integer **3,064,403,666** has both representations. The bases on each side have gcd 1. No individual term cancels across the equality.
+
+同一个整数 **3,064,403,666** 既是三个正整数的六次方之和，也是两个正整数的立方之和。左侧三个底数的最大公约数为 1，右侧两个底数的最大公约数也为 1。两边没有可约去的相等项。
+
+Leon J. Lander listed (6.3.3.2) among the cases for which his 1990 paper did not give a numerical solution. See [Equal Sums of Unlike Powers, §6, p. 145](https://www.fq.math.ca/Scanned/28-2/lander.pdf#page=5). The four parameters denote the two exponents followed by the two term counts.
+
+### Computational minima / 计算最小值
+
+| Quantity / 比较量 | Minimum / 最小值 |
+|---|---:|
+| Common value / 公共值 | 3,064,403,666 |
+| Largest sixth-power base / 六次方底数的最大值 | 36 |
+| Largest cube base / 立方底数的最大值 | 1,369 |
+
+Let $N$ denote the common value. Any improvement or tie for at least one of the three quantities satisfies
+
+$$N \le \max(3064403666, 3\cdot36^6, 2\cdot1369^3)=6530347008.$$
+
+An independent check enumerated all nondecreasing triples up to 43 and pairs up to 1,869, matching complete sums up to this bound. It retained all representations of the same sum. With overall gcd 1 and no equal terms across the two sides, only the displayed solution remained. It uniquely attains all three minima up to the stated permutations.
+
+若左侧最大底数不超过 36，则公共值至多为 $3\cdot36^6$。若右侧最大底数不超过 1,369，则公共值至多为 $2\cdot1369^3$。因此上界已包括能改进或追平任一指标的全部解。独立复核枚举了底数至多为 43 的非降三元组和底数至多为 1,869 的非降二元组，保留同一公共值的全部表示。按整体本原、两侧无相等项的条件筛选，界内仅有上面这一组。
+
+## A fourth power as a sum of four fifth powers / 一个四次方等于四个五次方之和
+
+Local batch record / 本机批次写入时间　2026-12-31 19:55:32 (UTC+8)
+
+```text
+370^5 + 409^5 + 455^5 + 1032^5 = 5896^4 = 1208453376249856
+```
+
+The fourth power of 5,896 is the sum of the fifth powers of four distinct positive integers with gcd 1.
+
+**5,896 的四次方**等于四个互异正整数的五次方之和。左侧四个底数的最大公约数为 1，公共值为 **1,208,453,376,249,856**。
+
+### Computational minima / 计算最小值
+
+| Quantity / 比较量 | Minimum / 最小值 |
+|---|---:|
+| Fourth-power base / 右侧四次方的底数 | 5,896 |
+| Largest fifth-power base / 左侧最大底数 | 1,032 |
+| Common value / 公共值 | 1,208,453,376,249,856 |
+
+Write $E$ for the largest base on the left and $y$ for the base on the right. Positivity gives $E^5 < y^4 \le 4E^5$. Thus $y \le 5896$ implies $E \le 1038$, while $E \le 1032$ implies $y \le 8272$. The rectangle $E \le 1038$, $y \le 8272$ covers every improvement or tie. An independent pair-sum search in this rectangle found exactly one primitive solution up to permutation, attaining all three minima.
+
+记左侧最大底数为 $E$，右侧底数为 $y$。由于各项均为正，若 $y\le5896$，则 $E\le1038$。若 $E\le1032$，则 $y\le8272$。这两种情形均落在上述矩形内。独立程序按两项五次方之和配对，保留所有同值组合，以完整整数核验等式和最大公约数。矩形内仅有这一组本原解，唯一达到表中三项最小值。
+
+### Exact checks for the last two identities / 后两组等式的整数验算
+
+```python
+from math import gcd
+
+a, b = (7, 31, 36), (793, 1369)
+assert gcd(*a) == gcd(*b) == 1
+assert sum(x**6 for x in a) == sum(y**3 for y in b) == 3064403666
+assert not {x**6 for x in a}.intersection(y**3 for y in b)
+assert max(3064403666, 3*36**6, 2*1369**3) == 6530347008
+assert 43**6 < 6530347008 < 44**6
+assert 1869**3 < 6530347008 < 1870**3
+
+xs = (370, 409, 455, 1032)
+assert gcd(*xs) == 1
+assert sum(x**5 for x in xs) == 5896**4 == 1208453376249856
+assert 1038**5 < 5896**4 < 1039**5
+assert 8272**4 <= 4*1032**5 < 8273**4
+```
