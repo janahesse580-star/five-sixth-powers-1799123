@@ -1,8 +1,8 @@
-# Least Common Values for 20,763 Pairs of Mixed Power Sums
+# Least Common Values for 20,853 Pairs of Mixed Power Sums
 
 [English PDF](primitive-minima-en.pdf) · [中文全文](README.md) · [中文 PDF](primitive-minima.pdf) · 1 January 2027
 
-**Abstract.** We determine the least common value of each of 20,763 pairs of mixed power sums over positive integers, subject to primitivity and indecomposability. There is a unique minimizer in 19,003 cases and a tie in 1,760. The two data tables contain all 23,300 minimizers and 52,102 further representations in 12,563 cases. The accompanying programs independently check the minima and ranks.
+**Abstract.** We determine the least common value of each of 20,853 pairs of mixed power sums over positive integers, subject to primitivity and indecomposability. There is a unique minimizer in 19,087 cases and a tie in 1,766. The two data tables contain all 23,401 minimizers and 52,124 further representations in 12,580 cases. The accompanying programs independently check the minima and ranks.
 
 ## 1. The problem
 
@@ -16,7 +16,7 @@ For each fixed pair of exponent lists, we minimize $N$ over all admissible repre
 
 ## 2. Minima and representation counts
 
-We retain the dataset numbering for 20,763 selected cases with IDs from 90 to 25674. The right side is a single power in 5,799 cases. The other 14,964 have sums on both sides. The 13,418 distinct minima range from 515 (case 16010) to 7,450,580,596,923,828,125 (cases 2447, 6821, 13964 and others).
+We retain the dataset numbering for 20,853 selected cases with IDs from 90 to 25674. The right side is a single power in 5,846 cases. The other 15,007 have sums on both sides. The 13,461 distinct minima range from 515 (case 16010) to 7,450,580,596,923,828,125 (cases 2447, 6821, 13964 and others).
 
 Several cases can share the same $N$. Cases 93, 94 and 114 all have minimum $5^{14}=6\,103\,515\,625$, with different bases and exponents on the left. Cases 90 and 117 both have minimum $4^{18}$.
 
@@ -28,7 +28,7 @@ $$2304^3+62^6+2^7+3^{10}+7^{11}=148^5,$$
 
 $$3844^3+48^6+2^7+3^{10}+7^{11}=148^5.$$
 
-Since $2304=48^2$ and $3844=62^2$, the first two terms in each equation sum to $48^6+62^6$. The bases assigned to the exponents differ, so we count two solutions. If we instead record only the multiset of evaluated powers on each side, these two rows coincide. Cases 167 and 221 also coincide because $4^{12}=2^{24}$. The 23,300 minimal representations give 21,671 distinct pairs of multisets when swapping the two sides is also ignored.
+Since $2304=48^2$ and $3844=62^2$, the first two terms in each equation sum to $48^6+62^6$. The bases assigned to the exponents differ, so we count two solutions. If we instead record only the multiset of evaluated powers on each side, these two rows coincide. Cases 167 and 221 also coincide because $4^{12}=2^{24}$. The 23,401 minimal representations give 21,771 distinct pairs of multisets when swapping the two sides is also ignored.
 
 ## 4. A finite proof of global minimality
 
@@ -189,6 +189,22 @@ Our right side, $32^8$, is also $256^5$. The five terms on the other side differ
 The source table gives 20 comparisons for 15 values in 16 cases. We also checked the [unlike-powers tables](https://sum-of-unlike-powers.jimdosite.com/), indexed web pages and GitHub. We found no earlier complete match in the material searched. This does not establish priority. Timestamps refer to the local computation on 1 January 2027 (UTC+8).
 
 [All 49 rows and ranks](batch-13.csv) · [Related values and sources](related-values-13.csv)
+
+## 4.8　Batch 14. When two sets of bases give the same powers
+
+We checked 93 cases from positive bases up to the last listed common value in each case. Three minima reproduced both sides of earlier entries after evaluating the powers. We omitted those cases. The other 90 cases contribute 101 minimizers and 22 further representations.
+
+**Case 16540.** Five assignments attain $5^{25}$. Two agree in every term except the ninth and eighteenth powers. The identity
+
+$$25^9+3^{18}=9^9+5^{18}$$
+
+just exchanges the two values. We keep both assignments in the table of minimizers. After identifying equal multisets on each side and allowing reversal, the 123 rows in this batch give 122 different pairs.
+
+**Case 17540.** The minimum is $9^{15}=729^5=59049^3$. The [Perrenet catalogue](https://powersums.jorisperrenet.com/) attributes a sum of five fifth powers with this total to James Waldby. Our seven terms have different exponents. In cases 17091 and 18916 the total $9^{14}=3\cdot27^9$ also appears in [OEIS A003392](https://oeis.org/A003392/b003392.txt) at index 4716.
+
+We list 47 comparisons covering 38 values in 54 cases. We also checked [Sum of unlike powers](https://sum-of-unlike-powers.jimdosite.com/), indexed web pages and GitHub. We found no earlier complete match for the retained pairs in the material checked. We make no claim of priority. Times refer to local computation on 1 January 2027 (UTC+8).
+
+[All 123 rows and ranks](batch-14.csv) · [Related values and sources](related-values-14.csv)
 
 ## Table A. Minimal representations, cases 90–109
 
@@ -1110,13 +1126,206 @@ Each rank refers to a distinct common value within a case. Ties share a rank. Re
 | 15732 / 1 | `3969834^2 + 117143^3 + 4^14 + 5^17 + 4^21 + 1^32 = 7^18` | 1,628,413,597,910,449 | 19:44:44 |
 | 15732 / 1 | `40295166^2 + 6760^3 + 5^14 + 3^17 + 4^21 + 1^32 = 7^18` | 1,628,413,597,910,449 | 19:44:45 |
 
+## Table B. Batch 14, cases 15735–16112
+
+Each rank refers to a distinct common value within a case. Ties share a rank. Recorded on 1 January 2027 (UTC+8).
+
+| Case / Rank | Equation | Common value N | UTC+8 |
+|---|---|---:|---:|
+| 15735 / 1 | `9877166^2 + 74^4 + 126^6 + 3^15 + 1^23 = 6^18` | 101,559,956,668,416 | 19:53:56 |
+| 15816 / 1 | `247770^2 + 284^4 + 3^10 + 3^21 + 2^23 = 36^7` | 78,364,164,096 | 19:56:00 |
+| 15821 / 1 | `2674^3 + 224^5 + 12^7 + 24^8 + 11^12 + 2^28 = 4^17 + 5^18` | 3,831,877,134,809 | 19:56:03 |
+| 15831 / 1 | `42529^2 + 181^4 + 27^8 + 2^12 + 2^17 = 11^11` | 285,311,670,611 | 19:56:04 |
+| 15831 / 1 | `504247^2 + 71^4 + 4^8 + 7^12 + 4^17 = 11^11` | 285,311,670,611 | 19:56:04 |
+| 15884 / 1 | `1140^4 + 78^6 + 45^8 + 16^10 + 2^24 + 2^33 = 454^5 + 8^13 + 1^17` | 19,837,403,490,913 | 19:56:07 |
+| 15884 / 2 | `3191^4 + 133^6 + 34^8 + 7^10 + 2^24 + 2^33 = 598^5 + 11^13 + 4^17` | 111,012,503,261,083 | 19:56:07 |
+| 15884 / 3 | `286^4 + 36^6 + 42^8 + 27^10 + 2^24 + 2^33 = 734^5 + 9^13 + 2^17` | 215,591,258,170,825 | 19:56:07 |
+| 15925 / 1 | `4847169^2 + 18^10 + 8^13 + 4^22 = 2593^4 + 2^19` | 45,207,456,399,489 | 19:58:53 |
+| 16001 / 1 | `6242486^2 + 14^10 + 3^12 + 4^15 + 5^18 + 3^29 = 57^8 + 4^19` | 111,704,035,018,945 | 19:59:19 |
+| 16037 / 1 | `4924811^2 + 68^7 + 21^9 + 11^12 + 1^17 + 4^19 + 2^25 = 8^15` | 35,184,372,088,832 | 19:59:22 |
+| 16081 / 1 | `20755320^2 + 95^7 + 38^8 + 7^12 + 6^16 + 6^18 + 2^21 = 6^19` | 609,359,740,010,496 | 19:59:26 |
+| 16112 / 1 | `129895620^2 + 5764^4 + 13^14 + 5^18 + 5^19 + 1^25 = 6^21` | 21,936,950,640,377,856 | 20:01:11 |
+
+## Table B. Batch 14, cases 16143–16481
+
+Each rank refers to a distinct common value within a case. Ties share a rank. Recorded on 1 January 2027 (UTC+8).
+
+| Case / Rank | Equation | Common value N | UTC+8 |
+|---|---|---:|---:|
+| 16143 / 1 | `2342816021^2 + 93^8 + 54^10 + 38^11 + 1^16 + 9^17 + 5^26 = 5^27` | 7,450,580,596,923,828,125 | 20:02:40 |
+| 16143 / 1 | `2519922540^2 + 166^8 + 31^10 + 30^11 + 6^16 + 11^17 + 1^26 = 5^27` | 7,450,580,596,923,828,125 | 20:02:33 |
+| 16156 / 1 | `9749266^2 + 264^5 + 40^8 + 15^12 + 1^18 + 1^20 = 7^17` | 232,630,513,987,207 | 20:09:36 |
+| 16209 / 1 | `599011^2 + 225^5 + 2^14 + 5^18 + 3^21 + 1^29 = 6^13 + 7^15` | 4,760,622,203,959 | 20:14:20 |
+| 16260 / 1 | `16716^3 + 78^7 + 8^10 + 6^13 + 2^23 + 1^24 = 1519^4 + 6^17` | 22,250,574,229,057 | 20:14:25 |
+| 16302 / 1 | `898939^2 + 113^5 + 71^7 + 6^14 = 10^13 + 1^17` | 10,000,000,000,001 | 20:14:30 |
+| 16307 / 1 | `551813^2 + 267^5 + 24^8 + 14^9 + 1^23 = 13^11` | 1,792,160,394,037 | 20:15:06 |
+| 16310 / 1 | `820218^2 + 87^4 + 11^10 + 4^20 = 13^11 + 5^14` | 1,798,263,909,662 | 20:15:06 |
+| 16310 / 2 | `1989028^2 + 421^4 + 12^10 + 2^20 = 14^11 + 1^14` | 4,049,565,169,665 | 20:15:06 |
+| 16354 / 1 | `39878560^2 + 56^8 + 10^9 + 8^12 + 15^13 + 9^14 + 2^19 = 6^20` | 3,656,158,440,062,976 | 20:15:45 |
+| 16427 / 1 | `9548^3 + 104^4 + 152^6 + 2^15 + 3^20 + 4^21 = 7^14 + 6^17` | 17,604,882,517,585 | 20:15:58 |
+| 16427 / 2 | `25361^3 + 1550^4 + 96^6 + 2^15 + 2^20 + 3^21 = 9^14 + 3^17` | 22,876,921,595,124 | 20:15:57 |
+| 16461 / 1 | `132^3 + 10^8 + 13^10 + 7^13 + 2^14 + 1^24 = 188^5 + 3^12` | 234,849,818,609 | 20:16:57 |
+| 16481 / 1 | `10064556^2 + 694^4 + 6^12 + 3^13 + 5^15 = 6^18` | 101,559,956,668,416 | 20:17:03 |
+
+## Table B. Batch 14, cases 16540–16791
+
+Each rank refers to a distinct common value within a case. Ties share a rank. Recorded on 1 January 2027 (UTC+8).
+
+| Case / Rank | Equation | Common value N | UTC+8 |
+|---|---|---:|---:|
+| 16540 / 1 | `198889698^2 + 716^6 + 79^9 + 7^12 + 8^17 + 7^18 + 2^19 = 5^25` | 298,023,223,876,953,125 | 20:48:34 |
+| 16540 / 1 | `349656210^2 + 697^6 + 73^9 + 19^12 + 2^17 + 5^18 + 5^19 = 5^25` | 298,023,223,876,953,125 | 20:48:35 |
+| 16540 / 1 | `516906949^2 + 165^6 + 59^9 + 23^12 + 7^17 + 2^18 + 2^19 = 5^25` | 298,023,223,876,953,125 | 20:48:51 |
+| 16540 / 1 | `93122893^2 + 813^6 + 25^9 + 17^12 + 5^17 + 3^18 + 3^19 = 5^25` | 298,023,223,876,953,125 | 20:49:22 |
+| 16540 / 1 | `93122893^2 + 813^6 + 9^9 + 17^12 + 5^17 + 5^18 + 3^19 = 5^25` | 298,023,223,876,953,125 | 20:49:22 |
+| 16590 / 1 | `3677^4 + 1018^5 + 34^6 + 2^10 + 4^11 + 6^15 + 4^23 + 4^24 = 7^18` | 1,628,413,597,910,449 | 20:49:43 |
+| 16615 / 1 | `421806^2 + 32^8 + 6^9 + 6^13 + 2^18 + 1^21 + 3^27 = 12^12` | 8,916,100,448,256 | 20:49:46 |
+| 16619 / 1 | `11098542^2 + 2807^4 + 7^9 + 5^20 + 2^24 + 3^25 = 8^16` | 281,474,976,710,656 | 20:49:47 |
+| 16649 / 1 | `32176^3 + 42^7 + 3^12 + 3^16 + 4^20 = 105^6 + 49^8 + 4^18` | 34,641,745,686,962 | 20:49:53 |
+| 16775 / 1 | `23890^3 + 1277^4 + 44^7 + 6^11 + 3^14 + 5^15 + 3^24 = 6^17` | 16,926,659,444,736 | 20:50:21 |
+| 16776 / 1 | `380681^2 + 315^4 + 2^20 = 6^12 + 1^15 + 5^16` | 154,764,672,962 | 20:50:22 |
+| 16791 / 1 | `243810896^2 + 232^6 + 35^8 + 24^9 + 8^12 = 5^24` | 59,604,644,775,390,625 | 20:50:47 |
+
+## Table B. Batch 14, cases 16812–17060
+
+Each rank refers to a distinct common value within a case. Ties share a rank. Recorded on 1 January 2027 (UTC+8).
+
+| Case / Rank | Equation | Common value N | UTC+8 |
+|---|---|---:|---:|
+| 16812 / 1 | `100059310^2 + 119220^3 + 15^11 + 9^15 + 1^19 = 5^23` | 11,920,928,955,078,125 | 20:51:05 |
+| 16812 / 1 | `107263602^2 + 72442^3 + 10^11 + 8^15 + 1^19 = 5^23` | 11,920,928,955,078,125 | 20:51:06 |
+| 16812 / 1 | `23041799^2 + 224764^3 + 3^11 + 8^15 + 1^19 = 5^23` | 11,920,928,955,078,125 | 20:51:04 |
+| 16812 / 1 | `4093055^2 + 197698^3 + 6^11 + 11^15 + 1^19 = 5^23` | 11,920,928,955,078,125 | 20:51:04 |
+| 16860 / 1 | `4009836^2 + 20^8 + 6^9 + 5^14 + 3^18 + 5^19 + 1^25 = 8^15` | 35,184,372,088,832 | 20:52:16 |
+| 16882 / 1 | `16^9 + 5^19 + 3^21 + 1^22 = 1249072^2 + 7^10 + 16^11 + 4^12` | 19,152,666,158,065 | 20:52:24 |
+| 16886 / 1 | `4151696^2 + 825^5 + 39^9 + 12^11 + 6^15 + 2^25 = 6^19` | 609,359,740,010,496 | 20:52:26 |
+| 16899 / 1 | `707138^2 + 117^4 + 3^15 + 2^19 + 1^22 = 29^8` | 500,246,412,961 | 20:52:28 |
+| 16937 / 1 | `244^6 + 206^7 + 9^14 = 75456711^2 + 10^16 + 4^20 + 4^24` | 15,976,289,723,275,953 | 20:53:03 |
+| 16937 / 2 | `478^6 + 173^7 + 15^14 = 213910218^2 + 5^16 + 4^20 + 1^24` | 45,758,833,464,325,926 | 20:52:59 |
+| 16979 / 1 | `2462828^2 + 623^5 + 66^6 + 2^18 + 1^25 + 2^29 = 10^14` | 100,000,000,000,000 | 20:53:15 |
+| 17040 / 1 | `15945^3 + 93^7 + 36^9 + 10^15 + 2^20 = 525^5 + 5^12 + 4^25` | 1,165,783,949,811,374 | 20:57:41 |
+| 17040 / 2 | `43308^3 + 52^7 + 60^9 + 6^15 + 3^20 = 1553^5 + 10^12 + 4^25` | 10,160,425,486,145,617 | 20:57:31 |
+| 17060 / 1 | `17355030^2 + 412^4 + 19^10 + 1^22 + 3^23 = 9^15 + 6^18` | 307,451,088,763,065 | 20:57:57 |
+
+## Table B. Batch 14, cases 17083–17248
+
+Each rank refers to a distinct common value within a case. Ties share a rank. Recorded on 1 January 2027 (UTC+8).
+
+| Case / Rank | Equation | Common value N | UTC+8 |
+|---|---|---:|---:|
+| 17083 / 1 | `1033117^2 + 2405^4 + 4^14 + 1^18 + 2^25 + 2^27 = 11^13` | 34,522,712,143,931 | 20:58:00 |
+| 17091 / 1 | `3735748^2 + 1705^4 + 2^8 + 6^15 = 9^14` | 22,876,792,454,961 | 20:58:02 |
+| 17103 / 1 | `2159834^2 + 71^7 + 1^8 + 13^12 = 7^16 + 5^18 + 3^21` | 37,058,088,188,429 | 20:58:04 |
+| 17113 / 1 | `24108^3 + 3^10 + 5^17 + 6^18 + 1^24 = 623^5 + 168^6 + 2^16` | 116,334,361,248,303 | 20:58:06 |
+| 17113 / 2 | `51455^3 + 7^10 + 6^17 + 5^18 + 2^24 = 681^5 + 148^6 + 2^16` | 156,974,789,984,201 | 20:58:06 |
+| 17113 / 3 | `6449^3 + 3^10 + 7^17 + 2^18 + 2^24 = 156^5 + 248^6 + 5^16` | 232,898,742,422,465 | 20:58:06 |
+| 17122 / 1 | `34^9 + 2^12 + 3^14 = 5205760^2 + 45^7 + 7^16 + 3^21` | 60,716,997,553,529 | 20:58:07 |
+| 17122 / 2 | `36^9 + 15^12 + 4^14 = 13916648^2 + 22^7 + 7^16 + 4^21` | 231,306,562,994,497 | 20:58:07 |
+| 17164 / 1 | `5214432^2 + 4902^4 + 13^6 + 7^15 + 2^22 = 6^19` | 609,359,740,010,496 | 20:58:26 |
+| 17174 / 1 | `24^10 + 4^11 + 5^15 = 5379079^2 + 104^6 + 7^16 + 3^19` | 63,433,902,737,805 | 20:58:29 |
+| 17174 / 2 | `3^10 + 22^11 + 2^15 = 24054722^2 + 133^6 + 5^16 + 3^19` | 584,318,301,503,145 | 20:58:29 |
+| 17226 / 1 | `2961^4 + 2^9 + 2^24 = 8751832^2 + 1^17 + 4^19` | 76,869,441,263,169 | 20:58:33 |
+| 17248 / 1 | `36717922^2 + 1169^5 + 3^11 + 13^12 + 6^18 = 6^20 + 1^24` | 3,656,158,440,062,977 | 20:58:59 |
+| 17248 / 2 | `51923566^2 + 610^5 + 11^11 + 18^12 + 3^18 = 6^20 + 4^24` | 3,937,633,416,773,632 | 20:59:00 |
+
+## Table B. Batch 14, cases 17252–17726
+
+Each rank refers to a distinct common value within a case. Ties share a rank. Recorded on 1 January 2027 (UTC+8).
+
+| Case / Rank | Equation | Common value N | UTC+8 |
+|---|---|---:|---:|
+| 17252 / 1 | `2106013^2 + 74^7 + 30^8 + 2^14 + 7^15 = 16^11 + 4^21` | 21,990,232,555,520 | 20:59:03 |
+| 17252 / 2 | `5542698^2 + 55^7 + 52^8 + 4^14 + 8^15 = 19^11 + 4^21` | 120,888,305,409,323 | 20:59:03 |
+| 17418 / 1 | `32778921^2 + 4206^4 + 124^8 + 8^17 + 4^23 = 5^24` | 59,604,644,775,390,625 | 20:59:45 |
+| 17492 / 1 | `2991014^2 + 6^14 + 3^18 + 4^21 + 1^24 = 1913^4 + 5^15` | 13,422,962,843,886 | 21:01:01 |
+| 17540 / 1 | `7801411^2 + 89^7 + 21^9 + 10^14 + 3^20 + 1^22 + 2^24 = 9^15` | 205,891,132,094,649 | 21:01:14 |
+| 17550 / 1 | `247121^2 + 9^10 + 8^12 + 5^15 + 3^16 + 2^17 + 2^22 = 40^7` | 163,840,000,000 | 21:01:14 |
+| 17565 / 1 | `19686977^2 + 226^6 + 37^9 + 11^14 + 5^20 = 8^10 + 4^25` | 1,125,900,980,584,448 | 21:03:22 |
+| 17565 / 2 | `42840848^2 + 306^6 + 16^9 + 1^14 + 4^20 = 33^10 + 4^25` | 2,657,478,892,107,073 | 21:03:21 |
+| 17565 / 3 | `65176233^2 + 287^6 + 24^9 + 3^14 + 3^20 = 37^10 + 3^25` | 4,809,431,661,027,292 | 21:03:21 |
+| 17565 / 4 | `192971295^2 + 239^6 + 42^9 + 14^14 + 6^20 = 47^10 + 1^25` | 52,599,132,235,830,050 | 21:02:56 |
+| 17607 / 1 | `1256698^2 + 36^8 + 9^10 + 4^12 + 3^23 = 10^11 + 8^14` | 4,498,046,511,104 | 21:03:42 |
+| 17657 / 1 | `535305482^2 + 72^7 + 83^8 + 21^12 + 9^16 + 3^17 + 3^23 = 5^25` | 298,023,223,876,953,125 | 21:04:51 |
+| 17687 / 1 | `1814194^2 + 585^5 + 17^11 + 4^18 + 3^25 = 12^13 + 1^19` | 106,993,205,379,073 | 21:06:34 |
+| 17726 / 1 | `825513^2 + 47^6 + 4^9 + 3^17 + 4^20 + 2^28 = 13^11` | 1,792,160,394,037 | 21:06:38 |
+
+## Table B. Batch 14, cases 17732–18151
+
+Each rank refers to a distinct common value within a case. Ties share a rank. Recorded on 1 January 2027 (UTC+8).
+
+| Case / Rank | Equation | Common value N | UTC+8 |
+|---|---|---:|---:|
+| 17732 / 1 | `19182^3 + 1903^4 + 7^15 + 1^25 + 2^27 = 31^7 + 17^10 + 9^14` | 24,920,298,969,521 | 21:06:40 |
+| 17793 / 1 | `2576954^2 + 2^6 + 11^11 + 10^13 + 4^14 + 3^18 = 6^17` | 16,926,659,444,736 | 21:06:47 |
+| 17871 / 1 | `1^8 + 3^10 + 9^11 + 7^12 + 5^18 + 2^19 = 15389^3 + 17^9 + 7^13` | 3,859,920,195,773 | 21:07:00 |
+| 17967 / 1 | `960^4 + 87^5 + 96^6 + 10^8 + 14^10 + 6^16 + 2^23 = 7^15` | 4,747,561,509,943 | 21:07:06 |
+| 17984 / 1 | `1759763^2 + 22513^3 + 1^20 + 1^26 + 1^28 = 29^9` | 14,507,145,975,869 | 21:07:08 |
+| 17984 / 1 | `3522658^2 + 12794^3 + 3^20 + 2^26 + 2^28 = 29^9` | 14,507,145,975,869 | 21:07:08 |
+| 18047 / 1 | `301034^2 + 49^6 + 7^12 + 3^15 + 2^20 + 2^28 = 17^9` | 118,587,876,497 | 21:07:12 |
+| 18078 / 1 | `6^12 + 10^14 + 1^17 + 5^19 = 3728643^2 + 61^7 + 6^15 + 6^18` | 119,075,663,110,462 | 21:07:16 |
+| 18088 / 1 | `372^3 + 1^14 + 4^19 = 23^4 + 194^5 + 8^9` | 274,929,385,793 | 21:07:29 |
+| 18115 / 1 | `127043322^2 + 359^6 + 11^9 + 3^13 + 5^15 + 6^20 + 2^24 = 6^21` | 21,936,950,640,377,856 | 21:07:47 |
+| 18115 / 1 | `135826279^2 + 384^6 + 15^9 + 6^13 + 6^15 + 2^20 + 4^24 = 6^21` | 21,936,950,640,377,856 | 21:07:47 |
+| 18127 / 1 | `2^10 + 2^21 + 3^24 = 524036^2 + 39^6 + 16^8 + 4^11` | 282,431,634,657 | 21:07:50 |
+| 18127 / 2 | `8^10 + 1^21 + 3^24 = 379720^2 + 69^6 + 8^8 + 9^11` | 283,503,278,306 | 21:07:50 |
+| 18151 / 1 | `252136^2 + 19^7 + 5^9 + 7^12 + 2^18 + 2^20 = 23^8` | 78,310,985,281 | 21:07:57 |
+
+## Table B. Batch 14, cases 18312–18574
+
+Each rank refers to a distinct common value within a case. Ties share a rank. Recorded on 1 January 2027 (UTC+8).
+
+| Case / Rank | Equation | Common value N | UTC+8 |
+|---|---|---:|---:|
+| 18312 / 1 | `17206082^2 + 56^8 + 35^9 + 3^10 + 18^12 + 2^23 + 1^26 = 7^18` | 1,628,413,597,910,449 | 21:08:15 |
+| 18345 / 1 | `30282^3 + 375^5 + 6^6 + 2^9 + 4^12 + 2^22 + 1^34 = 8^15` | 35,184,372,088,832 | 21:11:45 |
+| 18418 / 1 | `211636725^2 + 486^6 + 38^8 + 4^10 + 7^15 + 7^18 = 5^24` | 59,604,644,775,390,625 | 22:28:46 |
+| 18468 / 1 | `41^7 + 4^22 + 2^28 = 4215709^2 + 350^4 + 2^17` | 17,787,208,753,753 | 22:28:57 |
+| 18468 / 2 | `46^7 + 4^22 + 1^28 = 3583700^2 + 1509^4 + 2^17` | 18,028,003,701,633 | 22:28:57 |
+| 18474 / 1 | `51^7 + 7^9 + 3^11 = 9296^3 + 77^5 + 6^13 + 6^14` | 897,451,208,605 | 22:29:08 |
+| 18542 / 1 | `36960803^2 + 23338^4 + 4^12 + 1^16 + 4^18 + 3^23 = 5^25` | 298,023,223,876,953,125 | 22:30:12 |
+| 18555 / 1 | `1710258^2 + 117^6 + 12^7 + 3^18 + 1^30 = 12^11 + 7^15` | 5,490,569,880,631 | 22:30:22 |
+| 18555 / 2 | `1497873^2 + 14^6 + 85^7 + 2^18 + 2^30 = 17^11 + 5^15` | 34,302,413,885,758 | 22:30:22 |
+| 18563 / 1 | `142546^2 + 96^6 + 3^10 + 7^14 + 4^22 = 1^12 + 5^19` | 19,073,486,328,126 | 22:30:24 |
+| 18563 / 2 | `111402^2 + 164^6 + 11^10 + 9^14 + 2^22 = 13^12 + 5^19` | 42,371,571,450,606 | 22:30:24 |
+| 18574 / 1 | `678936^2 + 22^8 + 1^14 + 4^19 + 3^20 + 2^27 = 21^9 + 5^11` | 794,328,874,706 | 22:30:24 |
+
+## Table B. Batch 14, cases 18678–19072
+
+Each rank refers to a distinct common value within a case. Ties share a rank. Recorded on 1 January 2027 (UTC+8).
+
+| Case / Rank | Equation | Common value N | UTC+8 |
+|---|---|---:|---:|
+| 18678 / 1 | `4273951^2 + 195^5 + 6^13 + 5^15 = 10^12 + 1^14 + 4^22` | 18,592,186,044,417 | 22:31:50 |
+| 18678 / 2 | `9173121^2 + 434^5 + 4^13 + 6^15 = 7^12 + 10^14 + 2^22` | 100,013,845,481,505 | 22:31:49 |
+| 18678 / 3 | `16163490^2 + 779^5 + 11^13 + 4^15 = 17^12 + 2^14 + 3^22` | 582,653,618,305,754 | 22:31:49 |
+| 18689 / 1 | `128893469^2 + 48^8 + 22^10 + 12^12 + 3^16 + 2^21 = 9^17 + 1^25` | 16,677,181,699,666,570 | 22:32:53 |
+| 18709 / 1 | `534142^2 + 29^6 + 11^10 + 1^16 + 3^18 + 3^21 = 19^9` | 322,687,697,779 | 22:33:12 |
+| 18724 / 1 | `2050822^2 + 79^6 + 22^10 + 6^14 + 5^18 + 3^24 + 1^29 = 8^15` | 35,184,372,088,832 | 22:33:13 |
+| 18901 / 1 | `1588592^2 + 14^7 + 13^11 + 3^23 + 2^30 = 6^13 + 8^14 + 2^16` | 4,411,107,270,656 | 22:34:47 |
+| 18916 / 1 | `4361596^2 + 26^6 + 27^8 + 18^10 + 4^13 = 9^14` | 22,876,792,454,961 | 22:35:04 |
+| 18932 / 1 | `90^6 + 1^19 + 5^20 + 2^25 = 44678^3 + 1429^4 + 9^13 + 4^16` | 95,898,906,195,058 | 22:35:08 |
+| 18936 / 1 | `351^5 + 9^12 + 6^16 + 6^17 + 1^23 = 5035551^2 + 4^15` | 25,357,847,615,425 | 22:35:08 |
+| 18958 / 1 | `44161297^2 + 242^6 + 47^8 + 20^11 + 7^13 + 8^14 = 5^22` | 2,384,185,791,015,625 | 22:35:13 |
+| 18979 / 1 | `929152^2 + 7^13 + 6^14 + 7^16 + 2^17 + 3^18 + 2^19 + 2^20 = 17^11` | 34,271,896,307,633 | 22:35:14 |
+| 19033 / 1 | `21346^2 + 7^5 + 11^11 + 3^12 + 3^20 = 14^10` | 289,254,654,976 | 22:35:21 |
+| 19072 / 1 | `54^3 + 1061^5 + 249^6 + 34^10 + 14^11 + 7^15 + 3^23 = 6^20` | 3,656,158,440,062,976 | 22:35:42 |
+
+## Table B. Batch 14, cases 19094–19094
+
+Each rank refers to a distinct common value within a case. Ties share a rank. Recorded on 1 January 2027 (UTC+8).
+
+| Case / Rank | Equation | Common value N | UTC+8 |
+|---|---|---:|---:|
+| 19094 / 1 | `32488^3 + 513^5 + 8^11 + 6^12 + 6^14 + 6^15 = 10^10 + 1^19 + 4^23` | 70,378,744,177,665 | 22:36:15 |
+| 19094 / 2 | `39824^3 + 268^5 + 15^11 + 8^12 + 7^14 + 4^15 = 18^10 + 2^19 + 4^23` | 73,939,211,928,576 | 22:36:16 |
+
 ## Table C. Ranks 4–19 across all cases
 
 The final section gives ranks 1–3. Each row counts only cases for which that rank is listed. The last column counts cases with more than one representation at the indicated value.
 
 | Rank | Cases | Representations | Cases with ties |
 |---:|---:|---:|---:|
-| 4 | 6,141 | 6,469 | 281 |
+| 4 | 6,142 | 6,470 | 281 |
 | 5 | 4,629 | 4,821 | 178 |
 | 6 | 3,549 | 3,722 | 155 |
 | 7 | 2,768 | 2,876 | 100 |
@@ -1203,17 +1412,17 @@ The final section gives ranks 1–3. Each row counts only cases for which that r
 
 ## 5. Checking the order of successive values
 
-For the 12,563 cases with further representations, repeat the exhaustive check in Section 4 up to the last listed value in each case. Sort the distinct common values in increasing order, starting at rank 1. Rows at the same value share a rank. The comparison includes all ties and rules out missing intermediate values.
+For the 12,580 cases with further representations, repeat the exhaustive check in Section 4 up to the last listed value in each case. Sort the distinct common values in increasing order, starting at rank 1. Rows at the same value share a rank. The comparison includes all ties and rules out missing intermediate values.
 
 Ranks 4 and above appear in Table C.
 
 | Rank | Cases | Representations | Cases with ties |
 |---:|---:|---:|---:|
-| 1 | 20,763 | 23,300 | 1,760 |
-| 2 | 12,563 | 13,868 | 950 |
-| 3 | 8,462 | 9,000 | 435 |
+| 1 | 20,853 | 23,401 | 1,766 |
+| 2 | 12,580 | 13,885 | 950 |
+| 3 | 8,466 | 9,004 | 435 |
 
-The two CSV files contain 75,402 representations, 53,391 distinct common values and 70,572 distinct unordered pairs of multisets of evaluated powers. The minimum repeated in each comparison in Table B is counted only once.
+The two CSV files contain 75,525 representations, 53,452 distinct common values and 70,694 distinct unordered pairs of multisets of evaluated powers. The minimum repeated in each comparison in Table B is counted only once.
 
 ### Data and independent checks
 
