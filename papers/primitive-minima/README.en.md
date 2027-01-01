@@ -1,8 +1,8 @@
-# Least Common Values for 20,727 Pairs of Mixed Power Sums
+# Least Common Values for 20,728 Pairs of Mixed Power Sums
 
 [English PDF](primitive-minima-en.pdf) · [中文全文](README.md) · [中文 PDF](primitive-minima.pdf) · 1 January 2027
 
-**Abstract.** We determine the least common value of each of 20,727 pairs of mixed power sums over positive integers, subject to primitivity and indecomposability. There is a unique minimizer in 18,970 cases and a tie in 1,757. The two data tables contain all 23,260 minimizers and 52,082 further representations in 12,554 cases. The accompanying programs independently check the minima and ranks.
+**Abstract.** We determine the least common value of each of 20,728 pairs of mixed power sums over positive integers, subject to primitivity and indecomposability. There is a unique minimizer in 18,971 cases and a tie in 1,757. The two data tables contain all 23,261 minimizers and 52,091 further representations in 12,555 cases. The accompanying programs independently check the minima and ranks.
 
 ## 1. The problem
 
@@ -16,7 +16,7 @@ For each fixed pair of exponent lists, we minimize $N$ over all admissible repre
 
 ## 2. Minima and representation counts
 
-We retain the dataset numbering for 20,727 selected cases with IDs from 90 to 25674. The right side is a single power in 5,782 cases. The other 14,945 have sums on both sides. The 13,399 distinct minima range from 515 (case 16010) to 7,450,580,596,923,828,125 (cases 2447, 6821, 13964).
+We retain the dataset numbering for 20,728 selected cases with IDs from 90 to 25674. The right side is a single power in 5,783 cases. The other 14,945 have sums on both sides. The 13,400 distinct minima range from 515 (case 16010) to 7,450,580,596,923,828,125 (cases 2447, 6821, 13964).
 
 Several cases can share the same $N$. Cases 93, 94 and 114 all have minimum $5^{14}=6\,103\,515\,625$, with different bases and exponents on the left. Cases 90 and 117 both have minimum $4^{18}$.
 
@@ -28,7 +28,7 @@ $$2304^3+62^6+2^7+3^{10}+7^{11}=148^5,$$
 
 $$3844^3+48^6+2^7+3^{10}+7^{11}=148^5.$$
 
-Since $2304=48^2$ and $3844=62^2$, the first two terms in each equation sum to $48^6+62^6$. The bases assigned to the exponents differ, so we count two solutions. If we instead record only the multiset of evaluated powers on each side, these two rows coincide. Cases 167 and 221 also coincide because $4^{12}=2^{24}$. The 23,260 minimal representations give 21,631 distinct pairs of multisets when swapping the two sides is also ignored.
+Since $2304=48^2$ and $3844=62^2$, the first two terms in each equation sum to $48^6+62^6$. The bases assigned to the exponents differ, so we count two solutions. If we instead record only the multiset of evaluated powers on each side, these two rows coincide. Cases 167 and 221 also coincide because $4^{12}=2^{24}$. The 23,261 minimal representations give 21,632 distinct pairs of multisets when swapping the two sides is also ignored.
 
 ## 4. A finite proof of global minimality
 
@@ -123,6 +123,34 @@ The [batch extract](batch-12.csv) is a subset of the two main tables. Its 447 ro
 **Only the total in common.** [OEIS A003392](https://oeis.org/A003392) concerns sums of three positive ninth powers. We have $27^9+27^9+27^9=9^{14}$. Cases 7267 and 8422 use $9^{14}$ on the right. Neither side of either case has those three summands.
 
 The [cross-reference](related-values.csv) gives 78 references for 63 values in 129 cases. We computed the integer witnesses. The label `one_side` means that the witness matches the evaluated terms on one side. For `value_only` only the total matches. A source may list just the value. The identifiers refer to OEIS sequences or downloadable database records. We checked [OEIS](https://oeis.org/), two editions of the [power-sum database](https://powersums.jorisperrenet.com/) and indexed expressions and combinations of bases. We found no earlier public occurrence of a retained pair in these checks. They cannot establish priority.
+
+## 4.5  Case 2389. How the minimum depends on the allowed bases
+
+Consider the equation
+
+$$x^2+a^7+b^{12}+c^{24}+d^{36}=y^4.$$
+
+All bases are positive. The right side has just one term, so no proper subsum can cancel. Primitivity means that the six bases have gcd one. Since $y^4$ is strictly increasing, it is enough to minimize $y$.
+
+**Three minima.** Each row minimizes the common value under the indicated restrictions. The minimizer is unique in each row.
+
+| Allowed bases | Least $y$ | Common value |
+|---|---:|---:|
+| Positive | 1,237 | 2,341,417,168,561 |
+| All greater than one | 3,691 | 185,599,234,557,361 |
+| All greater than one and pairwise distinct | 4,982 | 616,048,483,464,976 |
+
+$$1525634^2+3^7+7^{12}+2^{24}+1^{36}=1237^4.$$
+
+In the second row, the minimizing tuple has $c=d=2$. The third has six distinct bases. Their witnesses are
+
+$13584199^2+12^7+10^{12}+2^{24}+2^{36}=3691^4,$
+
+$24421808^2+79^7+8^{12}+3^{24}+2^{36}=4982^4.$
+
+**Exhaustion.** For each $1\le y\le8500$, enumerate the four powers other than the square whose sum is less than $y^4$. There are 112,104,272 positive remainders across the interval. Discard nonsquare residues modulo 5040 and test every remaining difference by integer square root. The [standalone verifier](verify_2389.py) reproduces all 20 solutions. The first two have $y=578$ and $y=672$ and gcd 2. Table B gives the ten primitive solutions in order. The ten nonprimitive solutions are treated separately.
+
+**Related value.** [OEIS A256763](https://oeis.org/A256763) also contains $3691^4$ in an array count. We found no earlier record of the same decomposition in the sources checked. This independent enumeration is separate from batch 12.
 
 ## Table A. Minimal representations, cases 90–109
 
@@ -948,17 +976,36 @@ Each block starts with its minimum and includes all rows through its last listed
 | 13927 / 4 | `57^7 + 12^10 + 5^14 + 6^20 = 45052799^2 + 6^13 + 7^18 + 2^21` | 3,658,181,358,436,018 | 17:58:22 |
 | 13927 / 5 | `215^7 + 29^10 + 7^14 + 4^20 = 146442353^2 + 12^13 + 6^18 + 4^21` | 21,658,313,960,735,201 | 17:58:19 |
 
+## Table B. All primitive solutions in case 2389 through $y=8500$
+
+The ten exponent assignments give eight distinct common values. Three representations share rank 7. All rows were recorded on 1 January 2027 (UTC+8).
+
+| Case / Rank | Equation | Common value N | UTC+8 |
+|---|---|---:|---:|
+| 2389 / 1 | `1525634^2 + 3^7 + 7^12 + 2^24 + 1^36 = 1237^4` | 2,341,417,168,561 | 19:02:40 |
+| 2389 / 2 | `13584199^2 + 12^7 + 10^12 + 2^24 + 2^36 = 3691^4` | 185,599,234,557,361 | 19:02:40 |
+| 2389 / 3 | `16785408^2 + 4^7 + 4^12 + 2^24 + 1^36 = 4097^4` | 281,749,955,297,281 | 19:02:40 |
+| 2389 / 4 | `7484945^2 + 117^7 + 15^12 + 1^24 + 1^36 = 4695^4` | 485,894,951,150,625 | 19:02:40 |
+| 2389 / 5 | `14656899^2 + 23^7 + 12^12 + 4^24 + 1^36 = 4741^4` | 505,219,170,280,561 | 19:02:40 |
+| 2389 / 6 | `24421808^2 + 79^7 + 8^12 + 3^24 + 2^36 = 4982^4` | 616,048,483,464,976 | 19:02:40 |
+| 2389 / 7 | `30621216^2 + 58^7 + 1^12 + 2^24 + 2^36 = 5537^4` | 939,935,589,740,161 | 19:02:40 |
+| 2389 / 7 | `30621216^2 + 58^7 + 4^12 + 1^24 + 2^36 = 5537^4` | 939,935,589,740,161 | 19:02:40 |
+| 2389 / 7 | `30621216^2 + 58^7 + 8^12 + 2^24 + 1^36 = 5537^4` | 939,935,589,740,161 | 19:02:40 |
+| 2389 / 8 | `9354052^2 + 144^7 + 11^12 + 2^24 + 2^36 = 6089^4` | 1,374,623,917,998,241 | 19:02:40 |
+
+At $y=5537$, the powers with exponents 12, 24 and 36 give $1,2^{24},2^{36}$ in three different orders. All three rows therefore count as a single pair of multisets of evaluated powers.
+
 ## Table C. Ranks 4–19 across all cases
 
 The final section gives ranks 1–3. Each row counts only cases for which that rank is listed. The last column counts cases with more than one representation at the indicated value.
 
 | Rank | Cases | Representations | Cases with ties |
 |---:|---:|---:|---:|
-| 4 | 6,140 | 6,468 | 281 |
-| 5 | 4,628 | 4,820 | 178 |
-| 6 | 3,548 | 3,721 | 155 |
-| 7 | 2,767 | 2,873 | 99 |
-| 8 | 2,189 | 2,268 | 75 |
+| 4 | 6,141 | 6,469 | 281 |
+| 5 | 4,629 | 4,821 | 178 |
+| 6 | 3,549 | 3,722 | 155 |
+| 7 | 2,768 | 2,876 | 100 |
+| 8 | 2,190 | 2,269 | 75 |
 | 9 | 1,759 | 1,818 | 57 |
 | 10 | 1,422 | 1,460 | 38 |
 | 11 | 1,121 | 1,158 | 36 |
@@ -1041,17 +1088,17 @@ The final section gives ranks 1–3. Each row counts only cases for which that r
 
 ## 5. Checking the order of successive values
 
-For the 12,554 cases with further representations, repeat the exhaustive check in Section 4 up to the last listed value in each case. Sort the distinct common values in increasing order, starting at rank 1. Rows at the same value share a rank. The comparison includes all ties and rules out missing intermediate values.
+For the 12,555 cases with further representations, repeat the exhaustive check in Section 4 up to the last listed value in each case. Sort the distinct common values in increasing order, starting at rank 1. Rows at the same value share a rank. The comparison includes all ties and rules out missing intermediate values.
 
 Ranks 4 and above appear in Table C.
 
 | Rank | Cases | Representations | Cases with ties |
 |---:|---:|---:|---:|
-| 1 | 20,727 | 23,260 | 1,757 |
-| 2 | 12,554 | 13,859 | 950 |
-| 3 | 8,458 | 8,996 | 435 |
+| 1 | 20,728 | 23,261 | 1,757 |
+| 2 | 12,555 | 13,860 | 950 |
+| 3 | 8,459 | 8,997 | 435 |
 
-The two CSV files contain 75,342 representations, 53,355 distinct common values and 70,514 distinct unordered pairs of multisets of evaluated powers. The minimum repeated in each comparison in Table B is counted only once.
+The two CSV files contain 75,352 representations, 53,363 distinct common values and 70,522 distinct unordered pairs of multisets of evaluated powers. The minimum repeated in each comparison in Table B is counted only once.
 
 ### Data and independent checks
 
