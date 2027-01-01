@@ -1,0 +1,21 @@
+N,source,source_index,public_value_type,integer_witness,match,cases,cases_matching_one_side,source_url,related_equality,reference_in_catalogue
+743008370688,A001021,,perfect_power,12^11,one_side,14487,14487,https://oeis.org/A001021,,
+1099511627776,A000302,,perfect_power,2^40,one_side,14550,14550,https://oeis.org/A000302,,
+1099511627776,Perrenet,e45d3af2-ad93-4dd7-b6c3-caa82e15a335,same_single_power,256^5,one_side,14550,14550,https://powersums.jorisperrenet.com/,256^5 = 253^5 + 138^5 + 101^5 + 75^5 + 739,"Eugene Go (2026), as attributed in the catalogue"
+3138428376721,A001020,,perfect_power,11^12,one_side,14705,14705,https://oeis.org/A001020,,
+3138428376721,Perrenet,cubes-n0729-0091,same_single_power,14641^3,one_side,14705,14705,https://powersums.jorisperrenet.com/,14641^3 = 14542^3 + 3984^3 + 729,"Gardiner, Lazarus and Stein (1964), https://doi.org/10.1090/S0025-5718-1964-0175843-9"
+8649755859375,A001024,,perfect_power,15^11,one_side,15703,15703,https://oeis.org/A001024,,
+16926659444736,A000400,,perfect_power,6^17,one_side,14855,14855,https://oeis.org/A000400,,
+22876792454961,A003392,4716,sum_of_powers,27^9 + 27^9 + 27^9,value_only,14961,,https://oeis.org/A003392/b003392.txt,,
+35184372088832,A001018,,perfect_power,2^45,one_side,15434,15434,https://oeis.org/A001018,,
+35184372088832,Perrenet,c0f27b86-f593-4eff-aa40-99d7b88bf73a,same_single_power,512^5,one_side,15434,15434,https://powersums.jorisperrenet.com/,512^5 = 482^5 + 390^5 + 171^5 + 36^5 + 2373,"Eugene Go (2026), as attributed in the catalogue"
+101559956668416,A000400,,perfect_power,6^18,one_side,15401,15401,https://oeis.org/A000400,,
+101559956668416,Perrenet,cubes-n0064-0105,same_single_power,46656^3,one_side,15401,15401,https://powersums.jorisperrenet.com/,46656^3 = 46584^3 + 7772^3 + 64,"Kurt Mahler (1936), as attributed in the catalogue"
+232630513987207,A000420,,perfect_power,7^17,one_side,15730,15730,https://oeis.org/A000420,,
+281474976710656,A000302,,perfect_power,2^48,one_side,15024,15024,https://oeis.org/A000302,,
+281474976710656,Perrenet,cubes-n0729-0142,same_single_power,65536^3,one_side,15024,15024,https://powersums.jorisperrenet.com/,65536^3 = 65392^3 + 12279^3 + 729,"Gardiner, Lazarus and Stein (1964), https://doi.org/10.1090/S0025-5718-1964-0175843-9"
+1628413597910449,A000420,,perfect_power,7^18,one_side,15395 15732,15395 15732,https://oeis.org/A000420,,
+2384185791015625,A000351,,perfect_power,5^22,one_side,14608,14608,https://oeis.org/A000351,,
+3656158440062976,A000400,,perfect_power,6^20,one_side,14868,14868,https://oeis.org/A000400,,
+298023223876953125,A010813,,perfect_power,5^25,one_side,14679,14679,https://oeis.org/A010813,,
+7450580596923828125,A069030,,perfect_power,5^27,one_side,14443,14443,https://oeis.org/A069030,,
