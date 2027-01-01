@@ -1,0 +1,78 @@
+N,source,source_index,public_value_type,integer_witness,match,cases,cases_matching_one_side,source_url
+110075314176,A009968,,perfect_power,24^8,one_side,12331,12331,https://oeis.org/A009968
+137858491849,A001022,,perfect_power,13^10,one_side,11081,11081,https://oeis.org/A001022
+282429536481,A000244,,perfect_power,3^24,one_side,10970,10970,https://oeis.org/A000244
+282429536481,Perrenet,cubes-n0729-0065,same_single_power,6561^3,one_side,10970,10970,https://powersums.jorisperrenet.com/
+282429536481,Perrenet,cubes-n1870-0009,same_single_power,6561^3,one_side,10970,10970,https://powersums.jorisperrenet.com/
+289254654976,A001023,,perfect_power,14^10,one_side,13186,13186,https://oeis.org/A001023
+481170140857,A017489,19,perfect_power,217^5,one_side,6514,6514,https://oeis.org/A017489
+512000000001,A003391,189,sum_of_powers,1^9 + 20^9,one_side,13069,13069,https://oeis.org/A003391/b003391.txt
+678223072849,A000420,,perfect_power,7^14,one_side,6510 11243,6510 11243,https://oeis.org/A000420
+794280046581,A009965,,perfect_power,21^9,one_side,11801,11801,https://oeis.org/A009965
+852891037441,A009975,,perfect_power,31^8,one_side,10502,10502,https://oeis.org/A009975
+1207269217792,A009966,,perfect_power,22^9,one_side,6110 12076,6110 12076,https://oeis.org/A009966
+1207269217792,Perrenet,cubes-n2269-0018,same_single_power,10648^3,one_side,6110 12076,6110 12076,https://powersums.jorisperrenet.com/
+1406408618241,A009977,,perfect_power,33^8,one_side,4751,4751,https://oeis.org/A009977
+1792160394037,A001022,,perfect_power,13^11,one_side,5527 11949,5527 11949,https://oeis.org/A001022
+1954897493193,A016771,19,perfect_power,57^7,one_side,9821,9821,https://oeis.org/A016771
+2541865828329,A000244,,perfect_power,3^26,one_side,4886 9587,4886 9587,https://oeis.org/A000244
+2641807540224,A009968,,perfect_power,24^9,one_side,10432,10432,https://oeis.org/A009968
+2641807540224,Perrenet,cubes-n0216-0100,same_single_power,13824^3,one_side,10432,10432,https://powersums.jorisperrenet.com/
+2641807540225,A003391,275,sum_of_powers,1^9 + 24^9,one_side,11351,11351,https://oeis.org/A003391/b003391.txt
+2821109907456,A000400,,perfect_power,6^16,one_side,6600,6600,https://oeis.org/A000400
+3138428376721,A001020,,perfect_power,11^12,one_side,7377 11557 13578,7377 11557 13578,https://oeis.org/A001020
+3138428376721,Perrenet,cubes-n0729-0091,same_single_power,14641^3,one_side,7377 11557 13578,7377 11557 13578,https://powersums.jorisperrenet.com/
+4398046511104,A000302,,perfect_power,2^42,one_side,12696,12696,https://oeis.org/A000302
+4398046511105,A062395,14,power_plus_one,8^14 + 1,one_side,6242,6242,https://oeis.org/A062395
+4747561509943,A000420,,perfect_power,7^15,one_side,5973 11935,5973 11935,https://oeis.org/A000420
+8916100448256,A001021,,perfect_power,12^12,one_side,9485,9485,https://oeis.org/A001021
+8916100448256,Perrenet,cubes-n0729-0103,same_single_power,20736^3,one_side,9485,9485,https://powersums.jorisperrenet.com/
+10000000000000,A011557,,perfect_power,10^13,one_side,4550 8884 12756,4550 8884 12756,https://oeis.org/A011557
+10578455953408,A009972,,perfect_power,28^9,one_side,5932,5932,https://oeis.org/A009972
+14507145975869,A009973,,perfect_power,29^9,one_side,5932,5932,https://oeis.org/A009973
+14507145975869,Perrenet,cubes-n0125-0063,same_single_power,24389^3,one_side,5932,5932,https://powersums.jorisperrenet.com/
+14507145975871,A003392,3935,sum_of_powers,1^9 + 1^9 + 29^9,one_side,10863,10863,https://oeis.org/A003392/b003392.txt
+22876792454961,A003392,4716,sum_of_powers,27^9 + 27^9 + 27^9,value_only,7267 8422,,https://oeis.org/A003392/b003392.txt
+22876792454962,A062396,14,power_plus_one,9^14 + 1,one_side,5372,5372,https://oeis.org/A062396
+23298085122481,A001022,,perfect_power,13^12,one_side,8730,8730,https://oeis.org/A001022
+23298085122481,Perrenet,cubes-n0729-0115,same_single_power,28561^3,one_side,8730,8730,https://powersums.jorisperrenet.com/
+33232930569601,A000420,,perfect_power,7^16,one_side,5451 5734 6745 7735 8966 8972 9020 10430 10772,5451 5734 6745 7735 8966 8972 9020 10430 10772,https://oeis.org/A000420
+34522712143931,A001020,,perfect_power,11^13,one_side,9350,9350,https://oeis.org/A001020
+34522712143932,A034524,13,power_plus_one,11^13 + 1,one_side,6551,6551,https://oeis.org/A034524
+35184372088832,A001018,,perfect_power,2^45,one_side,7533 8499 8988 10508,7533 8499 8988 10508,https://oeis.org/A001018
+35184372088832,Perrenet,c0f27b86-f593-4eff-aa40-99d7b88bf73a,same_single_power,512^5,one_side,7533 8499 8988 10508,7533 8499 8988 10508,https://powersums.jorisperrenet.com/
+35184372350976,A003391,495,sum_of_powers,4^9 + 32^9,one_side,10230,10230,https://oeis.org/A003391/b003391.txt
+35184759509321,A003391,500,sum_of_powers,9^9 + 32^9,one_side,10230,10230,https://oeis.org/A003391/b003391.txt
+95367431640625,A000351,,perfect_power,5^20,one_side,8454 11884,8454 11884,https://oeis.org/A000351
+95367433737777,A082872,20,repeated_prime_factors,2^20 + 2^20 + 5^20,value_only,10175,,https://oeis.org/A082872
+100000000000000,A011557,,perfect_power,10^14,one_side,10274,10274,https://oeis.org/A011557
+101559956668416,A000400,,perfect_power,6^18,one_side,7069,7069,https://oeis.org/A000400
+101559956668416,Perrenet,cubes-n0064-0105,same_single_power,46656^3,one_side,7069,7069,https://powersums.jorisperrenet.com/
+101559956668417,A003391,624,sum_of_powers,1^9 + 36^9,one_side,7720 10856 13249,7720 10856 13249,https://oeis.org/A003391/b003391.txt
+205891132094649,A001019,,perfect_power,3^30,one_side,13528,13528,https://oeis.org/A001019
+205891132094649,Perrenet,cubes-n0001-0061,same_single_power,59049^3,one_side,13528,13528,https://powersums.jorisperrenet.com/
+205891132094649,Perrenet,waldby-515-729-665-592,same_single_power,729^5,one_side,13528,13528,https://powersums.jorisperrenet.com/
+232630513987207,A000420,,perfect_power,7^17,one_side,5468 5508 10309,5468 5508 10309,https://oeis.org/A000420
+232630513987208,A034491,17,power_plus_one,7^17 + 1,one_side,9502,9502,https://oeis.org/A034491
+281474976710656,A000302,,perfect_power,2^48,one_side,4719 5706 9474 9894 10580,4719 5706 9474 9894 10580,https://oeis.org/A000302
+281474976710656,Perrenet,cubes-n0729-0142,same_single_power,65536^3,one_side,4719 5706 9474 9894 10580,4719 5706 9474 9894 10580,https://powersums.jorisperrenet.com/
+281474976710657,A003380,1984,sum_of_powers,1^8 + 64^8,one_side,6571 13980,6571 13980,https://oeis.org/A003380/b003380.txt
+476837158203125,A000351,,perfect_power,5^21,one_side,4455 9426 10534,4455 9426 10534,https://oeis.org/A000351
+572204589843750,A003948,21,generating_function_coefficient,5^21 + 5^20,one_side,11348,11348,https://oeis.org/A003948
+609359740010496,A000400,,perfect_power,6^19,one_side,5088 6496 7971 8978 9122 10330 11449 11927 12442 14037,5088 6496 7971 8978 9122 10330 11449 11927 12442 14037,https://oeis.org/A000400
+710919696678913,A199321,18,7_times_power_plus_one,710919696678912 + 1,value_only,8383,,https://oeis.org/A199321
+1125899906842625,A207262,13,power_plus_one,2^50 + 1,one_side,13512,13512,https://oeis.org/A207262
+1628413597910449,A000420,,perfect_power,7^18,one_side,4687 4921 9237 9630 11190 11536,4687 4921 9237 9630 11190 11536,https://oeis.org/A000420
+1853020188851842,A003380,3184,sum_of_powers,1^8 + 81^8,one_side,10178,10178,https://oeis.org/A003380/b003380.txt
+2251799813685249,A062395,17,power_plus_one,8^17 + 1,one_side,9502,9502,https://oeis.org/A062395
+2384185791015625,A000351,,perfect_power,5^22,one_side,4699 6720 13242,4699 6720 13242,https://oeis.org/A000351
+3656158440062976,A000400,,perfect_power,6^20,one_side,10367 10727,10367 10727,https://oeis.org/A000400
+4503599627370497,A199493,17,twice_power_plus_one,2^52 + 1,one_side,14056,14056,https://oeis.org/A199493
+11920928955078125,A000351,,perfect_power,5^23,one_side,5091 7013 12175 13714,5091 7013 12175 13714,https://oeis.org/A000351
+21936950640377856,A000400,,perfect_power,6^21,one_side,4399 9783 12065,4399 9783 12065,https://oeis.org/A000400
+59604644775390625,A009969,,perfect_power,5^24,one_side,5443 6491 10873 11280 12252 12284 13105 13792,5443 6491 10873 11280 12252 12284 13105 13792,https://oeis.org/A009969
+59604644775390625,Perrenet,known-8-1-11-125-112,same_single_power,125^8,one_side,5443 6491 10873 11280 12252 12284 13105 13792,5443 6491 10873 11280 12252 12284 13105 13792,https://powersums.jorisperrenet.com/research/seventh-and-eighth-powers/
+59604644775390625,Perrenet,cubes-n0729-0258,same_single_power,390625^3,one_side,5443 6491 10873 11280 12252 12284 13105 13792,5443 6491 10873 11280 12252 12284 13105 13792,https://powersums.jorisperrenet.com/
+298023223876953125,A010813,,perfect_power,5^25,one_side,4625 6714 10191 12403 12734,4625 6714 10191 12403 12734,https://oeis.org/A010813
+665416609183179842,A060895,13,power_plus_one,13^16 + 1,one_side,4344,4344,https://oeis.org/A060895
+7450580596923828125,A069030,,perfect_power,5^27,one_side,6821 13964,6821 13964,https://oeis.org/A069030
