@@ -4,8 +4,9 @@ N,source,source_index,public_value_type,integer_witness,match,cases,cases_matchi
 282429536481,A000244,,perfect_power,3^24,one_side,10970,10970,https://oeis.org/A000244
 282429536481,Perrenet,cubes-n0729-0065,same_single_power,6561^3,one_side,10970,10970,https://powersums.jorisperrenet.com/
 282429536481,Perrenet,cubes-n1870-0009,same_single_power,6561^3,one_side,10970,10970,https://powersums.jorisperrenet.com/
-289254654976,A001023,,perfect_power,14^10,one_side,13186,13186,https://oeis.org/A001023
+289254654976,A001023,,perfect_power,14^10,one_side,13186 14208,13186 14208,https://oeis.org/A001023
 481170140857,A017489,19,perfect_power,217^5,one_side,6514,6514,https://oeis.org/A017489
+500246412961,A009973,,perfect_power,29^8,one_side,14191,14191,https://oeis.org/A009973
 512000000001,A003391,189,sum_of_powers,1^9 + 20^9,one_side,13069,13069,https://oeis.org/A003391/b003391.txt
 678223072849,A000420,,perfect_power,7^14,one_side,6510 11243,6510 11243,https://oeis.org/A000420
 794280046581,A009965,,perfect_power,21^9,one_side,11801,11801,https://oeis.org/A009965
@@ -25,8 +26,8 @@ N,source,source_index,public_value_type,integer_witness,match,cases,cases_matchi
 4398046511104,A000302,,perfect_power,2^42,one_side,12696,12696,https://oeis.org/A000302
 4398046511105,A062395,14,power_plus_one,8^14 + 1,one_side,6242,6242,https://oeis.org/A062395
 4747561509943,A000420,,perfect_power,7^15,one_side,5973 11935,5973 11935,https://oeis.org/A000420
-8916100448256,A001021,,perfect_power,12^12,one_side,9485,9485,https://oeis.org/A001021
-8916100448256,Perrenet,cubes-n0729-0103,same_single_power,20736^3,one_side,9485,9485,https://powersums.jorisperrenet.com/
+8916100448256,A001021,,perfect_power,12^12,one_side,9485 14284,9485 14284,https://oeis.org/A001021
+8916100448256,Perrenet,cubes-n0729-0103,same_single_power,20736^3,one_side,9485 14284,9485 14284,https://powersums.jorisperrenet.com/
 10000000000000,A011557,,perfect_power,10^13,one_side,4550 8884 12756,4550 8884 12756,https://oeis.org/A011557
 10578455953408,A009972,,perfect_power,28^9,one_side,5932,5932,https://oeis.org/A009972
 14507145975869,A009973,,perfect_power,29^9,one_side,5932,5932,https://oeis.org/A009973

@@ -10,14 +10,14 @@ $$914^6+2297^6+9944^6+12096^6+13618^6=1799123^4.$$
 
 | 题目 | 中文 | English |
 |---|---|---|
-| 20,715 类混合幂和的最小公共值 · Least Common Values for 20,715 Pairs of Mixed Power Sums | [全文](papers/primitive-minima/README.md) · [PDF](papers/primitive-minima/primitive-minima.pdf) | [Text](papers/primitive-minima/README.en.md) · [PDF](papers/primitive-minima/primitive-minima-en.pdf) |
+| 20,727 类混合幂和的最小公共值 · Least Common Values for 20,727 Pairs of Mixed Power Sums | [全文](papers/primitive-minima/README.md) · [PDF](papers/primitive-minima/primitive-minima.pdf) | [Text](papers/primitive-minima/README.en.md) · [PDF](papers/primitive-minima/primitive-minima-en.pdf) |
 | 六次幂和等于五次幂的整除极小解 · Divisibility-Minimal Solutions for Sums of Sixth Powers Equal to a Fifth Power | [全文](papers/divisibility-minimal/README.md) · [PDF](papers/divisibility-minimal/divisibility-minimal.pdf) | [Text](papers/divisibility-minimal/README.en.md) · [PDF](papers/divisibility-minimal/divisibility-minimal-en.pdf) |
 
-**[本原解数表与复算程序](papers/primitive-minima/)**　第一篇收录 20,715 题（原编号 90 至 25674），给出 23,247 组最小表示，另列出 12,550 道题中紧随其后的 52,078 组表示。共有 1,756 题的最小值有并列解。第 107、332、333、334 题各有两组并列最小表示，第 272 题第二小值也有两组并列。
+**[本原解数表与复算程序](papers/primitive-minima/)**　第一篇收录 20,727 题（原编号 90 至 25674），给出 23,260 组最小表示，另列出 12,554 道题中紧随其后的 52,082 组表示。共有 1,757 题的最小值有并列解。第 107、332、333、334 题各有两组并列最小表示，第 272 题第二小值也有两组并列。
 
 **[整除极小解的证明与程序](papers/divisibility-minimal/)**　第二篇确定五项与十八项情形的最小右端底数，证明有一组十八项解的右底数为 144，逐项取约数恰能得到两个更小的解，右底数分别为 16 和 72，三组解的最大公约数均为 2，并构造公因数为 2 的十八项整除极小解无穷族。这些非本原解单独收录。
 
-This collection began with a fourth power written as a sum of five sixth powers. The first paper determines the least common values in 20,715 mixed power-sum equations, under primitivity and indecomposability. Its [data and code](papers/primitive-minima/) cover 23,247 minimizing representations and 52,078 subsequent representations in 12,550 cases.
+This collection began with a fourth power written as a sum of five sixth powers. The first paper determines the least common values in 20,727 mixed power-sum equations, under primitivity and indecomposability. Its [data and code](papers/primitive-minima/) cover 23,260 minimizing representations and 52,082 subsequent representations in 12,554 cases.
 
 The second paper studies sums of positive sixth powers equal to a fifth power. It determines the least right-hand bases for five and eighteen terms, proves that an eighteen-term solution with right-hand base 144 has exactly two strict predecessors with right-hand bases 16 and 72 (all three have gcd 2), and constructs infinitely many divisibility-minimal eighteen-term solutions with gcd 2. Its [verification scripts](papers/divisibility-minimal/) accompany the proofs. Nonprimitive examples are excluded from the primitive counts below.
 
@@ -27,11 +27,11 @@ Both languages use the same datasets and verification scripts. Timestamps record
 
 ## Primitive equalities
 
-**75,697 组本原解 · 20,808 种题型**　[五个六次方之和](#five-sixth-powers) · [第十二批](#batch-12) · [第十一批](#batch-11) · [第十批](#batch-10) · [第九批](#batch-9) · [第八批](#batch-8) · [第七批](#batch-7) · [第六批](#batch-6) · [第五批](#batch-5) · [第四批](#batch-4) · [第三批](#batch-3) · [第二批](#batch-2) · [第一批最小值](#minima) · [第一批等式](#results) · [七组详例](#examples)
+**75,714 组本原解 · 20,820 种题型**　[五个六次方之和](#five-sixth-powers) · [第十二批](#batch-12) · [第十一批](#batch-11) · [第十批](#batch-10) · [第九批](#batch-9) · [第八批](#batch-8) · [第七批](#batch-7) · [第六批](#batch-6) · [第五批](#batch-5) · [第四批](#batch-4) · [第三批](#batch-3) · [第二批](#batch-2) · [第一批最小值](#minima) · [第一批等式](#results) · [七组详例](#examples)
 
-按指数位置计数。比较两侧幂值的多重集并合并左右换边后，合计 70,867 种。取正整数，允许底数重复。所有底数的最大公约数为 1，左右两侧没有相等的非空真子和。同侧、同指数的项互换视为同一组。表中最小值均由有限范围的整数穷举确定。时间为本机记录时间，统一采用北京时间（UTC+8）。
+按指数位置计数。比较两侧幂值的多重集并合并左右换边后，合计 70,883 种。取正整数，允许底数重复。所有底数的最大公约数为 1，左右两侧没有相等的非空真子和。同侧、同指数的项互换视为同一组。表中最小值均由有限范围的整数穷举确定。时间为本机记录时间，统一采用北京时间（UTC+8）。
 
-We count 75,697 primitive representations in 20,808 families by their exponent positions. Ignoring the order of the two multisets of evaluated powers gives 70,867 distinct pairs. Positive bases may repeat. Only permutations among terms with the same exponent on the same side are ignored. The overall gcd is one and there are no equal nonempty proper subsums across the two sides. Minima are computational. Times are local search records (UTC+8).
+We count 75,714 primitive representations in 20,820 families by their exponent positions. Ignoring the order of the two multisets of evaluated powers gives 70,883 distinct pairs. Positive bases may repeat. Only permutations among terms with the same exponent on the same side are ignored. The overall gcd is one and there are no equal nonempty proper subsums across the two sides. Minima are computational. Times are local search records (UTC+8).
 
 ## Five sixth powers
 
@@ -56,19 +56,19 @@ $$19^6+54^6+57^6+2\cdot68^6+85^6+90^6=259^5=1{,}165{,}463{,}885{,}299.$$
 
 ## Batch 12
 
-### 第十二批 · 263 题（原编号 4344 至 14056，非连续）
+### 第十二批 · 275 题（原编号 4344 至 14383，非连续）
 
-[本批 430 组等式与排名](papers/primitive-minima/batch-12.csv) · [相近公开记录](papers/primitive-minima/related-values.csv) · [中文全文](papers/primitive-minima/README.md) · [English text](papers/primitive-minima/README.en.md)
+[本批 447 组等式与排名](papers/primitive-minima/batch-12.csv) · [相近公开记录](papers/primitive-minima/related-values.csv) · [中文全文](papers/primitive-minima/README.md) · [English text](papers/primitive-minima/README.en.md)
 
-截至 2027-01-01 18:27:18（北京时间），独立枚举从公共值 1 开始，核实了 271 题的 438 组表示。8 题在最小值处与本库旧记录的两侧幂值重合，整题略去。其余 263 题有 325 组最小表示，其中 38 题有并列。62 题另列 105 组后续表示。两份主表已包括这批数据。
+截至 2027-01-01 18:52:21（北京时间），独立枚举从公共值 1 开始，核实了 284 题的 456 组表示。9 题在最小值处与本库旧记录的两侧幂值重合，整题略去。其余 275 题有 338 组最小表示，其中 39 题有并列。66 题另列 109 组后续表示。两份主表已包括这批数据。
 
-第 5443 题的右侧 $5^{24}=125^8$ 曾在[十一项八次幂等式](https://powersums.jorisperrenet.com/research/seventh-and-eighth-powers/)中出现。本题左侧为不同的七项混合幂和。对照表列出 62 个公共值的 77 条相关记录。检索范围内未找到两侧都相同的更早公开配对，不能据此认定首发。
+第 5443 题的右侧 $5^{24}=125^8$ 曾在[十一项八次幂等式](https://powersums.jorisperrenet.com/research/seventh-and-eighth-powers/)中出现。本题左侧为不同的七项混合幂和。对照表列出 63 个公共值的 78 条相关记录。检索范围内未找到两侧都相同的更早公开配对，不能据此认定首发。
 
 [Batch 12 with ranks and timestamps](papers/primitive-minima/batch-12.csv) · [Related public records](papers/primitive-minima/related-values.csv)
 
-We checked 438 representations in 271 cases by enumerating from 1 through the last reported common value in each case. After omitting eight cases whose minima duplicated earlier pairs in this repository, 263 cases remain. They have 325 minimizing representations, with ties in 38 cases. We also give 105 subsequent representations in 62 cases. The extract is included in the two main tables. The cutoff was 2027-01-01 18:27:18 (UTC+8).
+We checked 456 representations in 284 cases by enumerating from 1 through the last reported common value in each case. After omitting nine cases whose minima duplicated earlier pairs in this repository, 275 cases remain. They have 338 minimizing representations, with ties in 39 cases. We also give 109 subsequent representations in 66 cases. The extract is included in the two main tables. The cutoff was 2027-01-01 18:52:21 (UTC+8).
 
-The right side of case 5443, $5^{24}=125^8$, occurs in an [identity with eleven eighth powers](https://powersums.jorisperrenet.com/research/seventh-and-eighth-powers/). Our seven terms on the left have different values. The comparison file gives 77 related records for 62 values. Our checks found no earlier public occurrence of both sides of a retained pair. No priority claim follows.
+The right side of case 5443, $5^{24}=125^8$, occurs in an [identity with eleven eighth powers](https://powersums.jorisperrenet.com/research/seventh-and-eighth-powers/). Our seven terms on the left have different values. The comparison file gives 78 related records for 63 values. Our checks found no earlier public occurrence of both sides of a retained pair. No priority claim follows.
 
 ## Batch 11
 
@@ -450,7 +450,7 @@ N、X、Y 标出该组达到的最小值。Y= 表示并列，横线表示三项�
 
 ### 第一批 · 43 道题的计算最小值
 
-第一批有 242 组等式，对应 228 个不同的公共值。七组详例中有三组也在第一批表中，汇总时只计一次。加上第二批 56 组、续跑第 36 题一组、第三批 21 组、七项补录一组、第四批 15 组、第五批 110 组、第六批 91 组、第七批 126 组、第八批 1,553 组、第九批 16,557 组、早期题目补录 32 组、第十批 6,436 组、第十一批 50,022 组和第十二批 430 组，共 75,697 组。
+第一批有 242 组等式，对应 228 个不同的公共值。七组详例中有三组也在第一批表中，汇总时只计一次。加上第二批 56 组、续跑第 36 题一组、第三批 21 组、七项补录一组、第四批 15 组、第五批 110 组、第六批 91 组、第七批 126 组、第八批 1,553 组、第九批 16,557 组、早期题目补录 32 组、第十批 6,436 组、第十一批 50,022 组和第十二批 447 组，共 75,714 组。
 
 ### 怎样读表
 
