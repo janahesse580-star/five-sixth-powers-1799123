@@ -3,7 +3,7 @@
 Run python verify_followups.py [path/to/minima.csv] [path/to/followups.csv].
 Both tables and verify_minima.py may be placed beside this script.
 This script checks the 12555 follow-up cases. Run verify_minima.py separately
-to check all 20728 cases in the minima table. Requires Python 3.9+.
+to check all 20729 cases in the minima table. Requires Python 3.9+.
 
 Optional faster check of BOTH tables with the supplied C++17 companion:
     g++ -O3 -std=c++17 verify_fast.cpp -o verify_fast

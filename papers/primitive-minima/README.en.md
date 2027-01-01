@@ -1,8 +1,8 @@
-# Least Common Values for 20,728 Pairs of Mixed Power Sums
+# Least Common Values for 20,729 Pairs of Mixed Power Sums
 
 [English PDF](primitive-minima-en.pdf) · [中文全文](README.md) · [中文 PDF](primitive-minima.pdf) · 1 January 2027
 
-**Abstract.** We determine the least common value of each of 20,728 pairs of mixed power sums over positive integers, subject to primitivity and indecomposability. There is a unique minimizer in 18,971 cases and a tie in 1,757. The two data tables contain all 23,261 minimizers and 52,091 further representations in 12,555 cases. The accompanying programs independently check the minima and ranks.
+**Abstract.** We determine the least common value of each of 20,729 pairs of mixed power sums over positive integers, subject to primitivity and indecomposability. There is a unique minimizer in 18,972 cases and a tie in 1,757. The two data tables contain all 23,262 minimizers and 52,091 further representations in 12,555 cases. The accompanying programs independently check the minima and ranks.
 
 ## 1. The problem
 
@@ -16,7 +16,7 @@ For each fixed pair of exponent lists, we minimize $N$ over all admissible repre
 
 ## 2. Minima and representation counts
 
-We retain the dataset numbering for 20,728 selected cases with IDs from 90 to 25674. The right side is a single power in 5,783 cases. The other 14,945 have sums on both sides. The 13,400 distinct minima range from 515 (case 16010) to 7,450,580,596,923,828,125 (cases 2447, 6821, 13964).
+We retain the dataset numbering for 20,729 selected cases with IDs from 90 to 25674. The right side is a single power in 5,783 cases. The other 14,946 have sums on both sides. The 13,400 distinct minima range from 515 (case 16010) to 7,450,580,596,923,828,125 (cases 2447, 6821, 13964).
 
 Several cases can share the same $N$. Cases 93, 94 and 114 all have minimum $5^{14}=6\,103\,515\,625$, with different bases and exponents on the left. Cases 90 and 117 both have minimum $4^{18}$.
 
@@ -28,7 +28,7 @@ $$2304^3+62^6+2^7+3^{10}+7^{11}=148^5,$$
 
 $$3844^3+48^6+2^7+3^{10}+7^{11}=148^5.$$
 
-Since $2304=48^2$ and $3844=62^2$, the first two terms in each equation sum to $48^6+62^6$. The bases assigned to the exponents differ, so we count two solutions. If we instead record only the multiset of evaluated powers on each side, these two rows coincide. Cases 167 and 221 also coincide because $4^{12}=2^{24}$. The 23,261 minimal representations give 21,632 distinct pairs of multisets when swapping the two sides is also ignored.
+Since $2304=48^2$ and $3844=62^2$, the first two terms in each equation sum to $48^6+62^6$. The bases assigned to the exponents differ, so we count two solutions. If we instead record only the multiset of evaluated powers on each side, these two rows coincide. Cases 167 and 221 also coincide because $4^{12}=2^{24}$. The 23,262 minimal representations give 21,633 distinct pairs of multisets when swapping the two sides is also ignored.
 
 ## 4. A finite proof of global minimality
 
@@ -151,6 +151,26 @@ $24421808^2+79^7+8^{12}+3^{24}+2^{36}=4982^4.$
 **Exhaustion.** For each $1\le y\le8500$, enumerate the four powers other than the square whose sum is less than $y^4$. There are 112,104,272 positive remainders across the interval. Discard nonsquare residues modulo 5040 and test every remaining difference by integer square root. The [standalone verifier](verify_2389.py) reproduces all 20 solutions. The first two have $y=578$ and $y=672$ and gcd 2. Table B gives the ten primitive solutions in order. The ten nonprimitive solutions are treated separately.
 
 **Related value.** [OEIS A256763](https://oeis.org/A256763) also contains $3691^4$ in an array count. We found no earlier record of the same decomposition in the sources checked. This independent enumeration is separate from batch 12.
+
+## 4.6  Case 9185. One above the search limit
+
+For $x^2+a^4+b^{20}+c^{21}=p^{10}+q^{14}$, the least common value is $8^{14}+1$. Only one positive tuple attains it. The computation was recorded on 1 January 2027 (UTC+8).
+
+| Case / Rank | Equation | Common value N | UTC+8 |
+|---|---|---:|---:|
+| 9185 / 1 | `2097151^2 + 32^4 + 2^20 + 2^21 = 1^10 + 8^14` | 4,398,046,511,105 | 19:27:58 |
+
+**Verification of the equality.** Put $u=2^{21}$. The terms after the square are $u/2,u/2,u$. The right side is $1+u^2$. The equation follows from
+
+$$(u-1)^2+u/2+u/2+u=1+u^2.$$
+
+The tuple is primitive because $p=1$. A proper equality would require a nonempty left subsum of 1, possibly after taking complements. Every left term is greater than 1.
+
+**Proof of minimality.** With both sides containing sums, the search coordinate here is $B=\lceil N^{1/14}\rceil$. The completed interval $B\le8$ ends at $N=8^{14}$. The displayed solution belongs to the next interval, even though $q=8$.
+
+The [independent check](verify_9185.py) takes all positive $p,q$ with $N=p^{10}+q^{14}\le8^{14}+1$ and all positive $a,b,c$ with $a^4+b^{20}+c^{21}<N$. Exactly one of the 682,597 positive remainders is a square. This proves the minimum and uniqueness for this exponent list, even before the gcd and subsum tests.
+
+**Earlier occurrences.** [OEIS A062395](https://oeis.org/A062395) and [A228081](https://oeis.org/A228081) give the same value as $8^{14}+1$ and $64^7+1$. Cases 6242, 8523, 13471 and 25232 in our tables also have the right-hand terms $1,2^{42}$. Their left-hand multisets differ. We found no earlier matching pair in the sources checked. The identity itself is elementary.
 
 ## Table A. Minimal representations, cases 90–109
 
@@ -1094,11 +1114,11 @@ Ranks 4 and above appear in Table C.
 
 | Rank | Cases | Representations | Cases with ties |
 |---:|---:|---:|---:|
-| 1 | 20,728 | 23,261 | 1,757 |
+| 1 | 20,729 | 23,262 | 1,757 |
 | 2 | 12,555 | 13,860 | 950 |
 | 3 | 8,459 | 8,997 | 435 |
 
-The two CSV files contain 75,352 representations, 53,363 distinct common values and 70,522 distinct unordered pairs of multisets of evaluated powers. The minimum repeated in each comparison in Table B is counted only once.
+The two CSV files contain 75,353 representations, 53,363 distinct common values and 70,523 distinct unordered pairs of multisets of evaluated powers. The minimum repeated in each comparison in Table B is counted only once.
 
 ### Data and independent checks
 

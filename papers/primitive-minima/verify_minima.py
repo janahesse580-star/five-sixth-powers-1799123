@@ -283,7 +283,7 @@ CASE_INTERVALS = [
     [9104, 9108], [9110, 9112], [9114, 9123], [9125, 9131], [9133, 9133],
     [9135, 9135], [9138, 9139], [9141, 9145], [9148, 9153], [9155, 9155],
     [9157, 9159], [9161, 9163], [9166, 9169], [9171, 9171], [9173, 9176],
-    [9178, 9178], [9180, 9181], [9183, 9184], [9187, 9196], [9198, 9203],
+    [9178, 9178], [9180, 9181], [9183, 9185], [9187, 9196], [9198, 9203],
     [9205, 9208], [9210, 9210], [9213, 9213], [9215, 9218], [9220, 9220],
     [9222, 9222], [9225, 9229], [9232, 9235], [9237, 9238], [9240, 9246],
     [9248, 9248], [9250, 9250], [9252, 9252], [9255, 9255], [9257, 9261],
@@ -930,7 +930,7 @@ def main(path):
         for _, bases in found:
             powers = [b**e for b, e in zip(bases, p + q)]
             all_powers.add(tuple(sorted((tuple(sorted(powers[:len(p)])), tuple(sorted(powers[len(p):]))))))
-    if count != 23261:
+    if count != 23262:
         raise ValueError("Unexpected total number of minimizing representations")
     print(f"Verified {len(rows)} cases, {count} rows, {len(all_powers)} distinct unordered pairs "
           f"of power multisets, {len(minima)} distinct minimum values.")
