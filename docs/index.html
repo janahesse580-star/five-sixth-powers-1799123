@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fbfaf6">
+<title>整数幂和方程检索 · Mixed Power Sums | 21,165 Diophantine equations</title>
+<meta name="description" content="按方程、指数列表或公共值检索 21,165 种整数幂和方程的本原解和最小值。Search 76,229 primitive solutions of Diophantine equations, sums of like and unlike powers, minima and ties.">
+<meta name="keywords" content="整数幂和,混合幂和,异次幂和,本原解,丢番图方程,Diophantine equations,mixed power sums,sums of unlike powers,primitive solutions">
+<link rel="canonical" href="https://janahesse580-star.github.io/five-sixth-powers-1799123/">
+<meta property="og:title" content="整数幂和方程检索 · Mixed Power Sums">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Find primitive solutions, least common values and ties by exponent pattern. 21,165 种方程，76,229 组本原表示。">
+<meta property="og:url" content="https://janahesse580-star.github.io/five-sixth-powers-1799123/">
+<link rel="icon" type="image/svg+xml" href="sigma.svg">
+<link rel="stylesheet" href="base.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Dataset","name":"Mixed Power Sums · 整数幂和方程数据库","url":"https://janahesse580-star.github.io/five-sixth-powers-1799123/","description":"A searchable catalogue of 21,165 equations with 76,229 primitive positive integer representations. The main tables report computational minima, ties and subsequent values for 21,072 fixed exponent patterns.","keywords":["Diophantine equations","primitive solutions","sums of unlike powers","least common value","mixed power sums","整数幂和","本原解"],"inLanguage":["zh-Hans","en"],"dateModified":"2027-01-02","isAccessibleForFree":true,"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","name":"Minima and ties","contentUrl":"https://raw.githubusercontent.com/janahesse580-star/five-sixth-powers-1799123/main/papers/primitive-minima/minima.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","name":"Subsequent values","contentUrl":"https://raw.githubusercontent.com/janahesse580-star/five-sixth-powers-1799123/main/papers/primitive-minima/followups.csv"}]}
+</script>
+<script src="index-data.js" defer></script>
+<script src="finder.js" defer></script>
+</head>
+<body>
+<header class="head">
+<div class="wrap headin">
+<a class="brand" href="./index.html"><span class="mark" aria-hidden="true">Σ</span> Mixed Power Sums</a>
+<nav aria-label="Site"><a class="desktop" href="browse.html" data-en="Browse">全部方程</a><a href="https://github.com/janahesse580-star/five-sixth-powers-1799123">GitHub ↗</a><button type="button" id="lang" aria-label="Switch language">English</button></nav>
+</div></header>
+<main class="wrap">
+<div class="mast">
+<div class="intro">
+<div class="over"><span class="rule"></span><span data-en="Computational number theory">计算数论</span><span class="edition">2027.01.02</span></div>
+<h1 data-en="Find a power sum">整数幂和方程检索</h1>
+<p class="lead" data-en="Enter a formula, exponents or a common value to find primitive solutions, minima and ties.">输入方程、两侧指数或公共值，查找本原解、最小值和并列解。</p>
+</div>
+<div class="stats"><div><b>21,165</b><span data-en="Equations">种方程</span></div><div><b>76,229</b><span data-en="Representations">组本原表示</span></div></div>
+</div>
+<section class="lookup" aria-label="Search">
+<form id="search" role="search">
+<label for="query" class="sr" data-en="Equation, exponents, case or value">方程、指数、题号或公共值</label>
+<div class="field">
+<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 6 6"/></svg>
+<input type="search" id="query" autocomplete="off" spellcheck="false" placeholder="a^2 + b^12 + c^23 = d^3 + e^9" maxlength="500" dir="ltr">
+<button class="go" data-en="Search" id="submit">查找</button>
+</div></form>
+<div class="examples">
+<span data-en="Try">试试</span>
+<button type="button" data-query="6,6,6,6,6 = 4" data-en="Five sixth powers">五个六次幂</button>
+<button type="button" data-query="2,12,23 = 3,9">2,12,23 = 3,9</button>
+<button type="button" data-query="#24461">#24461</button>
+<button type="button" data-query="95981367727">95981367727</button>
+<button type="button" id="how" aria-controls="tips" aria-expanded="false" data-en="Input guide">输入说明</button>
+</div>
+<div class="tips" id="tips" hidden>
+<p data-en="The order of terms, variable names and side order do not affect the lookup. Each term has its own independent positive integer base.">不区分字母、同侧项的顺序或等号方向。每一项的底数独立取正整数。</p>
+<ul>
+<li><span data-en="Formula">方程</span>　<code>x² + y¹² + z²³ = u³ + v⁹</code></li>
+<li><span data-en="Exponents">指数</span>　<code>2,12,23 = 3,9</code>　<span data-en="or">或</span>　<code>5×6 = 4</code> <span data-en="(five sixth powers) ">（五个六次幂）</span></li>
+<li><span data-en="Case number">题号</span>　<code>#1879</code>　<span data-en="Common value">公共值</span>　<code>95981367727</code></li>
+<li data-en="A single number searches common values and the bases on a one-term side. Prefix a case number with #.">单个数字优先查公共值和单项侧的底数。题号请加 #。输入数字组成的等式时，按各项的指数查题型。</li>
+</ul></div>
+</section>
+<div id="status" class="status" aria-live="polite" role="status"></div>
+<section id="results" aria-label="Results">
+<div class="result" id="sample">
+<div class="rowtop"><div><span class="tag" data-en="Worked example">示例</span> <a class="index" href="equations/018.html#1879">#1879</a></div><span data-en="Sums on both sides">两侧都有加法</span></div>
+<h2 class="math">a<sup>2</sup> + b<sup>12</sup> + c<sup>23</sup> = d<sup>3</sup> + e<sup>9</sup></h2>
+<div class="datum"><div><div class="label" data-en="Least common value">最小公共值</div><strong class="big">95,981,367,727</strong></div><div><div class="label" data-en="Primitive representation">本原表示</div><p class="math small">42678<sup>2</sup> + 4<sup>12</sup> + 3<sup>23</sup> = 4495<sup>3</sup> + 12<sup>9</sup></p></div></div>
+<div class="actions"><a href="equations/018.html#1879" data-en="View record →">查看原表 →</a><a href="https://github.com/janahesse580-star/five-sixth-powers-1799123/blob/main/catalog/018.md#1879" data-en="GitHub record ↗">GitHub 记录 ↗</a></div></div>
+</section>
+<noscript><p>未启用 JavaScript，仍可<a href="browse.html">浏览全部方程和解表</a>。 <a href="browse.html">Browse all tables without JavaScript.</a></p></noscript>
+<section class="end">
+<div class="mini"><h2 data-en="How to read a result">如何读表</h2>
+<p data-en="Positive bases may repeat. Their overall gcd is 1. No nonempty proper subsums on opposite sides are equal. All assignments at the same common value share a rank.">正整数底数允许重复，全部底数的最大公约数为 1。左右两侧没有相等的非空真子和。同一题中，公共值相同的表示并列。</p>
+<p data-en="Missing entries do not imply nonexistence. The separate paper on divisibility also includes nonprimitive solutions.">本表只收录已核实的题目，未收录不代表无解。整除极小解论文另列非本原表示。</p>
+<a href="browse.html" data-en="Browse all 258 volumes →">浏览 258 卷方程表 →</a>
+</div>
+<div class="mini refs"><h2 data-en="Papers and verification">论文与复算</h2>
+<a href="https://github.com/janahesse580-star/five-sixth-powers-1799123/blob/main/papers/primitive-minima/README.md" id="paper1" data-en="Least values of mixed power sums ↗">混合幂和的最小公共值 ↗</a>
+<a href="https://github.com/janahesse580-star/five-sixth-powers-1799123/blob/main/papers/divisibility-minimal/README.md" id="paper2" data-en="Divisibility-minimal solutions ↗">六次幂和等于五次幂的整除极小解 ↗</a>
+<a href="https://github.com/janahesse580-star/five-sixth-powers-1799123/tree/main/papers/primitive-minima" data-en="Tables and verification code ↗">数据表与验证程序 ↗</a>
+</div>
+</section>
+<footer><span>Mixed Power Sums</span><span data-en="Search runs in your browser">查询在浏览器内完成</span></footer>
+</main></body></html>

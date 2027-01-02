@@ -1,0 +1,82 @@
+N,source,source_index,public_value_type,integer_witness,match,cases,cases_matching_one_side,source_url,related_equality,reference_in_catalogue
+282429536481,A000244,,perfect_power,3^24,one_side,24866,24866,https://oeis.org/A000244,,
+282429536481,Perrenet,cubes-n0729-0065,same_single_power,6561^3,one_side,24866,24866,https://powersums.jorisperrenet.com/,6561^3 = 6480^3 + 2178^3 + 729,"Kurt Mahler (1936), as attributed in the catalogue"
+282429536481,Perrenet,cubes-n1870-0009,same_single_power,6561^3,one_side,24866,24866,https://powersums.jorisperrenet.com/,6561^3 = 6346^3 + 2995^3 + 1870,"Centrinia (2019), as attributed in the catalogue"
+285311670611,A001020,,perfect_power,11^11,one_side,24968,24968,https://oeis.org/A001020,,
+549755813888,A001018,,perfect_power,2^39,one_side,19903 20191,19903 20191,https://oeis.org/A001018,,
+678223072849,A000420,,perfect_power,7^14,one_side,20124,20124,https://oeis.org/A000420,,
+852891037441,A009975,,perfect_power,31^8,one_side,20387,20387,https://oeis.org/A009975,,
+1000000000000,A011557,,perfect_power,10^12,one_side,20350 21202 22019 22400,20350 21202 22019 22400,https://oeis.org/A011557,,
+1000000000000,Perrenet,cubes-n0729-0076,same_single_power,10000^3,one_side,20350 21202 22019 22400,20350 21202 22019 22400,https://powersums.jorisperrenet.com/,10000^3 = 9910^3 + 2991^3 + 729,"V. L. Gardiner, R. B. Lazarus and P. R. Stein (1964), as attributed in the catalogue"
+1522435234375,A016855,11,perfect_power,55^7,one_side,2111,2111,https://oeis.org/A016855,,
+2251875390625,A009979,,perfect_power,35^8,one_side,2392,2392,https://oeis.org/A009979,,
+2541865828329,A000244,,perfect_power,3^26,one_side,21537 22424,21537 22424,https://oeis.org/A000244,,
+2541865828329,A085332,,sum_of_cubes,6561^3 + 13122^3,value_only,21537 22424,,https://oeis.org/A085332,,
+2821109907456,A000400,,perfect_power,6^16,one_side,20267,20267,https://oeis.org/A000400,,
+3138428376721,A001020,,perfect_power,11^12,one_side,2772 25339,2772 25339,https://oeis.org/A001020,,
+3138428376721,Perrenet,cubes-n0729-0091,same_single_power,14641^3,one_side,2772 25339,2772 25339,https://powersums.jorisperrenet.com/,14641^3 = 14542^3 + 3984^3 + 729,"V. L. Gardiner, R. B. Lazarus and P. R. Stein (1964), as attributed in the catalogue"
+3570467226624,A001027,,perfect_power,18^10,one_side,20674,20674,https://oeis.org/A001027,,
+3814697265625,A000351,,perfect_power,5^18,one_side,23268,23268,https://oeis.org/A000351,,
+4049565169664,A001023,,perfect_power,14^11,one_side,24534,24534,https://oeis.org/A001023,,
+4398046511104,A000302,,perfect_power,2^42,one_side,19588 20816 21497,19588 20816 21497,https://oeis.org/A000302,,
+4398047559680,A164051,21,two_powers,2^42 + 2^20,one_side,23187,23187,https://oeis.org/A164051,,
+4747561509943,A000420,,perfect_power,7^15,one_side,25176,25176,https://oeis.org/A000420,,
+4747561509944,A034491,15,power_plus_one,7^15 + 1,one_side,19156,19156,https://oeis.org/A034491,,
+4747561509944,A228556,,sum_of_cubes,1^3 + 16807^3,one_side,19156,19156,https://oeis.org/A228556,,
+8649755859375,A001024,,perfect_power,15^11,one_side,20858 22093 22116 25154,20858 22093 22116 25154,https://oeis.org/A001024,,
+8916100448256,A001021,,perfect_power,12^12,one_side,19988,19988,https://oeis.org/A001021,,
+8916100448256,Perrenet,cubes-n0729-0103,same_single_power,20736^3,one_side,19988,19988,https://powersums.jorisperrenet.com/,20736^3 = 20628^3 + 5175^3 + 729,"Kurt Mahler (1936), as attributed in the catalogue"
+10000000000000,A011557,,perfect_power,10^13,one_side,20665 24990,20665 24990,https://oeis.org/A011557,,
+10240000000000,A009964,,perfect_power,20^10,one_side,19279,19279,https://oeis.org/A009964,,
+10240000000000,Perrenet,1ba207db-1e1d-43d8-b950-40b516123ddf,same_single_power,400^5,one_side,19279,19279,https://powersums.jorisperrenet.com/,400^5 = 386^5 + 277^5 + 132^5 + 23^5 + 1892,"Simon Goater (2026), as attributed in the catalogue"
+11688200277601,A009987,,perfect_power,43^8,one_side,23753,23753,https://oeis.org/A009987,,
+16926659444736,A000400,,perfect_power,6^17,one_side,22898 24759,22898 24759,https://oeis.org/A000400,,
+19073486328125,A000351,,perfect_power,5^19,one_side,21332,21332,https://oeis.org/A000351,,
+22876792454961,A003392,4716,sum_of_powers,27^9 + 27^9 + 27^9,value_only,21605 21654 21680 24691 25428,,https://oeis.org/A003392/b003392.txt,,
+33232930569601,A000420,,perfect_power,7^16,one_side,21238 21728 22797,21238 21728 22797,https://oeis.org/A000420,,
+33515360106082,A003380,1184,sum_of_powers,27^8 + 49^8,one_side,19636,19636,https://oeis.org/A003380/b003380.txt,,
+34522712143931,A001020,,perfect_power,11^13,one_side,23469 24080,23469 24080,https://oeis.org/A001020,,
+35184372088832,A001018,,perfect_power,2^45,one_side,1856 19690,1856 19690,https://oeis.org/A001018,,
+35184372088832,Perrenet,c0f27b86-f593-4eff-aa40-99d7b88bf73a,same_single_power,512^5,one_side,1856 19690,1856 19690,https://powersums.jorisperrenet.com/,512^5 = 482^5 + 390^5 + 171^5 + 36^5 + 2373,"Eugene Go (2026), as attributed in the catalogue"
+35184376283136,A007582,23,two_powers,2^45 + 2^22,one_side,19872,19872,https://oeis.org/A007582,,
+70368744177665,A003392,6777,sum_of_powers,1^9 + 32^9 + 32^9,value_only,20070,,https://oeis.org/A003392/b003392.txt,,
+95367431640626,A034474,20,power_plus_one,5^20 + 1,one_side,20908,20908,https://oeis.org/A034474,,
+100000000000000,A011557,,perfect_power,10^14,one_side,22364,22364,https://oeis.org/A011557,,
+100000000000001,A062397,14,power_plus_one,10^14 + 1,one_side,21179 23737,21179 23737,https://oeis.org/A062397,,
+101559956668416,A000400,,perfect_power,6^18,one_side,22412 23224 24655 24916,22412 23224 24655 24916,https://oeis.org/A000400,,
+101559956668416,Perrenet,cubes-n0064-0105,same_single_power,46656^3,one_side,22412 23224 24655 24916,22412 23224 24655 24916,https://powersums.jorisperrenet.com/,46656^3 = 46584^3 + 7772^3 + 64,"Kurt Mahler (1936), as attributed in the catalogue"
+205891132094649,A001019,,perfect_power,3^30,one_side,20503,20503,https://oeis.org/A001019,,
+205891132094649,Perrenet,cubes-n0001-0061,same_single_power,59049^3,one_side,20503,20503,https://powersums.jorisperrenet.com/,59049^3 = 59022^3 + 6560^3 + 1,"Kurt Mahler (1936), as attributed in the catalogue"
+205891132094649,Perrenet,waldby-515-729-665-592,same_single_power,729^5,one_side,20503,20503,https://powersums.jorisperrenet.com/,729^5 = 665^5 + 592^5 + 314^5 + 148^5 + 90^5,"James Waldby (2006), as attributed in the catalogue"
+232630513987207,A000420,,perfect_power,7^17,one_side,2056,2056,https://oeis.org/A000420,,
+281474976710656,A000302,,perfect_power,2^48,one_side,2102 3519 20090 21523 22065 22626 24206,2102 3519 20090 21523 22065 22626 24206,https://oeis.org/A000302,,
+281474976710656,Perrenet,cubes-n0729-0142,same_single_power,65536^3,one_side,2102 3519 20090 21523 22065 22626 24206,2102 3519 20090 21523 22065 22626 24206,https://powersums.jorisperrenet.com/,65536^3 = 65392^3 + 12279^3 + 729,"V. L. Gardiner, R. B. Lazarus and P. R. Stein (1964), as attributed in the catalogue"
+281474977101281,A003380,1988,sum_of_powers,5^8 + 64^8,one_side,24924,24924,https://oeis.org/A003380/b003380.txt,,
+281481952468097,A003380,2000,sum_of_powers,17^8 + 64^8,one_side,24924,24924,https://oeis.org/A003380/b003380.txt,,
+379749833583242,A034524,14,power_plus_one,11^14 + 1,one_side,23734,23734,https://oeis.org/A034524,,
+476837158203125,A000351,,perfect_power,5^21,one_side,22572,22572,https://oeis.org/A000351,,
+476837158203126,A034474,21,power_plus_one,5^21 + 1,one_side,21322,21322,https://oeis.org/A034474,,
+609359740010496,A000400,,perfect_power,6^19,one_side,23746,23746,https://oeis.org/A000400,,
+1125899906842625,A207262,13,power_plus_one,2^50 + 1,one_side,20236,20236,https://oeis.org/A207262,,
+1628413597910449,A000420,,perfect_power,7^18,one_side,19642 20289 20815 22006 22411 22563 22988 24933,19642 20289 20815 22006 22411 22563 22988 24933,https://oeis.org/A000420,,
+1628413597910450,A003391,1163,sum_of_powers,1^9 + 49^9,one_side,25461,25461,https://oeis.org/A003391/b003391.txt,,
+1853020188851841,A001019,,perfect_power,3^32,one_side,3600,3600,https://oeis.org/A001019,,
+2251799813685248,A001018,,perfect_power,2^51,one_side,3631,3631,https://oeis.org/A001018,,
+2251799847239681,A281481,26,two_powers_plus_one,2^51 + 2^25 + 1,one_side,25643,25643,https://oeis.org/A281481,,
+2384185791015625,A000351,,perfect_power,5^22,one_side,22417 23242 24346,22417 23242 24346,https://oeis.org/A000351,,
+2384185791015626,A013970,5,divisor_power_sum,5^22 + 1,one_side,21050,21050,https://oeis.org/A013970,,
+3656158440062976,A000400,,perfect_power,6^20,one_side,24408 24686,24408 24686,https://oeis.org/A000400,,
+11920928955078125,A000351,,perfect_power,5^23,one_side,19843 21601 21690 23667 24532,19843 21601 21690 23667 24532,https://oeis.org/A000351,,
+18014398509481984,A001018,,perfect_power,2^54,one_side,3232,3232,https://oeis.org/A001018,,
+19140298416324608,A003401,1237,unrelated_polygon_sequence,19140298416324608,value_only,22619 25461,,https://oeis.org/A003401/b003401.txt,,
+21936950640377856,A000400,,perfect_power,6^21,one_side,24413,24413,https://oeis.org/A000400,,
+24365860464866041,A003391,2163,sum_of_powers,57^9 + 64^9,one_side,19221,19221,https://oeis.org/A003391/b003391.txt,,
+59604644775390625,A009969,,perfect_power,5^24,one_side,19922 22470 25597,19922 22470 25597,https://oeis.org/A009969,,
+59604644775390625,Perrenet,known-8-1-11-125-112,same_single_power,125^8,one_side,19922 22470 25597,19922 22470 25597,https://powersums.jorisperrenet.com/research/seventh-and-eighth-powers/,125^8 = 112^8 + 106^8 + 96^8 + 93^8 + 92^8 + 70^8 + 66^8 + 44^8 + 44^8 + 18^8 + 14^8,"L. J. Lander, T. R. Parkin and J. L. Selfridge (1967), as attributed in the catalogue"
+59604644775390625,Perrenet,cubes-n0729-0258,same_single_power,390625^3,one_side,19922 22470 25597,19922 22470 25597,https://powersums.jorisperrenet.com/,390625^3 = 390400^3 + 46866^3 + 729,"Kenji Koyama (1994), as attributed in the catalogue"
+298023223876953125,A010813,,perfect_power,5^25,one_side,19454 20438 21255 23070 24001 24263,19454 20438 21255 23070 24001 24263,https://oeis.org/A010813,,
+558545864083284007,A000420,,perfect_power,7^21,one_side,3662,3662,https://oeis.org/A000420,,
+558545864083284007,Perrenet,e1d6481f-4e9f-4a42-a148-9678b0c6fcb7,same_single_power,343^7,one_side,3662,3662,https://powersums.jorisperrenet.com/,343^7 = 310^7 + 287^7 + 256^7 + 224^7 + 196^7 + 180^7 + 177^7 + 8^7 + 7^7,"Ian Stopher (2026), as attributed in the catalogue"
+1490116119384765625,A009969,,perfect_power,5^26,one_side,21553 22834 23206 24461,21553 22834 23206 24461,https://oeis.org/A009969,,
+7450580596923828125,A069030,,perfect_power,5^27,one_side,24772,24772,https://oeis.org/A069030,,
+28430288029929701376,A067510,,perfect_power,6^25,one_side,3530,3530,https://oeis.org/A067510,,

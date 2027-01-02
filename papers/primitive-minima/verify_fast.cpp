@@ -1,9 +1,11 @@
 // Optional companion to verify_followups.py. See the paper for the domain.
 // Build with g++ -O3 -std=c++17 verify_fast.cpp -o verify_fast
 // Usage: python verify_followups.py --native ./verify_fast
-// One case per line: method (R, Q, B), case, bound, s, t, s+t exponents.
+// One case per line: method (R, Q, B, W), case, bound, s, t, s+t exponents.
 // H rows list hits. Each D row gives case, bound, hits, stored and scanned
 // tuple counts (method Q counts candidate remainders in the last column).
+// W uses GCC/Clang 128-bit integers for single-square equations up to 2^96-1.
+// A base is then at most 2^48, so the gcd uses 64-bit operands.
 // Every integer operation in the search is exact. Floating point is only
 // used for the choice of partition in method B. Fail closed on overflow
 // bounds, invalid inputs or insufficient memory. No network or data files.
@@ -15,6 +17,7 @@
 #include <numeric>
 #include <stdexcept>
 #include <vector>
+#include <string>
 using namespace std;
 
 namespace regular {
@@ -364,6 +367,109 @@ struct Test{
 };
 } // slabs
 
+namespace wide {
+// Independent verifier for cases with one square. C++17. No search-engine code.
+using U=__uint128_t;
+constexpr U cap96=(U(1)<<96)-1;
+static U read_bound(const string& digits) {
+ U x=0;
+ for(char c:digits){
+  if(c<'0'||c>'9'||x>(cap96-U(c-'0'))/10)throw runtime_error("wide bound");
+  x=x*10+U(c-'0');
+ }
+ if(!x)throw runtime_error("zero bound");
+ return x;
+}
+static string dec(U u){
+ string r;
+ do{r+=char('0'+u%10);u/=10;}while(u);
+ reverse(r.begin(),r.end());return r;
+}
+static constexpr int K=9,F=256*3*5*7,G=11*13*17*19;
+using square::smallQR;
+using square::otherQR;
+static U isqrt_exact(U x){
+ if(x<2)return x;
+ int bits=0;
+ for(U v=x;v>0;v>>=1)++bits;
+ U a=U(1)<<((bits+1)/2);
+ for(;;){
+  U b=(a+x/a)/2;
+  if(b>=a)return a;
+  a=b;
+ }
+}
+struct Case{
+ int id,s,t,n,sq=-1,e[K]{},order[K]{};
+ U M,b[K]{},ans=0,cnt=0;
+ vector<U> pw[K];
+ void prepare(){
+  n=s+t;if(s<1||t<1||n>K||!M||M>cap96)throw runtime_error("range");
+  int j=0;
+  for(int i=0;i<n;i++){
+   if(!(cin>>e[i])||e[i]<2||e[i]>64)throw runtime_error("exponent");
+   if(e[i]==2){if(sq!=-1)throw runtime_error("two squares");sq=i;continue;}
+   for(U a=1;;a++){
+    U z=1;int q=0;
+    while(q<e[i] && z<=M/a){z*=a;q++;}
+    if(q!=e[i])break;
+    pw[i].push_back(z);
+   }
+   order[j++]=i;
+  }
+  if(sq==-1)throw runtime_error("missing square");
+  sort(order,order+n-1,[&](int a,int b){return pw[a].size()<pw[b].size();});
+ }
+ void validate(U a){
+  b[sq]=a;U g=0,L=0,R=0,v[K]{};
+  for(int i=0;i<n;i++){
+   g=gcd(uint64_t(g),uint64_t(b[i]));v[i]=i==sq?a*a:pw[i][b[i]-1];
+   (i<s?L:R)+=v[i];
+  }
+  if(g!=1)return;
+  if(!L||L!=R||L>M)throw runtime_error("sum mismatch");
+  for(int mask=1;mask+1<(1<<n);mask++){
+   U x=0,y=0;
+   for(int i=0;i<n;i++)if(mask>>i&1)(i<s?x:y)+=v[i];
+   if(x==y)return;
+  }
+  cout<<"H "<<id<<' '<<dec(L);
+  for(int i=0;i<n;i++)cout<<' '<<dec(b[i]);
+  cout<<'\n';ans++;
+ }
+ template<bool same>
+ void last(int i,U lhs,U rhs){
+  const auto& v=pw[i];
+  const U hi=same?(rhs>lhs?rhs-lhs-1:0):M-rhs;
+  const U lo=same?1:(lhs>=rhs?lhs-rhs+1:1);
+  if(lo>hi)return;
+  auto begin=lower_bound(v.begin(),v.end(),lo),end=upper_bound(begin,v.end(),hi);
+  cnt+=U(end-begin);
+  for(auto j=begin;j!=end;j++){
+   U z=same?(rhs-lhs-*j):(rhs+*j-lhs);
+   if(!smallQR[size_t(z%F)]||!otherQR[size_t(z%G)])continue;
+   U a=isqrt_exact(z);
+   if(a*a!=z)continue;
+   b[i]=U(j-v.begin())+1;validate(a);
+  }
+ }
+ // lhs is the partial sum on the square side, without the square.
+ void run(int j,U lhs,U rhs){
+  int i=order[j];bool same=(i<s)==(sq<s);
+  if(j==n-2){
+   if(same)last<true>(i,lhs,rhs);else last<false>(i,lhs,rhs);
+   return;
+  }
+  U cap=M-(same?lhs:rhs);
+  auto& v=pw[i];
+  for(size_t a=0;a<v.size()&&v[a]<=cap;a++){
+   b[i]=a+1;
+   if(same)run(j+1,lhs+v[a],rhs);else run(j+1,lhs,rhs+v[a]);
+  }
+ }
+};
+} // wide
+
 int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
@@ -375,6 +481,18 @@ int main() {
     int64_t M;
     try {
         while(cin>>mode) {
+            if(mode=='W'){
+                string bound;
+                if(!(cin>>id>>bound>>s>>t)||s<=0||s>9||t<=0||t>9||s+t>9)
+                    throw runtime_error("invalid wide header");
+                wide::Case z;
+                z.id=id; z.M=wide::read_bound(bound); z.s=s; z.t=t;
+                z.prepare(); z.run(0,0,0);
+                cout<<"D "<<id<<' '<<wide::dec(z.M)<<' '<<wide::dec(z.ans)<<" 0 "<<wide::dec(z.cnt)<<'\n';
+                cout.flush();
+                if(!cout)throw runtime_error("write failure");
+                continue;
+            }
             if(!(cin>>id>>M>>s>>t)||M<=0||s<=0||t<=0||s>9||t>9||s+t>9)
                 throw runtime_error("invalid header");
             if(mode=='R') {
