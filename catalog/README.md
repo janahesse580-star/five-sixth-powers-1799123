@@ -1,17 +1,17 @@
 # 幂和方程索引 · Index of power-sum equations
 
-**[返回首页 · Home](../README.md)** · [中英文研究稿 · Paper](../papers/primitive-minima/README.md) · [原始收录记录 · Earlier records](../RECORDS.md)
+**[输入方程检索 · Search equations](https://janahesse580-star.github.io/five-sixth-powers-1799123/)** · [返回首页 · Home](../README.md) · [中英文研究稿 · Paper](../papers/primitive-minima/README.md) · [原始收录记录 · Earlier records](../RECORDS.md)
 
 ## 怎样查一道题 · Look up an equation
 
 这里按等号两边的指数收录 21,165 种题型、76,229 组本原表示。每卷都给出字母方程、指数串、公共值和具体等式。表中的整数均为十进制精确值。
 
-- [第 1879 题](018.md#1879) 的完整方程是 `a^2 + b^12 + c^23 = d^3 + e^9`。在 GitHub 代码搜索中键入 `repo:janahesse580-star/five-sixth-powers-1799123 "2,12,23 = 3,9"`，也可以用 `"95981367727"` 搜公共值。
+- [第 1879 题](018.md#1879) 的完整方程是 `a^2 + b^12 + c^23 = d^3 + e^9`。可直接[查指数串](https://janahesse580-star.github.io/five-sixth-powers-1799123/?q=2%2C12%2C23%3D3%2C9)或[查公共值 95981367727](https://janahesse580-star.github.io/five-sixth-powers-1799123/?q=95981367727)。在 GitHub 仓库搜索中输入 `"2,12,23=3,9" in:readme` 可以查到首页索引。
 - [第 24461 题](244.md#24461) 有七组并列最小解。[第 23754 题](237.md#23754) 列出了七个不同的公共值。相同公共值共用一个次序。
 - [早期专例](early.md)中，E2 和 E3 分别对应五个六次幂的和等于一个立方、一个四次方。早期有些记录专门考察最大底数，只给最小公共值标注第一名。
 - 底数可以重复。全部底数的最大公约数为 1，且不能去掉两侧相等的非空真子和。没有收录不代表无解。另见[整除极小的非本原解](../papers/divisibility-minimal/README.md)。
 
-Search by literal equation, exponents on each side, numerical identity or common value. A file covers up to 100 case IDs. Missing IDs have no entry in this catalogue. For example, search GitHub code for `"2,12,23 = 3,9"` or open [case 1879](018.md#1879). All numbers are exact integers. A rank counts distinct values for one exponent pattern, so tied assignments share a rank.
+Search by literal equation, exponents on each side, numerical identity or common value. A file covers up to 100 case IDs. Missing IDs have no entry in this catalogue. For example, [search the database](https://janahesse580-star.github.io/five-sixth-powers-1799123/?lang=en) for `2,12,23 = 3,9` or open [case 1879](018.md#1879). All numbers are exact integers. A rank counts distinct values for one exponent pattern, so tied assignments share a rank.
 
 Every base is positive, the gcd of all bases is 1, and no nonempty proper subsums on the two sides are equal. Repeated bases are allowed. See [the first paper](../papers/primitive-minima/README.en.md) for the enumeration proof and [the second](../papers/divisibility-minimal/README.en.md) for the separate study of divisibility. Historical examples are documented in [Records](../RECORDS.md).
 
